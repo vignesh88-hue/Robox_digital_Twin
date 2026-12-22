@@ -1,0 +1,62 @@
+[
+ {
+  "program": "full",
+  "level": 4,
+  "seed": 602,
+  "robot": "BASKET=1",
+  "part": "W",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "time",
+  "cells": "9/30",
+  "gaps": "2/2",
+  "touched_wall": true,
+  "hits": [
+   [
+    192.7,
+    "wall_0",
+    -1.443,
+    1.08,
+    -108
+   ],
+   [
+    193.0,
+    "wall_0",
+    -1.438,
+    1.092,
+    -111
+   ],
+   [
+    193.4,
+    "wall_0",
+    -1.437,
+    1.093,
+    -112
+   ],
+   [
+    193.7,
+    "wall_0",
+    -1.437,
+    1.094,
+    -112
+   ],
+   [
+    194.1,
+    "wall_0",
+    -1.436,
+    1.096,
+    -112
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 306.8,
+  "pace": 0.96,
+  "basket": "not touched",
+  "roadblock_mm": null,
+  "entries": 0,
+  "shortest": 13,
+  "skid": 46.0,
+  "used": "line_sensor.white=0.872 line_sensor.black=0.9257 line_sensor.noise=0.004 line_sensor.floor_uneven=0.01 line_sensor.glare_share=0.12 line_sensor.glare_loss=0.45 wheel.friction_left=0.304 wheel.slip_left=0.9391 wheel.friction_right=0.7 motor.gain_right=0.9827 motor.ripple=0.05 battery.used=0.6224 imu.gyro_drift_dps=0.03 ultrasonic.dropout=0.04 ultrasonic.false_echo=0.01 ultrasonic.noise_cm=0.4 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1",
+  "world": "level4_602"
+ }
+]

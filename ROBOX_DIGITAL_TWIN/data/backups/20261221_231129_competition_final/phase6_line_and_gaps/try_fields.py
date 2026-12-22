@@ -1,0 +1,246 @@
+"""Drives a robot program over many fields in Gazebo and writes the results down.
+
+    bash scripts/robot.sh try-fields [--program robot|new|old] [--fields N] [--first SEED] [--level N ...] [--workers N]
+                                     [--robot "NAME=VALUE ..."] [--name FOLDER]
+
+  robot   the competition robot (robot_programs/competition_robot) on a simulated robot with its measured wheel size,
+          wheel distance and gyro error                                                        (used if you say nothing)
+  new     the same program with the values of the normal simulated robot
+  old     LineFollowerV2, to compare
+--robot makes the robot different from what the program believes, see sim_start.py: "SENSOR_AHEAD=80 yaw=1.03 sonar_ms=30"
+
+Every full field is driven in two parts, because solving the maze is a later phase:
+  A  from the start to the roadblock      B  from the maze exit to the finish
+The results go to robot_programs/phase6_line_and_gaps/results/.
+"""
+import argparse
+import csv
+import json
+import math
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+sys.path[:0] = [str(ROOT), str(ROOT / "robox_testing")]
+from competition_arena import build, layout  # noqa: E402
+from competition_arena.make_arena import make  # noqa: E402
+
+PROGRAMS = {"robot": (HERE / "sim_start.py", (str(ROOT / "robot_programs" / "competition_robot" / "main.py"),)),
+            "new": (HERE / "sim_start.py", (str(HERE / "run_me.py"),)),
+            "old": (ROOT / "scripts" / "follow_line_v2.py", ("120",))}
+# the simulated robot gets the values that were measured on the real one; the gyro then reads 91.36 for 90 degrees
+REAL = {"robot": ("wheel.diameter=58.79 wheel.track=149.98", "yaw=1.01513")}
+
+
+def corners(x, y, yaw, front=0.1457, back=-0.0469, half=0.0952):
+    c, s = math.cos(yaw), math.sin(yaw)
+    return [(x + c * a - s * b, y + s * a + c * b) for a, b in ((front, half), (front, -half), (back, -half), (back, half))]
+
+
+def overlap(p, q):
+    """Do two convex shapes overlap? (separating axis)"""
+    for shape in (p, q):
+        for (ax, ay), (bx, by) in zip(shape, shape[1:] + shape[:1]):
+            nx, ny = by - ay, ax - bx
+            a, b = [nx * x + ny * y for x, y in p], [nx * x + ny * y for x, y in q]
+            if max(a) <= min(b) or max(b) <= min(a):
+                return False
+    return True
+
+
+def box_corners(b):
+    c, s, l, w = math.cos(b["yaw"]), math.sin(b["yaw"]), b["size"][0] / 2, b["size"][1] / 2
+    return [(b["x"] + c * i - s * j, b["y"] + s * i + c * j) for i, j in ((l, w), (l, -w), (-l, -w), (-l, w))]
+
+
+def drive(job, number):
+    from simulation_rig import Rig
+    from gz.msgs10.pose_v_pb2 import Pose_V
+    from gz.transport13 import Node
+    same, extra = REAL.get(job["program"], ("", ""))
+    job["settings"] = (same + " " + job.get("settings", "")).strip()
+    with tempfile.TemporaryDirectory(prefix="robox_try_") as d:
+        folder, info, _ = make(job["level"], job["seed"], piece=job.get("piece"), folder=None)
+        field = (layout.practice(job["piece"], job["seed"]) if job.get("piece") else layout.draw(job["level"], job["seed"]))
+        _, boxes = build.make(field)
+        solid = [box_corners(b) for b in boxes if b["kind"] in ("wall", "maze", "roadblock")]
+        route, world = info["route"], os.path.basename(folder)
+        track, stones = [], {}
+        with Rig(number, world, settings=job.get("settings", ""), seed=job.get("noise", 1), extra=("arena:=" + folder,)) as rig:
+            def look(msg):
+                for p in msg.pose:
+                    if p.name.startswith("obstacle"):
+                        stones.setdefault(p.name, []).append((p.position.x, p.position.y))
+            node = Node()
+            node.subscribe(Pose_V, f"/world/{world}/dynamic_pose/info", look)
+            first, goal, end = 0, len(route) - 1, "finish"
+            if info["maze"] and not job.get("piece"):
+                i_in, i_out = (route.index(info["junctions"][k]["at"]) for k in ("entrance", "exit"))
+                if job["part"] == "A":
+                    goal, end = i_in, "blocked"
+                else:
+                    first = i_out
+                    a, b = route[first], route[first + 1]
+                    yaw = math.atan2(b[1] - a[1], b[0] - a[0])
+                    rig.place(a[0] + 0.1 * math.cos(yaw), a[1] + 0.1 * math.sin(yaw), math.degrees(yaw), settle=0.5)
+            program, arguments = PROGRAMS[job["program"]]
+            said_file, errors = Path(d, "out.txt"), Path(d, "err.txt")
+            with open(said_file, "w") as f, open(errors, "w") as g:
+                p = subprocess.Popen([sys.executable, "-m", "robox_simulation.run_code", str(program), *arguments], cwd=ROOT, stdout=f, stderr=g,
+                                     env={**os.environ, "TRY_ROBOT": (extra + " " + job.get("robot", "")).strip(), "PYTHONUNBUFFERED": "1"})
+            began = time.monotonic()
+            t0 = rig.pose_time
+            moved, here = began, (0, 0)                         # give up after 40 s within the same 25 cm
+            while p.poll() is None and time.monotonic() - moved < 40 and time.monotonic() - began < 300:
+                if "\n" in said_file.read_text().partition("result: ")[2]:       # the competition program waits for the next start
+                    time.sleep(0.5)
+                    break
+                if math.dist(here, rig.pose[:2]) > 0.25:
+                    moved, here = time.monotonic(), rig.pose[:2]
+                track.append((rig.pose_time - t0, rig.pose[0], rig.pose[1], rig.pose[3]))
+                time.sleep(0.05)
+            crashed = p.poll()
+            p.kill()
+            p.wait()
+            out, err = said_file.read_text(), errors.read_text()
+            track.append((rig.pose_time - t0, rig.pose[0], rig.pose[1], rig.pose[3]))
+    # judge from the true position, which the robot program never sees
+    reached = first
+    gaps = [route.index(g["from"]) for g in info["gaps"]]
+    for _, x, y, yaw in track:
+        sx, sy = x + 0.0705 * math.cos(yaw), y + 0.0705 * math.sin(yaw)
+        for k in [reached + 1] + [g + n for g in gaps if g <= reached < g + 2 for n in (2, 3)]:
+            if k <= goal and math.dist((sx, sy), route[k]) < 0.13:
+                reached = k
+    t, x, y, yaw = track[-1]
+    walls = [b for b in boxes if b["kind"] in ("wall", "maze", "roadblock")]
+    hits = [(round(when, 1), b["name"], round(a, 3), round(c, 3), round(math.degrees(e))) for when, a, c, e in track
+            for b, s in zip(walls, solid) if overlap(corners(a, c, e), s)]
+    touched = bool(hits)
+    pushed = max([math.dist(s[0], s[-1]) for s in stones.values()] or [0]) > 0.003
+    m = re.findall(r"result: (\w+)", out)
+    said = m[-1] if m else "gave up" if job["program"] != "old" else "stopped"
+    place_ok = reached == goal
+    room = None
+    if end == "blocked" and said == "blocked":
+        block = next(b for b in boxes if b["kind"] == "roadblock")
+        across = math.cos(block["yaw"]), math.sin(block["yaw"])
+        room = 1000 * min(abs(-(cx - block["x"]) * across[1] + (cy - block["y"]) * across[0]) - 0.06 for cx, cy in corners(x, y, yaw))
+    ok = place_ok and said == end and not touched and not pushed
+    passed = sum(first <= g and g + 2 <= reached for g in gaps)
+    here = sum(first <= g and g + 2 <= goal for g in gaps)
+    skid = re.findall(r"lost (-?[\d.]+) %", out)
+    return {**job, "ok": ok, "said": said, "cells": f"{reached - first}/{goal - first}", "gaps": f"{passed}/{here}", "touched_wall": touched, "hits": hits[:40:8],
+            "pushed_obstacle": pushed, "seconds": round(t, 1), "roadblock_mm": room and round(room), "skid": float(skid[-1]) if skid else None,
+            "used": info["settings"] + " " + job["settings"] + (" / " + job["robot"] if job.get("robot") else ""), "world": world, "log": out + (err[-1500:] if crashed or "result:" not in out else ""),
+            "track": [(round(b, 3), round(c, 3), round(math.degrees(e), 1), round(a, 2)) for a, b, c, e in track[::3]]}
+
+
+def name(job):
+    return "_".join(str(v) for v in (job["program"], f"level{job['level']}", f"{job.get('piece', 'field')}{job['seed']}", job.get("part"), job.get("tag")) if v)
+
+
+def run_all(jobs, workers=6):
+    free, results = list(range(1, workers + 1)), []
+    lock = threading.Lock()
+
+    def one(item):
+        i, job = item
+        time.sleep(4 * i if i < workers else 0)             # starting all at once overloads the computer
+        with lock:
+            number = free.pop()
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d, "r.json")
+            p = subprocess.run([sys.executable, __file__, "--worker", json.dumps(job), str(number), str(out)], capture_output=True, text=True)
+            r = json.loads(out.read_text()) if out.exists() else {**job, "ok": False, "said": "NOT RUN", "cells": "-", "gaps": "-",
+                                                                   "seconds": 0, "log": p.stderr[-1500:], "track": [], "world": ""}
+        with lock:
+            free.append(number)
+        print(f"{'OK  ' if r['ok'] else 'FAIL'} {name(job):40} {r['said']:22} cells {r['cells']:6} gaps {r['gaps']} {r['seconds']:6.1f} s"
+              + (" TOUCHED WALL" if r.get("touched_wall") else "") + (" PUSHED OBSTACLE" if r.get("pushed_obstacle") else "")
+              + (f" roadblock {r['roadblock_mm']} mm" if r.get("roadblock_mm") else "") + (f" skid {r['skid']}" if r.get("skid") is not None else ""), flush=True)
+        return r
+    with ThreadPoolExecutor(workers) as pool:
+        return list(pool.map(one, enumerate(jobs)))
+
+
+if __name__ == "__main__" and sys.argv[1:2] == ["--worker"]:
+    result = drive(json.loads(sys.argv[2]), int(sys.argv[3]))
+    Path(sys.argv[4]).write_text(json.dumps(result))
+    os._exit(0)                                             # the Gazebo library sometimes hangs while closing
+
+
+# --------------------------------------------------------------------------------------------- results
+def picture(r, folder):
+    """The map of the field with the way of the robot (line sensors) in red."""
+    make(r["level"], r["seed"], piece=r.get("piece"), folder=folder)
+    svg = Path(folder, "map.svg").read_text(encoding="utf8")
+    way = " ".join(f"{1000 * x + 70.5 * math.cos(math.radians(a)):.0f},{-1000 * y - 70.5 * math.sin(math.radians(a)):.0f}" for x, y, a, _ in r["track"])
+    text = f"{'PASSED' if r['ok'] else 'FAILED'}: {r['said']}, cells {r['cells']}, gaps {r['gaps']}, {r['seconds']} s"
+    return svg.replace("</svg>", f'<polyline points="{way}" fill="none" stroke="red" stroke-width="9"/>'
+                                 f'<text x="-1600" y="-1560" font-size="65" font-family="sans-serif" fill="red">{text}</text></svg>')
+
+
+def write(results, folder):
+    folder.mkdir(parents=True, exist_ok=True)
+    columns = ("program", "level", "field", "part", "ok", "said", "cells", "gaps", "seconds", "touched_wall", "pushed_obstacle", "roadblock_mm", "skid", "used")
+    with open(folder / "results.csv", "w", newline="", encoding="utf8") as f:
+        out = csv.writer(f)
+        out.writerow(columns)
+        for r in results:
+            out.writerow([(r.get("piece", "") + " " + str(r["seed"])).strip() if c == "field" else r.get(c, "") for c in columns])
+    lines = ["# Simulated results", "", f"{datetime.now():%d %B %Y %H:%M}. Gazebo simulation, not the real robot. {sum(r['ok'] for r in results)} of {len(results)} runs passed.", "",
+             "A run passes when the robot reaches the end, says so itself, and touches no wall and pushes no obstacle.",
+             "Part A = start to roadblock, part B = maze exit to finish. Solving the maze is a later phase. `.svg` = map with the robot's way in red, `.txt` = what the program printed.", "",
+             "| Program | Level | Passed | Touched a wall | Pushed an obstacle |", "|---|---|---|---|---|"]
+    for key in sorted({(r["program"], r["level"]) for r in results}):
+        some = [r for r in results if (r["program"], r["level"]) == key]
+        lines.append(f"| {key[0]} | {key[1]} | {sum(r['ok'] for r in some)} of {len(some)} | {sum(bool(r.get('touched_wall')) for r in some)} | {sum(bool(r.get('pushed_obstacle')) for r in some)} |")
+    lines += ["", "| Run | Result | Ended with | Cells | Gaps | Seconds | Notes |", "|---|---|---|---|---|---|---|"]
+    for r in results:
+        notes = ", ".join(t for t, on in (("touched a wall", r.get("touched_wall")), ("pushed an obstacle", r.get("pushed_obstacle")),
+                                          (f"{r.get('roadblock_mm')} mm from the roadblock", r.get("roadblock_mm")), (r.get("robot"), r.get("robot"))) if on)
+        lines.append(f"| [{name(r)}]({name(r)}.svg) | {'passed' if r['ok'] else '**failed**'} | {r['said']} | {r['cells']} | {r['gaps']} | {r['seconds']} | {notes} |")
+        (folder / (name(r) + ".txt")).write_text(r["log"], encoding="utf8")
+        if r["track"]:
+            with tempfile.TemporaryDirectory() as d:
+                (folder / (name(r) + ".svg")).write_text(picture(r, d), encoding="utf8")
+    (folder / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf8")
+    (folder / "results.json").write_text(json.dumps([{k: v for k, v in r.items() if k not in ("track", "log")} for r in results], indent=1))
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--program", choices=PROGRAMS, default="robot")
+    p.add_argument("--fields", type=int, default=2)
+    p.add_argument("--first", type=int, default=1)
+    p.add_argument("--level", type=int, nargs="*", default=[1, 2, 3, 4])
+    p.add_argument("--workers", type=int, default=6)
+    p.add_argument("--robot", default="")
+    p.add_argument("--name")
+    a = p.parse_args()
+    jobs = []
+    for level in a.level:
+        for seed in range(a.first, a.first + a.fields):
+            job = {"program": a.program, "level": level, "seed": seed, **({"robot": a.robot} if a.robot else {})}
+            if level == 1:
+                jobs += [{**job, "piece": piece} for piece in ("line", "corner", "junction", "gap")]
+            else:
+                jobs += [{**job, "part": part} for part in "AB"]
+    results = run_all(jobs, a.workers)
+    folder = HERE / "results" / (a.name or f"{datetime.now():%Y%m%d_%H%M}_{a.program}")
+    write(results, folder)
+    print(f"{sum(r['ok'] for r in results)} of {len(results)} passed. {folder}/summary.md")
+
+
+if __name__ == "__main__":
+    main()

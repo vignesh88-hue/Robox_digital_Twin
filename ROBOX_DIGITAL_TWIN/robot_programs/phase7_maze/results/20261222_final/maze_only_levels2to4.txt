@@ -1,0 +1,49 @@
+ok   L2  600 through             63.6 s cells  7/ 7 +40  
+ok   L2  601 through             41.6 s cells  5/ 5 +40  
+ok   L2  602 through             78.0 s cells  9/ 9 +40  
+ok   L2  603 through             49.9 s cells  5/ 5 +40  
+ok   L2  604 through             62.8 s cells  9/ 9 +40  
+ok   L2  605 through             60.2 s cells  7/ 7 +40  
+ok   L2  606 through             57.8 s cells  7/ 7 +40  
+ok   L2  607 through             73.0 s cells  9/ 9 +40  
+ok   L2  608 through             69.8 s cells  9/ 9 +40  
+ok   L2  609 through             64.9 s cells  9/ 9 +40  
+ok   L2  610 through             50.9 s cells  7/ 7 +40  
+ok   L2  611 through             40.9 s cells  5/ 5 +40  
+ok   L2  612 through             76.2 s cells  9/ 9 +40  
+ok   L2  613 through             77.5 s cells  9/ 9 +40  
+ok   L2  614 through             68.3 s cells  9/ 9 +40  
+ok   L2  615 through             63.2 s cells  7/ 7 +40  
+ok   L3  600 through            118.1 s cells 17/17 +40  
+ok   L3  601 through            127.7 s cells 17/17 +40  
+ok   L3  602 through            104.8 s cells 15/15 +40  
+ok   L3  603 through             83.2 s cells 13/13 +40  
+ok   L3  604 through            112.1 s cells 17/17 +40  
+ok   L3  605 through             97.8 s cells 15/15 +40  {'maze_maze_y5_0@88': 17, 'maze_maze_y5_0@89': 9}
+ok   L3  606 through             96.7 s cells 13/13 +40  
+ok   L3  607 through             90.3 s cells 13/13 +40  
+ok   L3  608 through            105.3 s cells 15/15 +40  
+ok   L3  609 through             93.1 s cells 15/15 +40  
+ok   L3  610 through             94.1 s cells 15/15 +40  
+ok   L3  611 through            103.9 s cells 17/17 +40  
+ok   L3  612 through            106.3 s cells 13/13 +40  
+ok   L3  613 through            118.9 s cells 17/15 +40  
+ok   L3  614 through             87.8 s cells 13/13 +40  
+ok   L3  615 through            110.1 s cells 17/17 +40  
+ok   L4  600 through             83.2 s cells 11/11 +40  {'maze_maze_x2_1@44': 16}
+ok   L4  601 through            112.9 s cells 15/15 +40  
+ok   L4  602 through             89.5 s cells 13/13 +40  {'maze_maze_y3_0@73': 23}
+ok   L4  603 through            107.6 s cells 17/15 +40  {'maze_maze_x3_1@46': 36}
+ok   L4  604 through            125.0 s cells 19/17 +40  {'maze_maze_x0_1@35': 42, 'roadblock_roadblock_0@35': 17, 'maze_maze_x0_1@36': 4}
+ok   L4  605 through             93.0 s cells 13/13 +40  
+ok   L4  606 through            105.5 s cells 17/17 +40  
+ok   L4  607 through            137.9 s cells 21/21 +40  {'maze_maze_x3_1@42': 20, 'maze_maze_x3_1@43': 12}
+ok   L4  608 through            116.1 s cells 17/15 +40  
+ok   L4  609 through            111.4 s cells 17/15 +40  
+ok   L4  610 through            110.2 s cells 17/15 +40  
+ok   L4  611 through             98.1 s cells 15/15 +40  
+ok   L4  612 through             74.1 s cells 11/11 +40  
+ok   L4  613 through             96.9 s cells 13/13 +40  
+ok   L4  614 through            102.6 s cells 15/15 +40  
+ok   L4  615 through             79.4 s cells 11/11 +40  
+48 of 48 through, 6 touched something, 48 with at most 2 cells extra, 89 s on average

@@ -1,0 +1,60 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Floor grid 50 mm
+      Enabled: true
+      Cell Size: 0.05
+      Plane Cell Count: 20
+      Color: 160; 160; 164
+    - Class: rviz_default_plugins/RobotModel
+      Name: Robot
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        History Policy: Keep Last
+        Depth: 1
+      Visual Enabled: true
+      Collision Enabled: false
+    - Class: rviz_default_plugins/TF
+      Name: Part frames (tick to show)
+      Enabled: false
+      Marker Scale: 0.1
+      Show Names: true
+  Global Options:
+    Background Color: 60; 60; 65
+    Fixed Frame: base_footprint
+    Frame Rate: 30
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Measure
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: 3D
+      Distance: 0.55
+      Focal Point: {X: 0.03, Y: 0, Z: 0.03}
+      Pitch: 0.6
+      Yaw: 0.8
+      Near Clip Distance: 0.01
+      Target Frame: base_footprint
+    Saved:
+      - Class: rviz_default_plugins/TopDownOrtho
+        Name: Top view
+        Scale: 2500
+        X: 0.03
+        Y: 0
+        Angle: -1.5708
+        Near Clip Distance: 0.01
+        Target Frame: base_footprint
+Window Geometry:
+  Width: 1200
+  Height: 800

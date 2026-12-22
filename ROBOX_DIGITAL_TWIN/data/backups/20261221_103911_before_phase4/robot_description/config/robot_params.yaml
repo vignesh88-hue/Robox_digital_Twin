@@ -1,0 +1,118 @@
+# RoboX robot settings: the ONE place to change the robot's size, mass and limits.
+#
+# Units: millimetres, grams, degrees, unless the name says otherwise.
+# Origin: the point on the floor midway between the two drive wheels.
+#   x = towards the front casters, y = towards the robot's left, z = up from the floor.
+#
+#   v    the value
+#   est  true  = ESTIMATE. Nobody has measured it on your robot. Replace it when you can.
+#        false = published value or measured from the official XRP drawings; still worth a check.
+#   src  where it comes from:  XRPLib   = value used by the official robot library
+#                              CAD      = measured from the official XRP V1 3D-print files
+#                              DATASHEET = SparkFun DG01D-E motor datasheet or SparkFun motor product page
+#                              REFERENCE = published typical figure, not from the maker
+#                              COMPUTED = calculated from other values
+#                              GUESS    = typical value for this kind of part
+#                              DESIGN   = our own choice, not a property of the robot
+
+wheel:
+  diameter:   {v: 60.0,  est: false, src: "XRPLib wheel_diam = 6.0 cm"}
+  track:      {v: 155.0, est: false, src: "XRPLib wheel_track = 15.5 cm"}
+  width:      {v: 9.1,   est: false, src: "CAD"}
+  mass:       {v: 10.0,  est: true,  src: "GUESS from CAD volume 4.0 cm3 plus tyre and screw"}
+  friction:   {v: 0.9,   est: true,  src: "GUESS rubber O-ring tyre on matte board"}
+  max_speed_m_s:  {v: 0.40, est: true, src: "DESIGN limit below the unloaded 0.44 m/s at 4.5 V (DATASHEET, 140 rpm); measure in Phase 4"}
+  max_accel_m_s2: {v: 1.5,  est: true, src: "GUESS"}
+  max_torque_n_m: {v: 0.098, est: false, src: "DATASHEET, stall at 6 V as measured by SparkFun, 1 kg cm; the maker says 0.15"}
+
+frame:                       # printed chassis, 192.6 x 190.4 mm
+  x_rear:     {v: -46.9, est: false, src: "CAD; axle position inferred from the wheel slot, about +-2 mm"}
+  x_front:    {v: 145.7, est: false, src: "CAD, front of the caster cages"}
+  width:      {v: 190.4, est: false, src: "CAD"}
+  z_bottom:   {v: 17.0,  est: false, src: "CAD, underside of the rails"}
+  z_top:      {v: 42.4,  est: false, src: "CAD, top of the rails"}
+  rail:       {v: 12.7,  est: false, src: "CAD, rail thickness"}
+  front_rail_x: {v: 80.0, est: false, src: "CAD, middle of the front rail"}
+  mass:       {v: 90.0,  est: true,  src: "GUESS; depends on print infill"}
+  com_x:      {v: 36.3,  est: false, src: "CAD, centre of the solid shape; low infill shifts it slightly"}
+  com_z:      {v: 29.5,  est: false, src: "CAD, as above"}
+  # inertia about the centre of mass per unit of mass, in mm2
+  ixx_per_mass: {v: 4551.0, est: false, src: "CAD, solid shape"}
+  iyy_per_mass: {v: 3319.0, est: false, src: "CAD, solid shape"}
+  izz_per_mass: {v: 7753.0, est: false, src: "CAD, solid shape"}
+
+caster:                      # two fixed-position nylon balls at the front
+  x:          {v: 130.95, est: false, src: "CAD"}
+  y:          {v: 80.55,  est: false, src: "CAD"}
+  diameter:   {v: 25.4,   est: false, src: "XRP guide, one inch"}
+  mass:       {v: 9.8,    est: false, src: "COMPUTED, 1 inch nylon ball"}
+  cage_radius: {v: 14.75, est: false, src: "CAD"}
+  friction:   {v: 0.08,   est: true,  src: "GUESS rolling and rubbing drag of the ball in its cage"}
+
+motor:                       # left and right gearmotor with encoder
+  x:          {v: 24.0,  est: true,  src: "DATASHEET, shaft is 16 mm from the end of the 80 mm body; that it faces the front is assumed"}
+  y:          {v: 57.5,  est: true,  src: "CAD, middle of the motor clip"}
+  length:     {v: 80.0,  est: false, src: "DATASHEET, 79.95 with encoder"}
+  width:      {v: 18.8,  est: false, src: "DATASHEET, gearbox; the encoder end is 25.8"}
+  height:     {v: 22.4,  est: false, src: "DATASHEET, gearbox; the rear cover is 25.2"}
+  mass:       {v: 33.0,  est: true,  src: "GUESS"}
+
+battery:                     # 4 Duracell AA alkaline cells (LR6, 1.5 V each, 6 V together) in the underside
+  x:          {v: 28.0,  est: true,  src: "GUESS"}
+  z:          {v: 19.0,  est: true,  src: "GUESS"}
+  length:     {v: 58.0,  est: true,  src: "REFERENCE four AA cells side by side, 14.5 mm each; the layout is assumed"}
+  width:      {v: 52.0,  est: true,  src: "REFERENCE AA length 50.5 plus contacts"}
+  height:     {v: 15.0,  est: true,  src: "REFERENCE AA diameter 14.5 plus clip"}
+  mass:       {v: 102.0, est: true,  src: "REFERENCE four alkaline AA at 23 g, plus GUESS 10 g holder; weigh yours"}
+
+controller:                  # XRP Controller Beta with Pico W
+  x:          {v: 42.5,  est: true,  src: "CAD, middle of the board bay"}
+  z:          {v: 32.0,  est: true,  src: "CAD, top of the bay plus board"}
+  length:     {v: 62.0,  est: true,  src: "CAD, size of the board bay"}
+  width:      {v: 62.0,  est: true,  src: "GUESS"}
+  height:     {v: 8.0,   est: true,  src: "GUESS including parts on the board"}
+  mass:       {v: 55.0,  est: true,  src: "GUESS board 40 g plus cables 15 g"}
+
+imu:                         # chip on the controller board
+  x:          {v: 42.5,  est: true,  src: "GUESS"}
+  y:          {v: 0.0,   est: true,  src: "GUESS"}
+  z:          {v: 34.0,  est: true,  src: "GUESS"}
+
+ultrasonic:                  # HC-SR04, fixed, facing forward
+  x_face:     {v: 114.5, est: true,  src: "CAD, front of the two round transducers"}
+  y:          {v: 0.0,   est: true,  src: "CAD"}
+  z:          {v: 30.0,  est: true,  src: "CAD"}
+  mass:       {v: 14.0,  est: true,  src: "GUESS sensor 9 g plus bracket 5 g"}
+
+line_sensor:                 # two infrared reflectance sensors facing down
+  x:          {v: 70.5,  est: true,  src: "CAD, estimated from the bracket"}
+  spacing:    {v: 22.0,  est: true,  src: "GUESS left to right distance, 20 to 24"}
+  height:     {v: 7.5,   est: true,  src: "GUESS sensor face above the floor"}
+  mass:       {v: 5.0,   est: true,  src: "GUESS"}
+
+servo:                       # the one servo, on the rear rail as in the XRP guide
+  pivot_x:    {v: -40.0, est: true,  src: "CAD, mount clipped to the rear rail"}
+  pivot_y:    {v: 0.0,   est: true,  src: "CAD"}
+  pivot_z:    {v: 65.0,  est: true,  src: "CAD, about 2 mm uncertainty"}
+  mass:       {v: 13.0,  est: true,  src: "GUESS servo 9 g plus printed mount"}
+  # 0 = arm lying flat over the robot, 90 = straight up, 180 = flat out behind.
+  min_angle:  {v: 0.0,   est: true,  src: "CAD, arm would meet the chassis below this"}
+  max_angle:  {v: 180.0, est: true,  src: "XRP guide; servo travel is about 200"}
+  max_speed_deg_s: {v: 500.0, est: true, src: "GUESS 0.12 s per 60 degrees"}
+  max_torque_n_m:  {v: 0.15,  est: true, src: "GUESS small 9 g servo"}
+
+arm:                         # printed hook arm
+  length:     {v: 82.5,  est: false, src: "CAD, pivot to tip"}
+  mass:       {v: 4.5,   est: true,  src: "CAD volume 4.15 cm3 with printed plastic"}
+  thickness:  {v: 4.0,   est: false, src: "CAD, near the pivot"}
+  hook_thickness: {v: 9.9, est: false, src: "CAD, at the hook"}
+  notch_start: {v: 54.0, est: false, src: "CAD, distance from the pivot"}
+  notch_end:   {v: 79.0, est: false, src: "CAD"}
+
+limits:                      # ROBOX 2026 rulebook
+  max_length: {v: 200.0, est: false, src: "Rulebook, arm stowed"}
+  max_width:  {v: 200.0, est: false, src: "Rulebook"}
+  max_height: {v: 60.0,  est: false, src: "Rulebook, arm stowed"}
+  turning_circle: {v: 320.0, est: false, src: "Rulebook, basket lifted"}
+
+drive_command_timeout_s: {v: 0.5, est: false, src: "DESIGN, stop when drive commands stop arriving"}

@@ -1,0 +1,4161 @@
+ok   L2  600 through             63.2 s cells  7/ 7 +40  {'maze_maze_x2_0@42': 12, 'maze_maze_x2_0@43': 11}
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.863, tape 0.940 0.937
+   2.7 s  STATE LINE_FOLLOWING
+  10.6 s  STATE ROADBLOCK_DETECTION
+  10.6 s  STATE ROADBLOCK_CONFIRMATION
+  12.1 s  roadblock; branches [-736]
+  13.6 s  STATE RETURN_TO_MAZE
+   true: junction -1 mm ahead of the axle, the program thinks 0, -1; all [0]
+   probe -1: 51 mm, true: ahead 51, left -4
+  22.2 s  maze branch to the right
+   true: the line direction is 1.5 degrees wrong
+   true: the branch direction is 1.5 degrees wrong
+  23.5 s  STATE MAZE_ENTRANCE
+   true: ahead -14 left 8 angle 1.5; the program thinks ahead -14 left 2 angle 0.2
+  24.9 s  in the maze
+  24.9 s  STATE MAZE_MAPPING
+   look 1: error ahead 0 -> 0, left -6 -> -6
+   quarter None: error ahead 0 -> -7, left -6 -> 2
+   look 2: error ahead -7 -> -0, left 2 -> 2
+   quarter None: error ahead -0 -> -3, left 2 -> -1
+   true: ahead -17 left 7 angle -0.7; the program thinks ahead -14 left 3 angle -1.2
+  30.9 s  cell 1 0
+   look 2: error ahead 3 -> -1, left -4 -> -4
+   quarter None: error ahead -1 -> -5, left -4 -> 1
+   look 1: error ahead -5 -> -5, left 1 -> 1
+   true: ahead -15 left -2 angle -2.8; the program thinks ahead -14 left 5 angle -1.6
+  36.6 s  cell 1 1
+   look 1: error ahead 1 -> 2, left 7 -> 7
+   true: ahead -23 left -10 angle -2.0; the program thinks ahead -13 left 3 angle -0.9
+  39.1 s  cell 1 2
+   look 1: error ahead 10 -> 10, left 13 -> 13
+   true: ahead -29 left -16 angle -2.9; the program thinks ahead -13 left 5 angle -1.8
+  42.1 s  cell 1 3
+   look 2: error ahead 16 -> -1, left 21 -> 21
+   HIT maze_x2_0 42.7 s in turn:213 < quarter:310 < solve:377 < maze:480; ahead -31 left -15 angle -30.9
+   quarter None: error ahead -1 -> -19, left 21 -> 0
+   look 2: error ahead -19 -> -1, left 0 -> 0
+   quarter None: error ahead -1 -> -0, left 0 -> 2
+   quarter None: error ahead -0 -> -1, left 2 -> 2
+   look 1: error ahead -0 -> -0, left 2 -> 2
+   true: ahead -19 left -5 angle -3.4; the program thinks ahead -14 left 6 angle -1.6
+  50.9 s  cell 0 3
+   look 2: error ahead 5 -> 3, left 11 -> 11
+   quarter None: error ahead 3 -> -11, left 11 -> 3
+   look 1: error ahead -11 -> -11, left 3 -> 3
+  52.8 s  STATE MAZE_SOLVING
+   true: ahead -10 left 2 angle -0.3; the program thinks ahead -16 left 2 angle -1.0
+  55.0 s  cell 0 4
+   look 2: error ahead -6 -> 3, left 0 -> 0
+   quarter None: error ahead 3 -> 1, left 0 -> -3
+  56.8 s  STATE MAZE_EXIT
+  56.8 s  maze solved: 7 cells, 31 s
+  61.4 s  STATE LINE_FOLLOWING
+  61.4 s  corner right
+  61.4 s  STATE LINE_REACQUISITION
+  61.4 s  on the line behind the maze
+
+ok   L2  601 through             41.4 s cells  5/ 5 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.863, tape 0.941 0.938
+   2.7 s  STATE LINE_FOLLOWING
+   6.2 s  STATE ROADBLOCK_DETECTION
+   6.2 s  STATE ROADBLOCK_CONFIRMATION
+   7.8 s  roadblock; branches [-34]
+   9.2 s  STATE RETURN_TO_MAZE
+   true: junction 2 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -294, left -12, branch 1
+   probe -1: 55 mm, true: ahead 55, left -2
+  13.6 s  maze branch to the right
+   true: the line direction is 1.8 degrees wrong
+   true: the branch direction is 1.7 degrees wrong
+  14.9 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left 9 angle 1.7; the program thinks ahead -14 left 2 angle 0.2
+  16.2 s  in the maze
+  16.2 s  STATE MAZE_MAPPING
+   look 2: error ahead 1 -> 0, left -7 -> -7
+   quarter None: error ahead 0 -> -8, left -7 -> 2
+   look 1: error ahead -8 -> -9, left 2 -> 2
+   true: ahead -11 left 4 angle -1.8; the program thinks ahead -14 left 5 angle -1.6
+  21.5 s  cell 0 1
+   look 1: error ahead -3 -> -2, left 2 -> 2
+   true: ahead -15 left 3 angle -1.8; the program thinks ahead -13 left 6 angle -1.6
+  24.0 s  cell 0 2
+   look 1: error ahead 2 -> 2, left 3 -> 3
+   true: ahead -18 left 2 angle -1.8; the program thinks ahead -13 left 6 angle -1.7
+  27.0 s  cell 0 3
+   look 1: error ahead 4 -> 4, left 4 -> 4
+  27.2 s  STATE MAZE_SOLVING
+   quarter None: error ahead 4 -> 3, left 4 -> -6
+   look 2: error ahead 3 -> 0, left -6 -> -6
+   quarter None: error ahead 0 -> 5, left -6 -> 0
+   true: ahead -25 left 3 angle -0.5; the program thinks ahead -14 left 3 angle -0.6
+  33.7 s  cell 0 4
+   look 2: error ahead 11 -> -1, left -0 -> -0
+   quarter None: error ahead -1 -> 0, left -0 -> 2
+  34.9 s  STATE MAZE_EXIT
+  34.9 s  maze solved: 5 cells, 18 s
+  39.6 s  STATE LINE_FOLLOWING
+  39.6 s  corner right
+  39.6 s  STATE LINE_REACQUISITION
+  39.6 s  on the line behind the maze
+
+ok   L2  602 through             78.3 s cells  9/ 9 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.863, tape 0.940 0.938
+   2.7 s  STATE LINE_FOLLOWING
+  10.5 s  STATE ROADBLOCK_DETECTION
+  10.5 s  STATE ROADBLOCK_CONFIRMATION
+  12.0 s  roadblock; branches [-724]
+  13.5 s  STATE RETURN_TO_MAZE
+   true: junction -2 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -299, left -8, branch 1
+   probe -1: 51 mm, true: ahead 51, left 1
+  22.2 s  maze branch to the right
+   true: the line direction is 1.9 degrees wrong
+   true: the branch direction is 1.9 degrees wrong
+  23.5 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left 9 angle 1.8; the program thinks ahead -14 left 2 angle -0.1
+  24.8 s  in the maze
+  24.8 s  STATE MAZE_MAPPING
+   look 1: error ahead 1 -> 2, left -7 -> -7
+   quarter None: error ahead 2 -> -8, left -7 -> -2
+   look 2: error ahead -8 -> 3, left -2 -> -2
+   quarter None: error ahead 3 -> 3, left -2 -> 3
+   true: ahead -21 left 6 angle -0.4; the program thinks ahead -14 left 4 angle -1.3
+  31.0 s  cell 1 0
+   look 2: error ahead 7 -> 1, left -2 -> -2
+   quarter None: error ahead 1 -> -3, left -2 -> -0
+   look 1: error ahead -3 -> -3, left -0 -> -0
+   true: ahead -16 left 1 angle -2.5; the program thinks ahead -13 left 5 angle -1.8
+  36.7 s  cell 1 1
+   look 2: error ahead 3 -> -0, left 4 -> 4
+   quarter None: error ahead -0 -> 2, left 4 -> 1
+   look 2: error ahead 2 -> 2, left 1 -> 1
+   quarter None: error ahead 2 -> -1, left 1 -> 0
+   quarter None: error ahead -1 -> -1, left 0 -> -1
+   look 1: error ahead -2 -> -1, left -1 -> -1
+   true: ahead -20 left 10 angle 0.9; the program thinks ahead -14 left 2 angle -0.5
+  47.1 s  cell 2 1
+   look 2: error ahead 7 -> -0, left -8 -> -8
+   quarter None: error ahead -0 -> -9, left -8 -> 1
+   look 1: error ahead -9 -> -9, left 1 -> 1
+   true: ahead -12 left 3 angle -2.3; the program thinks ahead -13 left 6 angle -1.7
+  52.8 s  cell 2 2
+   look 1: error ahead -1 -> -2, left 3 -> 3
+   true: ahead -15 left -2 angle -2.1; the program thinks ahead -13 left 5 angle -1.5
+  55.3 s  cell 2 3
+   look 2: error ahead 2 -> -2, left 7 -> 7
+   quarter None: error ahead -2 -> 5, left 7 -> 3
+   look 1: error ahead 5 -> 5, left 3 -> 3
+   true: ahead -25 left -12 angle -4.3; the program thinks ahead -13 left 5 angle -1.8
+  61.1 s  cell 1 3
+   look 2: error ahead 12 -> 3, left 17 -> 17
+   quarter None: error ahead 3 -> -18, left 17 -> 1
+   look 1: error ahead -18 -> -18, left 1 -> 1
+   true: ahead -3 left 2 angle -0.2; the program thinks ahead -18 left 3 angle -0.3
+  65.8 s  cell 1 4
+   look 2: error ahead -15 -> -0, left 1 -> 1
+   quarter None: error ahead -0 -> 0, left 1 -> 2
+   look 1: error ahead 1 -> 0, left 2 -> 2
+  69.0 s  STATE MAZE_SOLVING
+   true: ahead -21 left -5 angle -2.9; the program thinks ahead -14 left 5 angle -1.6
+  71.3 s  cell 0 4
+  71.8 s  STATE MAZE_EXIT
+  71.8 s  maze solved: 9 cells, 46 s
+  76.5 s  STATE LINE_FOLLOWING
+  76.5 s  corner right
+  76.5 s  STATE LINE_REACQUISITION
+  76.5 s  on the line behind the maze
+
+ok   L2  603 through             49.8 s cells  5/ 5 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.941 0.937
+   2.7 s  STATE LINE_FOLLOWING
+  10.5 s  STATE ROADBLOCK_DETECTION
+  10.5 s  STATE ROADBLOCK_CONFIRMATION
+  12.0 s  roadblock; branches [-699]
+  13.5 s  STATE RETURN_TO_MAZE
+   true: junction 1 mm ahead of the axle, the program thinks 1, -1; all [1]
+   probe -1: 53 mm, true: ahead 54, left -0
+  22.1 s  maze branch to the right
+   true: the line direction is 1.7 degrees wrong
+   true: the branch direction is 1.7 degrees wrong
+  23.4 s  STATE MAZE_ENTRANCE
+   true: ahead -20 left 8 angle 2.2; the program thinks ahead -13 left 2 angle 0.6
+  24.8 s  in the maze
+  24.8 s  STATE MAZE_MAPPING
+   look 2: error ahead 6 -> 1, left -6 -> -6
+   quarter None: error ahead 1 -> -7, left -6 -> 1
+   look 1: error ahead -7 -> -6, left 1 -> 1
+   true: ahead -13 left 4 angle -1.9; the program thinks ahead -14 left 6 angle -1.7
+  29.9 s  cell 0 1
+   look 1: error ahead 0 -> -0, left 2 -> 2
+   true: ahead -19 left 1 angle -1.6; the program thinks ahead -14 left 4 angle -1.3
+  32.4 s  cell 0 2
+   look 1: error ahead 5 -> 5, left 3 -> 3
+   true: ahead -24 left 0 angle -1.8; the program thinks ahead -13 left 5 angle -1.6
+  35.5 s  cell 0 3
+   look 1: error ahead 11 -> 11, left 5 -> 5
+  35.7 s  STATE MAZE_SOLVING
+   quarter None: error ahead 11 -> 4, left 5 -> -12
+   look 2: error ahead 4 -> 2, left -12 -> -12
+   quarter None: error ahead 2 -> 13, left -12 -> 3
+   true: ahead -34 left -1 angle -1.2; the program thinks ahead -13 left 4 angle -1.1
+  42.2 s  cell 0 4
+   look 2: error ahead 21 -> -0, left 5 -> 5
+   quarter None: error ahead -0 -> 3, left 5 -> 2
+  43.4 s  STATE MAZE_EXIT
+  43.4 s  maze solved: 5 cells, 18 s
+  48.0 s  STATE LINE_FOLLOWING
+  48.0 s  corner right
+  48.0 s  STATE LINE_REACQUISITION
+  48.0 s  on the line behind the maze
+
+ok   L2  604 through             63.1 s cells  9/ 9 +40  
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.866 0.862, tape 0.941 0.937
+   2.6 s  STATE LINE_FOLLOWING
+   5.9 s  STATE ROADBLOCK_DETECTION
+   5.9 s  STATE ROADBLOCK_CONFIRMATION
+   7.5 s  roadblock; branches [31]
+   9.0 s  STATE RETURN_TO_MAZE
+   true: junction 31 mm ahead of the axle, the program thinks 31, -1; all [31]
+   pick: ahead -297, left -17, branch 1
+   probe -1: 53 mm, true: ahead 53, left -6
+  12.8 s  maze branch to the right
+   true: the line direction is 1.4 degrees wrong
+   true: the branch direction is 1.3 degrees wrong
+  14.1 s  STATE MAZE_ENTRANCE
+   true: ahead -16 left 7 angle 1.6; the program thinks ahead -14 left 1 angle 0.4
+  15.4 s  in the maze
+  15.4 s  STATE MAZE_MAPPING
+   look 1: error ahead 2 -> 2, left -6 -> -6
+   quarter None: error ahead 2 -> -7, left -6 -> -2
+   look 2: error ahead -6 -> 0, left -2 -> -2
+   quarter None: error ahead 0 -> 2, left -2 -> 1
+   true: ahead -19 left 4 angle -0.8; the program thinks ahead -13 left 3 angle -1.1
+  21.6 s  cell 1 0
+   look 2: error ahead 6 -> 1, left -1 -> -1
+   quarter None: error ahead 1 -> -1, left -1 -> -0
+   look 1: error ahead -2 -> -2, left -0 -> -0
+   true: ahead -17 left -3 angle -2.7; the program thinks ahead -14 left 4 angle -1.3
+  27.3 s  cell 1 1
+   look 2: error ahead 3 -> -1, left 7 -> 7
+   quarter None: error ahead -1 -> 6, left 7 -> 1
+   look 1: error ahead 6 -> 6, left 1 -> 1
+   true: ahead -26 left -15 angle -5.3; the program thinks ahead -13 left 6 angle -1.9
+  33.2 s  cell 0 1
+   look 2: error ahead 13 -> 0, left 21 -> 21
+   quarter None: error ahead 0 -> -20, left 21 -> 0
+   look 1: error ahead -20 -> -21, left 0 -> 0
+   true: ahead 2 left -2 angle -0.1; the program thinks ahead -14 left 2 angle 0.2
+  37.5 s  cell 0 2
+   look 1: error ahead -16 -> -16, left 4 -> 4
+   true: ahead -8 left -2 angle -1.8; the program thinks ahead -17 left 4 angle -1.4
+  40.4 s  cell 0 3
+   look 2: error ahead -9 -> 3, left 6 -> 6
+   quarter None: error ahead 3 -> -7, left 6 -> 2
+   look 1: error ahead -7 -> -7, left 2 -> 2
+   true: ahead -14 left 8 angle 0.3; the program thinks ahead -13 left 4 angle -0.9
+  44.9 s  cell 1 3
+   look 2: error ahead 1 -> 1, left -4 -> -4
+   quarter None: error ahead 1 -> -4, left -4 -> -1
+   look 1: error ahead -4 -> -4, left -1 -> -1
+   true: ahead -15 left 9 angle -1.6; the program thinks ahead -14 left 7 angle -1.6
+  50.6 s  cell 1 4
+   look 2: error ahead 2 -> -1, left -2 -> -2
+   quarter None: error ahead -1 -> -1, left -2 -> 1
+   look 1: error ahead -1 -> -1, left 1 -> 1
+  54.3 s  STATE MAZE_SOLVING
+   true: ahead -15 left -2 angle -2.9; the program thinks ahead -13 left 5 angle -1.7
+  56.7 s  cell 0 4
+  56.7 s  STATE MAZE_EXIT
+  56.7 s  maze solved: 9 cells, 41 s
+  61.4 s  STATE LINE_FOLLOWING
+  61.4 s  corner right
+  61.4 s  STATE LINE_REACQUISITION
+  61.4 s  on the line behind the maze
+
+ok   L2  605 through             60.6 s cells  7/ 7 +40  
+   0.0 s  STATE SELF_TEST
+   2.8 s  floor 0.866 0.862, tape 0.940 0.937
+   2.8 s  STATE LINE_FOLLOWING
+  10.8 s  STATE ROADBLOCK_DETECTION
+  10.8 s  STATE ROADBLOCK_CONFIRMATION
+  12.4 s  roadblock; branches [-760]
+  13.9 s  STATE RETURN_TO_MAZE
+   true: junction 1 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -297, left -11, branch -1
+   probe -1: 54 mm, true: ahead 53, left -1
+  22.7 s  maze branch to the right
+   true: the line direction is 1.6 degrees wrong
+   true: the branch direction is 1.6 degrees wrong
+  24.0 s  STATE MAZE_ENTRANCE
+   true: ahead -16 left 9 angle 1.5; the program thinks ahead -13 left 2 angle 0.0
+  25.3 s  in the maze
+  25.3 s  STATE MAZE_MAPPING
+   look 1: error ahead 3 -> 3, left -7 -> -7
+   quarter None: error ahead 3 -> -8, left -7 -> -1
+   look 2: error ahead -8 -> 0, left -1 -> -1
+   quarter None: error ahead 0 -> 1, left -1 -> 0
+   true: ahead -20 left 7 angle -1.0; the program thinks ahead -14 left 4 angle -1.5
+  31.4 s  cell 1 0
+   look 2: error ahead 6 -> 0, left -3 -> -3
+   quarter None: error ahead 0 -> -3, left -3 -> 0
+   look 1: error ahead -3 -> -3, left 0 -> 0
+   true: ahead -16 left -1 angle -2.9; the program thinks ahead -14 left 7 angle -1.6
+  37.3 s  cell 1 1
+   look 2: error ahead 3 -> -0, left 8 -> 8
+   quarter None: error ahead -0 -> 6, left 8 -> 1
+   look 1: error ahead 6 -> 6, left 1 -> 1
+   true: ahead -30 left -14 angle -5.0; the program thinks ahead -14 left 6 angle -1.8
+  43.3 s  cell 0 1
+   look 2: error ahead 18 -> -1, left 20 -> 20
+   quarter None: error ahead -1 -> -20, left 20 -> -1
+   look 1: error ahead -20 -> -21, left -1 -> -1
+   true: ahead 4 left 3 angle -0.0; the program thinks ahead -14 left 2 angle -0.2
+  47.5 s  cell 0 2
+   look 1: error ahead -17 -> -17, left -1 -> -1
+   true: ahead -5 left 7 angle -1.0; the program thinks ahead -13 left 4 angle -1.2
+  50.5 s  cell 0 3
+   look 1: error ahead -9 -> -8, left -3 -> -3
+  50.8 s  STATE MAZE_SOLVING
+   true: ahead -10 left 9 angle -1.5; the program thinks ahead -13 left 5 angle -1.6
+  53.1 s  cell 0 4
+   look 2: error ahead -3 -> -1, left -4 -> -4
+   quarter None: error ahead -1 -> -4, left -4 -> -0
+  54.4 s  STATE MAZE_EXIT
+  54.4 s  maze solved: 7 cells, 29 s
+  58.9 s  STATE LINE_FOLLOWING
+  58.9 s  corner right
+  58.9 s  STATE LINE_REACQUISITION
+  58.9 s  on the line behind the maze
+
+ok   L2  606 through             57.7 s cells  7/ 7 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.941 0.937
+   2.7 s  STATE LINE_FOLLOWING
+  10.3 s  STATE ROADBLOCK_DETECTION
+  10.3 s  STATE ROADBLOCK_CONFIRMATION
+  11.9 s  roadblock; branches [-661]
+  13.4 s  STATE RETURN_TO_MAZE
+   true: junction -7 mm ahead of the axle, the program thinks 0, -1; all [0]
+   probe -1: 46 mm, true: ahead 47, left -1
+  21.7 s  maze branch to the right
+   true: the line direction is 1.9 degrees wrong
+   true: the branch direction is 1.9 degrees wrong
+  22.9 s  STATE MAZE_ENTRANCE
+   true: ahead -17 left 8 angle 1.9; the program thinks ahead -14 left 1 angle 0.2
+  24.2 s  in the maze
+  24.2 s  STATE MAZE_MAPPING
+   look 2: error ahead 3 -> 2, left -7 -> -7
+   quarter None: error ahead 2 -> -8, left -7 -> -0
+   look 1: error ahead -9 -> -8, left -0 -> -0
+   true: ahead -10 left 6 angle -1.9; the program thinks ahead -13 left 5 angle -1.9
+  29.5 s  cell 0 1
+   look 1: error ahead -3 -> -3, left -1 -> -1
+   true: ahead -18 left 6 angle -1.7; the program thinks ahead -14 left 6 angle -1.7
+  32.0 s  cell 0 2
+   look 2: error ahead 3 -> 1, left -0 -> -0
+   quarter None: error ahead 1 -> 0, left -0 -> 1
+   look 1: error ahead 1 -> 1, left 1 -> 1
+   true: ahead -20 left 12 angle 0.4; the program thinks ahead -13 left 3 angle -1.5
+  36.7 s  cell 1 2
+   look 2: error ahead 7 -> -0, left -9 -> -9
+   quarter None: error ahead -0 -> -9, left -9 -> 1
+   look 1: error ahead -10 -> -10, left 1 -> 1
+   true: ahead -10 left 6 angle -1.6; the program thinks ahead -13 left 8 angle -1.5
+  42.6 s  cell 1 3
+   look 1: error ahead -4 -> -3, left 2 -> 2
+   true: ahead -16 left 2 angle -1.2; the program thinks ahead -14 left 4 angle -1.1
+  45.1 s  cell 1 4
+   look 2: error ahead 2 -> -3, left 2 -> 2
+   quarter None: error ahead -3 -> 3, left 2 -> 3
+   look 1: error ahead 3 -> 3, left 3 -> 3
+  48.7 s  STATE MAZE_SOLVING
+   true: ahead -23 left -1 angle -2.7; the program thinks ahead -14 left 6 angle -1.7
+  51.0 s  cell 0 4
+  51.0 s  STATE MAZE_EXIT
+  51.0 s  maze solved: 7 cells, 26 s
+  55.9 s  STATE LINE_FOLLOWING
+  55.9 s  corner right
+  55.9 s  STATE LINE_REACQUISITION
+  55.9 s  on the line behind the maze
+
+ok   L2  607 through             73.6 s cells  9/ 9 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.865 0.863, tape 0.941 0.938
+   2.7 s  STATE LINE_FOLLOWING
+  10.2 s  STATE ROADBLOCK_DETECTION
+  10.2 s  STATE ROADBLOCK_CONFIRMATION
+  11.8 s  roadblock; branches [-677]
+  13.3 s  STATE RETURN_TO_MAZE
+   true: junction 0 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -297, left -8, branch -1
+   probe -1: 54 mm, true: ahead 53, left 1
+  21.7 s  maze branch to the right
+   true: the line direction is 2.0 degrees wrong
+   true: the branch direction is 1.9 degrees wrong
+  22.9 s  STATE MAZE_ENTRANCE
+   true: ahead -18 left 9 angle 2.4; the program thinks ahead -14 left 1 angle 0.6
+  24.3 s  in the maze
+  24.3 s  STATE MAZE_MAPPING
+   look 2: error ahead 4 -> 1, left -8 -> -8
+   quarter None: error ahead 1 -> -9, left -8 -> 1
+   look 1: error ahead -8 -> -8, left 1 -> 1
+   true: ahead -10 left 6 angle -1.6; the program thinks ahead -13 left 6 angle -1.7
+  29.4 s  cell 0 1
+   look 2: error ahead -3 -> -3, left -0 -> -0
+   quarter None: error ahead -3 -> 1, left -0 -> -2
+   look 1: error ahead 1 -> 1, left -2 -> -2
+   true: ahead -21 left 13 angle 0.9; the program thinks ahead -13 left 3 angle -0.8
+  34.3 s  cell 1 1
+   look 2: error ahead 8 -> 2, left -10 -> -10
+   quarter None: error ahead 2 -> -12, left -10 -> -1
+   look 1: error ahead -12 -> -12, left -1 -> -1
+   true: ahead -8 left 5 angle -2.2; the program thinks ahead -14 left 5 angle -1.7
+  39.5 s  cell 1 2
+   look 2: error ahead -5 -> 1, left 0 -> 0
+   quarter None: error ahead 1 -> -1, left 0 -> 1
+   look 1: error ahead -1 -> -1, left 1 -> 1
+   true: ahead -21 left -10 angle -4.4; the program thinks ahead -14 left 6 angle -1.7
+  45.7 s  cell 0 2
+   look 2: error ahead 7 -> 0, left 16 -> 16
+   quarter None: error ahead 0 -> -15, left 16 -> 0
+   look 1: error ahead -16 -> -16, left 0 -> 0
+   true: ahead -5 left -2 angle -0.8; the program thinks ahead -17 left 3 angle -0.2
+  50.4 s  cell 0 3
+   look 2: error ahead -12 -> -1, left 5 -> 5
+   quarter None: error ahead -1 -> -5, left 5 -> -1
+   look 1: error ahead -5 -> -5, left -1 -> -1
+   true: ahead -16 left 17 angle 1.5; the program thinks ahead -14 left 3 angle -0.8
+  54.9 s  cell 1 3
+   look 2: error ahead 2 -> 1, left -14 -> -14
+   quarter None: error ahead 1 -> -14, left -14 -> 0
+   look 1: error ahead -14 -> -14, left 0 -> 0
+   true: ahead -7 left 8 angle -1.6; the program thinks ahead -17 left 7 angle -1.7
+  60.5 s  cell 1 4
+   look 2: error ahead -10 -> 2, left -1 -> -1
+   quarter None: error ahead 2 -> -4, left -1 -> -1
+   look 1: error ahead -5 -> -5, left -1 -> -1
+  64.4 s  STATE MAZE_SOLVING
+   true: ahead -19 left -11 angle -4.9; the program thinks ahead -14 left 6 angle -1.7
+  66.7 s  cell 0 4
+  66.7 s  STATE MAZE_EXIT
+  66.7 s  maze solved: 9 cells, 42 s
+  71.9 s  STATE LINE_FOLLOWING
+  71.9 s  corner right
+  71.9 s  STATE LINE_REACQUISITION
+  71.9 s  on the line behind the maze
+
+ok   L2  608 through             69.9 s cells  9/ 9 +40  
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.866 0.863, tape 0.940 0.938
+   2.6 s  STATE LINE_FOLLOWING
+   8.2 s  STATE ROADBLOCK_DETECTION
+   8.2 s  STATE ROADBLOCK_CONFIRMATION
+   9.7 s  roadblock; branches [-369]
+  11.2 s  STATE RETURN_TO_MAZE
+   true: junction 1 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -296, left -14, branch 1
+   probe -1: 53 mm, true: ahead 53, left -2
+  17.6 s  maze branch to the right
+   true: the line direction is 1.3 degrees wrong
+   true: the branch direction is 1.3 degrees wrong
+  18.9 s  STATE MAZE_ENTRANCE
+   true: ahead -17 left 8 angle 1.3; the program thinks ahead -14 left 3 angle 0.1
+  20.3 s  in the maze
+  20.3 s  STATE MAZE_MAPPING
+   look 1: error ahead 3 -> 3, left -5 -> -5
+   quarter None: error ahead 3 -> -5, left -5 -> -3
+   look 2: error ahead -6 -> 0, left -3 -> -3
+   quarter None: error ahead 0 -> 4, left -3 -> 1
+   true: ahead -21 left 5 angle -0.7; the program thinks ahead -13 left 3 angle -1.2
+  26.5 s  cell 1 0
+   look 1: error ahead 7 -> 7, left -2 -> -2
+   quarter None: error ahead 7 -> -3, left -2 -> -7
+   look 2: error ahead -3 -> -3, left -7 -> -7
+   quarter None: error ahead -3 -> 7, left -7 -> -2
+   true: ahead -26 left 6 angle -0.6; the program thinks ahead -13 left 3 angle -1.0
+  33.0 s  cell 2 0
+   look 2: error ahead 12 -> -0, left -3 -> -3
+   quarter None: error ahead -0 -> -4, left -3 -> -1
+   look 1: error ahead -4 -> -3, left -1 -> -1
+   true: ahead -15 left -1 angle -3.0; the program thinks ahead -14 left 5 angle -1.8
+  38.5 s  cell 2 1
+   look 2: error ahead 2 -> -0, left 6 -> 6
+   quarter None: error ahead -0 -> 4, left 6 -> -1
+   look 1: error ahead 4 -> 4, left -1 -> -1
+   true: ahead -25 left -9 angle -4.5; the program thinks ahead -14 left 6 angle -1.7
+  44.5 s  cell 1 1
+   look 2: error ahead 11 -> 2, left 15 -> 15
+   quarter None: error ahead 2 -> -17, left 15 -> 1
+   look 1: error ahead -17 -> -17, left 1 -> 1
+   true: ahead -3 left -2 angle -1.1; the program thinks ahead -14 left 2 angle -0.8
+  48.8 s  cell 1 2
+   look 1: error ahead -11 -> -11, left 4 -> 4
+   true: ahead -9 left -3 angle -1.4; the program thinks ahead -13 left 3 angle -1.1
+  51.8 s  cell 1 3
+   look 1: error ahead -4 -> -5, left 6 -> 6
+   true: ahead -14 left -4 angle -1.3; the program thinks ahead -13 left 4 angle -1.1
+  54.3 s  cell 1 4
+   look 2: error ahead 1 -> -0, left 8 -> 8
+   quarter None: error ahead -0 -> -8, left 8 -> -1
+   look 1: error ahead -8 -> -8, left -1 -> -1
+   quarter None: error ahead -8 -> -1, left -1 -> 8
+   quarter None: error ahead -1 -> 8, left 8 -> -1
+   look 1: error ahead 8 -> 9, left -1 -> -1
+  60.9 s  STATE MAZE_SOLVING
+   true: ahead -29 left -3 angle -2.8; the program thinks ahead -13 left 5 angle -1.4
+  63.2 s  cell 0 4
+  63.6 s  STATE MAZE_EXIT
+  63.6 s  maze solved: 9 cells, 43 s
+  68.1 s  STATE LINE_FOLLOWING
+  68.1 s  corner right
+  68.1 s  STATE LINE_REACQUISITION
+  68.1 s  on the line behind the maze
+
+ok   L2  609 through             64.8 s cells  9/ 9 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.941 0.938
+   2.7 s  STATE LINE_FOLLOWING
+   6.3 s  STATE ROADBLOCK_DETECTION
+   6.3 s  STATE ROADBLOCK_CONFIRMATION
+   7.8 s  roadblock; branches [-18]
+   9.3 s  STATE RETURN_TO_MAZE
+   true: junction 0 mm ahead of the axle, the program thinks 1, -1; all [1]
+   probe -1: 52 mm, true: ahead 54, left -2
+  13.4 s  maze branch to the right
+   true: the line direction is 1.8 degrees wrong
+   true: the branch direction is 1.8 degrees wrong
+  14.6 s  STATE MAZE_ENTRANCE
+   true: ahead -17 left 9 angle 1.6; the program thinks ahead -14 left 2 angle -0.1
+  16.0 s  in the maze
+  16.0 s  STATE MAZE_MAPPING
+   look 2: error ahead 3 -> 2, left -7 -> -7
+   quarter None: error ahead 2 -> -8, left -7 -> -1
+   look 1: error ahead -8 -> -7, left -1 -> -1
+   true: ahead -11 left 8 angle -1.9; the program thinks ahead -14 left 6 angle -1.6
+  21.2 s  cell 0 1
+   look 2: error ahead -3 -> 4, left -2 -> -2
+   quarter None: error ahead 4 -> 2, left -2 -> 5
+   look 1: error ahead 2 -> 2, left 5 -> 5
+   true: ahead -22 left 0 angle 0.1; the program thinks ahead -13 left 2 angle -0.6
+  26.2 s  cell 1 1
+   look 2: error ahead 9 -> 1, left 2 -> 2
+   quarter None: error ahead 1 -> -0, left 2 -> -1
+   look 1: error ahead -0 -> 1, left -1 -> -1
+   true: ahead -22 left -3 angle -3.7; the program thinks ahead -14 left 6 angle -1.8
+  31.4 s  cell 1 2
+   look 2: error ahead 9 -> -0, left 9 -> 9
+   quarter None: error ahead -0 -> 7, left 9 -> 1
+   look 1: error ahead 7 -> 8, left 1 -> 1
+   true: ahead -27 left -9 angle -4.1; the program thinks ahead -13 left 6 angle -1.5
+  37.2 s  cell 0 2
+   look 2: error ahead 14 -> 1, left 15 -> 15
+   quarter None: error ahead 1 -> -15, left 15 -> 0
+   look 1: error ahead -15 -> -15, left 0 -> 0
+   true: ahead -11 left -4 angle -0.7; the program thinks ahead -20 left 1 angle -0.1
+  41.8 s  cell 0 3
+   look 2: error ahead -9 -> 1, left 5 -> 5
+   quarter None: error ahead 1 -> -5, left 5 -> -0
+   look 1: error ahead -5 -> -6, left -0 -> -0
+   true: ahead -15 left 13 angle 1.3; the program thinks ahead -13 left 2 angle -0.7
+  46.2 s  cell 1 3
+   look 2: error ahead 2 -> -1, left -11 -> -11
+   quarter None: error ahead -1 -> -11, left -11 -> 3
+   look 1: error ahead -11 -> -11, left 3 -> 3
+   true: ahead -8 left 6 angle -1.5; the program thinks ahead -14 left 5 angle -1.9
+  51.8 s  cell 1 4
+   look 2: error ahead -5 -> 3, left -1 -> -1
+   quarter None: error ahead 3 -> -1, left -1 -> -1
+   look 1: error ahead -1 -> -1, left -1 -> -1
+  55.6 s  STATE MAZE_SOLVING
+   true: ahead -19 left -6 angle -3.8; the program thinks ahead -13 left 5 angle -1.8
+  57.9 s  cell 0 4
+  57.9 s  STATE MAZE_EXIT
+  57.9 s  maze solved: 9 cells, 41 s
+  63.0 s  STATE LINE_FOLLOWING
+  63.0 s  corner right
+  63.0 s  STATE LINE_REACQUISITION
+  63.0 s  on the line behind the maze
+
+ok   L2  610 through             51.1 s cells  7/ 7 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.941 0.938
+   2.7 s  STATE LINE_FOLLOWING
+   6.3 s  STATE ROADBLOCK_DETECTION
+   6.3 s  STATE ROADBLOCK_CONFIRMATION
+   7.8 s  roadblock; branches [-30]
+   9.3 s  STATE RETURN_TO_MAZE
+   true: junction -0 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -297, left -10, branch 1
+   probe -1: 52 mm, true: ahead 53, left -1
+  13.5 s  maze branch to the right
+   true: the line direction is 1.9 degrees wrong
+   true: the branch direction is 1.9 degrees wrong
+  14.8 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left 9 angle 2.1; the program thinks ahead -14 left 1 angle 0.3
+  16.1 s  in the maze
+  16.1 s  STATE MAZE_MAPPING
+   look 1: error ahead 1 -> 2, left -8 -> -8
+   quarter None: error ahead 2 -> -8, left -8 -> -1
+   look 2: error ahead -8 -> 1, left -1 -> -1
+   quarter None: error ahead 1 -> 1, left -1 -> 1
+   true: ahead -21 left 7 angle 0.6; the program thinks ahead -14 left 3 angle -0.4
+  22.3 s  cell 1 0
+   look 2: error ahead 8 -> -1, left -4 -> -4
+   quarter None: error ahead -1 -> -5, left -4 -> 2
+   look 1: error ahead -5 -> -5, left 2 -> 2
+   true: ahead -14 left -1 angle -2.5; the program thinks ahead -13 left 6 angle -1.6
+  27.9 s  cell 1 1
+   look 1: error ahead 1 -> 1, left 7 -> 7
+   true: ahead -21 left -8 angle -2.7; the program thinks ahead -13 left 5 angle -1.7
+  30.4 s  cell 1 2
+   look 2: error ahead 7 -> 1, left 13 -> 13
+   quarter None: error ahead 1 -> 11, left 13 -> -1
+   look 1: error ahead 10 -> 11, left -1 -> -1
+   true: ahead -33 left -11 angle -4.7; the program thinks ahead -13 left 5 angle -1.7
+  36.3 s  cell 0 2
+   look 2: error ahead 20 -> -4, left 16 -> 15
+   quarter None: error ahead -4 -> -17, left 15 -> -5
+   look 1: error ahead -17 -> -17, left -5 -> -5
+   true: ahead -2 left 8 angle 0.6; the program thinks ahead -13 left 1 angle -0.1
+  41.1 s  cell 0 3
+   look 1: error ahead -11 -> -11, left -7 -> -7
+  41.4 s  STATE MAZE_SOLVING
+   true: ahead -5 left 15 angle -1.1; the program thinks ahead -14 left 4 angle -1.7
+  43.6 s  cell 0 4
+   look 2: error ahead -8 -> 1, left -11 -> -11
+   quarter None: error ahead 1 -> -11, left -11 -> -1
+  45.0 s  STATE MAZE_EXIT
+  45.0 s  maze solved: 7 cells, 28 s
+  49.4 s  STATE LINE_FOLLOWING
+  49.4 s  corner right
+  49.4 s  STATE LINE_REACQUISITION
+  49.4 s  on the line behind the maze
+
+ok   L2  611 through             40.9 s cells  5/ 5 +40  
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.866 0.862, tape 0.940 0.938
+   2.6 s  STATE LINE_FOLLOWING
+   6.1 s  STATE ROADBLOCK_DETECTION
+   6.1 s  STATE ROADBLOCK_CONFIRMATION
+   7.7 s  roadblock; branches [14]
+   9.2 s  STATE RETURN_TO_MAZE
+   true: junction 14 mm ahead of the axle, the program thinks 14, -1; all [14]
+   probe -1: 53 mm, true: ahead 53, left -5
+  13.1 s  maze branch to the right
+   true: the line direction is 2.0 degrees wrong
+   true: the branch direction is 2.0 degrees wrong
+  14.4 s  STATE MAZE_ENTRANCE
+   true: ahead -14 left 10 angle 2.1; the program thinks ahead -14 left 2 angle 0.2
+  15.8 s  in the maze
+  15.8 s  STATE MAZE_MAPPING
+   look 2: error ahead 0 -> -1, left -8 -> -8
+   quarter None: error ahead -1 -> -8, left -8 -> 1
+   look 1: error ahead -8 -> -9, left 1 -> 1
+   true: ahead -11 left 5 angle -1.5; the program thinks ahead -13 left 5 angle -1.7
+  21.0 s  cell 0 1
+   look 1: error ahead -3 -> -2, left 0 -> 0
+   true: ahead -15 left 7 angle -1.3; the program thinks ahead -14 left 6 angle -1.5
+  23.6 s  cell 0 2
+   look 1: error ahead 0 -> 0, left -1 -> -1
+   true: ahead -20 left 7 angle -1.1; the program thinks ahead -14 left 5 angle -1.4
+  26.6 s  cell 0 3
+   look 1: error ahead 6 -> 7, left -2 -> -2
+  26.9 s  STATE MAZE_SOLVING
+   quarter None: error ahead 7 -> -3, left -2 -> -7
+   look 2: error ahead -3 -> 1, left -7 -> -7
+   quarter None: error ahead 1 -> 8, left -7 -> 1
+   true: ahead -25 left 4 angle -1.1; the program thinks ahead -14 left 4 angle -1.4
+  33.4 s  cell 0 4
+   look 2: error ahead 11 -> -0, left 0 -> 0
+   quarter None: error ahead -0 -> -1, left 0 -> 1
+  34.6 s  STATE MAZE_EXIT
+  34.6 s  maze solved: 5 cells, 18 s
+  39.1 s  STATE LINE_FOLLOWING
+  39.1 s  corner right
+  39.1 s  STATE LINE_REACQUISITION
+  39.1 s  on the line behind the maze
+
+ok   L2  612 through             75.3 s cells  9/ 9 +40  
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.866 0.862, tape 0.940 0.938
+   2.6 s  STATE LINE_FOLLOWING
+  10.5 s  STATE ROADBLOCK_DETECTION
+  10.5 s  STATE ROADBLOCK_CONFIRMATION
+  12.1 s  roadblock; branches [-700]
+  13.6 s  STATE RETURN_TO_MAZE
+   true: junction 4 mm ahead of the axle, the program thinks 0, -1; all [0]
+   probe -1: 56 mm, true: ahead 57, left 1
+  22.2 s  maze branch to the right
+   true: the line direction is 1.7 degrees wrong
+   true: the branch direction is 1.7 degrees wrong
+  23.5 s  STATE MAZE_ENTRANCE
+   true: ahead -16 left 7 angle 2.5; the program thinks ahead -14 left -0 angle 0.9
+  24.8 s  in the maze
+  24.8 s  STATE MAZE_MAPPING
+   look 1: error ahead 3 -> 2, left -7 -> -7
+   quarter None: error ahead 2 -> -8, left -7 -> -2
+   look 2: error ahead -8 -> 4, left -2 -> -2
+   quarter None: error ahead 4 -> 2, left -2 -> 4
+   true: ahead -24 left 2 angle -0.0; the program thinks ahead -13 left 3 angle -0.6
+  30.4 s  cell 1 0
+   look 2: error ahead 11 -> 2, left 1 -> 1
+   quarter None: error ahead 2 -> -1, left 1 -> -1
+   look 1: error ahead 0 -> 0, left -1 -> -1
+   true: ahead -21 left 1 angle -2.6; the program thinks ahead -14 left 6 angle -1.5
+  36.1 s  cell 1 1
+   look 2: error ahead 7 -> 3, left 5 -> 5
+   quarter None: error ahead 3 -> 3, left 5 -> -3
+   look 2: error ahead 3 -> 2, left -3 -> -3
+   quarter None: error ahead 2 -> 4, left -3 -> 2
+   quarter None: error ahead 5 -> -3, left 2 -> 3
+   look 1: error ahead -3 -> -4, left 3 -> 3
+   true: ahead -18 left 4 angle 0.4; the program thinks ahead -14 left 3 angle -0.6
+  46.3 s  cell 2 1
+   look 2: error ahead 4 -> 2, left -1 -> -1
+   quarter None: error ahead 2 -> -1, left -1 -> -3
+   look 1: error ahead -2 -> -2, left -3 -> -3
+   true: ahead -17 left 2 angle -2.6; the program thinks ahead -14 left 5 angle -1.6
+  52.2 s  cell 2 2
+   look 2: error ahead 3 -> 2, left 3 -> 3
+   quarter None: error ahead 2 -> 1, left 3 -> -2
+   look 1: error ahead 1 -> 1, left -2 -> -2
+   true: ahead -23 left -10 angle -4.5; the program thinks ahead -13 left 5 angle -1.4
+  57.6 s  cell 1 2
+   look 1: error ahead 10 -> 10, left 15 -> 15
+   true: ahead -27 left -29 angle -4.5; the program thinks ahead -13 left 5 angle -1.5
+  60.6 s  cell 0 2
+   look 2: error ahead 14 -> -4, left 34 -> 34
+   quarter None: error ahead -4 -> -34, left 34 -> -4
+   look 1: error ahead -34 -> -34, left -4 -> -4
+   true: ahead 15 left 5 angle -0.0; the program thinks ahead -14 left 1 angle -0.3
+  64.9 s  cell 0 3
+   look 1: error ahead -28 -> -28, left -4 -> -4
+  65.6 s  STATE MAZE_SOLVING
+   true: ahead -5 left 11 angle -0.1; the program thinks ahead -29 left 5 angle -0.4
+  67.6 s  cell 0 4
+   look 2: error ahead -24 -> -2, left -6 -> -6
+   quarter None: error ahead -2 -> -6, left -6 -> 2
+  69.0 s  STATE MAZE_EXIT
+  69.0 s  maze solved: 9 cells, 44 s
+  73.5 s  STATE LINE_FOLLOWING
+  73.5 s  corner right
+  73.5 s  STATE LINE_REACQUISITION
+  73.5 s  on the line behind the maze
+
+ok   L2  613 through             77.8 s cells  9/ 9 +40  {'maze_maze_y5_0@68': 37, 'maze_maze_y5_0@69': 9}
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.865 0.862, tape 0.940 0.937
+   2.6 s  STATE LINE_FOLLOWING
+  10.5 s  STATE ROADBLOCK_DETECTION
+  10.5 s  STATE ROADBLOCK_CONFIRMATION
+  12.1 s  roadblock; branches [-712]
+  13.6 s  STATE RETURN_TO_MAZE
+   true: junction -2 mm ahead of the axle, the program thinks 0, -1; all [0]
+   probe -1: 50 mm, true: ahead 49, left -3
+  22.1 s  maze branch to the right
+   true: the line direction is 1.5 degrees wrong
+   true: the branch direction is 1.4 degrees wrong
+  23.4 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left 8 angle 1.0; the program thinks ahead -13 left 2 angle -0.3
+  24.7 s  in the maze
+  24.7 s  STATE MAZE_MAPPING
+   look 2: error ahead 2 -> 3, left -6 -> -6
+   quarter None: error ahead 3 -> -5, left -6 -> -3
+   look 1: error ahead -6 -> -6, left -3 -> -3
+   true: ahead -14 left 8 angle -2.1; the program thinks ahead -13 left 7 angle -1.6
+  30.0 s  cell 0 1
+   look 1: error ahead 0 -> -0, left -1 -> -1
+   true: ahead -20 left 1 angle -1.8; the program thinks ahead -13 left 4 angle -1.3
+  32.5 s  cell 0 2
+   look 2: error ahead 6 -> 3, left 3 -> 3
+   quarter None: error ahead 3 -> -2, left 3 -> 2
+   look 1: error ahead -2 -> -2, left 2 -> 2
+   true: ahead -18 left 7 angle 1.2; the program thinks ahead -13 left 2 angle -0.4
+  37.3 s  cell 1 2
+   look 2: error ahead 5 -> -2, left -5 -> -5
+   quarter None: error ahead -2 -> -5, left -5 -> 3
+   look 1: error ahead -6 -> -6, left 3 -> 3
+   true: ahead -13 left 1 angle -2.2; the program thinks ahead -14 left 5 angle -1.9
+  43.0 s  cell 1 3
+   look 2: error ahead -1 -> 2, left 4 -> 4
+   quarter None: error ahead 2 -> 2, left 4 -> -2
+   look 2: error ahead 2 -> 4, left -2 -> -2
+   quarter None: error ahead 4 -> 1, left -2 -> 4
+   quarter None: error ahead 1 -> -5, left 4 -> 2
+   look 1: error ahead -5 -> -5, left 2 -> 2
+   true: ahead -14 left 6 angle 0.1; the program thinks ahead -14 left 3 angle -0.9
+  53.4 s  cell 2 3
+   look 2: error ahead 0 -> 0, left -3 -> -3
+   quarter None: error ahead 0 -> -5, left -3 -> 0
+   look 1: error ahead -4 -> -4, left 0 -> 0
+   true: ahead -16 left 4 angle -2.1; the program thinks ahead -14 left 7 angle -1.5
+  59.3 s  cell 2 4
+   look 2: error ahead 2 -> -0, left 3 -> 3
+   quarter None: error ahead -0 -> 1, left 3 -> -0
+   look 1: error ahead 1 -> 1, left -0 -> -0
+   true: ahead -21 left -7 angle -3.7; the program thinks ahead -14 left 6 angle -1.5
+  64.9 s  cell 1 4
+   look 1: error ahead 6 -> 6, left 12 -> 12
+  65.7 s  STATE MAZE_SOLVING
+   true: ahead -26 left -21 angle -3.9; the program thinks ahead -13 left 5 angle -1.8
+  68.0 s  cell 0 4
+   HIT maze_y5_0 68.3 s in turn:213 < quarter:310 < solve:403 < maze:480; ahead -29 left -20 angle -27.2
+   quarter None: error ahead 13 -> -24, left 26 -> 12
+   look 2: error ahead -24 -> 2, left 12 -> 12
+   quarter None: error ahead 2 -> 13, left 12 -> -2
+  71.0 s  STATE MAZE_EXIT
+  71.0 s  maze solved: 9 cells, 46 s
+  76.0 s  STATE LINE_FOLLOWING
+  76.0 s  corner right
+  76.0 s  STATE LINE_REACQUISITION
+  76.0 s  on the line behind the maze
+
+ok   L2  614 through             68.6 s cells  9/ 9 +40  {'maze_maze_x3_0@45': 29, 'maze_maze_x3_0@46': 2}
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.863, tape 0.941 0.937
+   2.7 s  STATE LINE_FOLLOWING
+   8.5 s  STATE ROADBLOCK_DETECTION
+   8.5 s  STATE ROADBLOCK_CONFIRMATION
+  10.0 s  roadblock; branches [-390]
+  11.5 s  STATE RETURN_TO_MAZE
+   true: junction 1 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -296, left -10, branch 1
+   probe -1: 54 mm, true: ahead 54, left 0
+  18.1 s  maze branch to the right
+   true: the line direction is 1.7 degrees wrong
+   true: the branch direction is 1.7 degrees wrong
+  19.4 s  STATE MAZE_ENTRANCE
+   true: ahead -17 left 8 angle 2.2; the program thinks ahead -14 left 1 angle 0.7
+  20.7 s  in the maze
+  20.7 s  STATE MAZE_MAPPING
+   look 1: error ahead 2 -> 3, left -7 -> -7
+   quarter None: error ahead 3 -> -8, left -7 -> -1
+   look 2: error ahead -9 -> 2, left -1 -> -1
+   quarter None: error ahead 2 -> 2, left -1 -> 2
+   true: ahead -20 left 3 angle -0.7; the program thinks ahead -13 left 4 angle -1.1
+  26.9 s  cell 1 0
+   look 1: error ahead 7 -> 7, left 1 -> 1
+   quarter None: error ahead 7 -> 1, left 1 -> -6
+   look 2: error ahead 0 -> -1, left -6 -> -6
+   quarter None: error ahead -1 -> 5, left -6 -> -2
+   true: ahead -24 left 8 angle -1.2; the program thinks ahead -14 left 4 angle -1.7
+  33.5 s  cell 2 0
+   look 2: error ahead 11 -> -1, left -4 -> -4
+   quarter None: error ahead -1 -> -4, left -4 -> 1
+   look 1: error ahead -4 -> -5, left 1 -> 1
+   true: ahead -17 left -2 angle -3.0; the program thinks ahead -13 left 5 angle -1.8
+  39.1 s  cell 2 1
+   look 1: error ahead 4 -> 4, left 7 -> 7
+   true: ahead -24 left -10 angle -2.8; the program thinks ahead -13 left 5 angle -1.6
+  41.7 s  cell 2 2
+   look 1: error ahead 11 -> 11, left 15 -> 15
+   true: ahead -29 left -17 angle -2.7; the program thinks ahead -13 left 5 angle -1.6
+  44.6 s  cell 2 3
+   look 2: error ahead 16 -> 0, left 22 -> 22
+   HIT maze_x3_0 45.2 s in turn:213 < quarter:310 < solve:377 < maze:480; ahead -32 left -16 angle -29.6
+   quarter None: error ahead 0 -> -20, left 22 -> 1
+   look 2: error ahead -20 -> 2, left 1 -> 1
+   quarter None: error ahead 2 -> 1, left 1 -> -2
+   quarter None: error ahead 1 -> -3, left -2 -> -1
+   look 1: error ahead -3 -> -3, left -1 -> -1
+   true: ahead -17 left 4 angle -2.4; the program thinks ahead -14 left 7 angle -1.6
+  53.6 s  cell 1 3
+   look 1: error ahead 3 -> 3, left 3 -> 3
+   true: ahead -23 left -4 angle -2.2; the program thinks ahead -14 left 4 angle -1.3
+  56.1 s  cell 0 3
+   look 2: error ahead 9 -> -1, left 8 -> 8
+   quarter None: error ahead -1 -> -8, left 8 -> -1
+   look 1: error ahead -8 -> -8, left -1 -> -1
+  58.7 s  STATE MAZE_SOLVING
+   true: ahead -11 left 6 angle 0.2; the program thinks ahead -13 left 2 angle -0.7
+  61.0 s  cell 0 4
+   look 2: error ahead -2 -> -0, left -4 -> -4
+   quarter None: error ahead -0 -> -6, left -4 -> 2
+  62.2 s  STATE MAZE_EXIT
+  62.2 s  maze solved: 9 cells, 41 s
+  66.8 s  STATE LINE_FOLLOWING
+  66.8 s  corner right
+  66.8 s  STATE LINE_REACQUISITION
+  66.8 s  on the line behind the maze
+
+ok   L2  615 through             63.8 s cells  7/ 7 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.865 0.862, tape 0.940 0.938
+   2.7 s  STATE LINE_FOLLOWING
+  10.8 s  STATE ROADBLOCK_DETECTION
+  10.8 s  STATE ROADBLOCK_CONFIRMATION
+  12.4 s  roadblock; branches [-753]
+  13.9 s  STATE RETURN_TO_MAZE
+   true: junction 4 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -293, left -10, branch -1
+   probe -1: 56 mm, true: ahead 57, left -1
+  22.9 s  maze branch to the right
+   true: the line direction is 1.8 degrees wrong
+   true: the branch direction is 1.8 degrees wrong
+  24.2 s  STATE MAZE_ENTRANCE
+   true: ahead -17 left 9 angle 1.9; the program thinks ahead -14 left 1 angle 0.3
+  25.5 s  in the maze
+  25.5 s  STATE MAZE_MAPPING
+   look 1: error ahead 4 -> 3, left -8 -> -8
+   quarter None: error ahead 3 -> -8, left -8 -> -5
+   look 2: error ahead -8 -> -1, left -5 -> -5
+   quarter None: error ahead -1 -> 5, left -5 -> -1
+   true: ahead -21 left 11 angle -0.8; the program thinks ahead -13 left 5 angle -1.8
+  31.7 s  cell 1 0
+   look 2: error ahead 8 -> 2, left -6 -> -6
+   quarter None: error ahead 2 -> -6, left -6 -> -2
+   look 1: error ahead -6 -> -6, left -3 -> -3
+   true: ahead -13 left 4 angle -2.6; the program thinks ahead -13 left 6 angle -1.9
+  37.6 s  cell 1 1
+   look 1: error ahead -0 -> -0, left 2 -> 2
+   true: ahead -21 left -1 angle -2.3; the program thinks ahead -13 left 5 angle -1.6
+  40.2 s  cell 1 2
+   look 1: error ahead 8 -> 8, left 6 -> 6
+   true: ahead -27 left -5 angle -2.0; the program thinks ahead -13 left 4 angle -1.4
+  43.1 s  cell 1 3
+   look 2: error ahead 14 -> -0, left 10 -> 10
+   quarter None: error ahead -0 -> -10, left 10 -> 1
+   look 2: error ahead -10 -> 0, left 1 -> 1
+   quarter None: error ahead 0 -> 0, left 1 -> 0
+   quarter None: error ahead 0 -> -3, left 0 -> 0
+   look 1: error ahead -2 -> -2, left 0 -> 0
+   true: ahead -18 left -5 angle -3.4; the program thinks ahead -13 left 6 angle -1.5
+  51.8 s  cell 0 3
+   look 2: error ahead 5 -> -1, left 11 -> 11
+   quarter None: error ahead -1 -> -10, left 11 -> 0
+   look 1: error ahead -10 -> -11, left 0 -> 0
+  53.7 s  STATE MAZE_SOLVING
+   true: ahead -7 left 5 angle -0.2; the program thinks ahead -13 left 3 angle -0.9
+  56.0 s  cell 0 4
+   look 2: error ahead -6 -> -2, left -2 -> -2
+   quarter None: error ahead -2 -> -3, left -2 -> 3
+  57.6 s  STATE MAZE_EXIT
+  57.6 s  maze solved: 7 cells, 32 s
+  62.0 s  STATE LINE_FOLLOWING
+  62.0 s  corner right
+  62.0 s  STATE LINE_REACQUISITION
+  62.0 s  on the line behind the maze
+
+ok   L3  600 through            116.8 s cells 17/17 +40  {'maze_maze_y2_0@41': 16, 'maze_maze_y2_0@42': 1, 'maze_maze_x5_0@77': 27, 'wall_wall_0@77': 11}
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.863, tape 0.940 0.937
+   2.7 s  STATE LINE_FOLLOWING
+  10.3 s  STATE ROADBLOCK_DETECTION
+  10.3 s  STATE ROADBLOCK_CONFIRMATION
+  11.8 s  roadblock; branches [-656]
+  13.3 s  STATE RETURN_TO_MAZE
+   true: junction -24 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -323, left -13, branch 1
+   probe -1: None mm, true: ahead 27, left -2
+   pick: ahead -325, left 6, branch 1
+   probe 1: None mm, true: ahead 25, left -1
+   pick: ahead -298, left -9, branch 1
+   probe -1: None mm, true: ahead 52, left 2
+   pick: ahead -349, left -11, branch 1
+   probe -1: None mm, true: ahead 1, left 1
+   pick: ahead -300, left 6, branch 1
+   probe 1: 48 mm, true: ahead 50, left -1
+  27.9 s  maze branch to the left
+   true: the line direction is -2.2 degrees wrong
+   true: the branch direction is -2.2 degrees wrong
+  29.1 s  STATE MAZE_ENTRANCE
+   true: ahead -17 left -10 angle -1.5; the program thinks ahead -14 left 0 angle 0.9
+  30.5 s  in the maze
+  30.5 s  STATE MAZE_MAPPING
+   look 2: error ahead 3 -> 2, left 10 -> 10
+   quarter None: error ahead 2 -> -9, left 10 -> 2
+   look 1: error ahead -9 -> -8, left 2 -> 2
+   true: ahead -10 left -6 angle -0.9; the program thinks ahead -14 left 2 angle -0.1
+  34.9 s  cell 0 1
+   look 2: error ahead -3 -> -1, left 8 -> 8
+   quarter None: error ahead -1 -> 8, left 8 -> 2
+   look 1: error ahead 7 -> 7, left 2 -> 2
+   true: ahead -27 left -10 angle -4.1; the program thinks ahead -13 left 7 angle -1.6
+  40.7 s  cell 1 1
+   look 1: error ahead 14 -> 14, left 17 -> 17
+   HIT maze_y2_0 41.4 s in turn:213 < quarter:310 < solve:394 < maze:480; ahead -29 left -10 angle -34.4
+   quarter None: error ahead 14 -> -17, left 17 -> 13
+   look 2: error ahead -17 -> 2, left 12 -> 13
+   quarter None: error ahead 2 -> 13, left 13 -> -3
+   true: ahead -33 left 6 angle -1.5; the program thinks ahead -13 left 4 angle -1.3
+  46.3 s  cell 2 1
+   look 2: error ahead 20 -> 3, left -2 -> -2
+   quarter None: error ahead 3 -> 1, left -2 -> 3
+   look 2: error ahead 1 -> 1, left 3 -> 3
+   quarter None: error ahead 1 -> 3, left 3 -> -1
+   quarter None: error ahead 3 -> -1, left -1 -> -5
+   look 1: error ahead -1 -> -1, left -5 -> -5
+   true: ahead -17 left 10 angle -1.7; the program thinks ahead -14 left 6 angle -1.5
+  55.0 s  cell 2 0
+   look 2: error ahead 3 -> 0, left -4 -> -4
+   quarter None: error ahead 0 -> 2, left -4 -> -1
+   look 1: error ahead 3 -> 2, left -1 -> -1
+   true: ahead -21 left 5 angle 0.5; the program thinks ahead -14 left 2 angle 0.1
+  59.8 s  cell 3 0
+   look 1: error ahead 7 -> 7, left -3 -> -3
+   quarter None: error ahead 7 -> 2, left -3 -> 6
+   look 2: error ahead 2 -> -0, left 6 -> 6
+   quarter None: error ahead -0 -> 6, left 6 -> 1
+   true: ahead -25 left 7 angle -0.9; the program thinks ahead -14 left 5 angle -1.2
+  65.8 s  cell 4 0
+   look 2: error ahead 11 -> -0, left -2 -> -2
+   quarter None: error ahead -0 -> 2, left -2 -> -0
+   look 1: error ahead 2 -> 1, left -0 -> -0
+   true: ahead -23 left 8 angle 0.6; the program thinks ahead -13 left 3 angle -0.4
+  70.1 s  cell 4 1
+   look 1: error ahead 8 -> 8, left -5 -> -5
+   true: ahead -28 left 16 angle -0.2; the program thinks ahead -13 left 4 angle -1.3
+  73.1 s  cell 4 2
+   look 1: error ahead 14 -> 14, left -12 -> -12
+   true: ahead -33 left 23 angle -0.7; the program thinks ahead -13 left 5 angle -1.8
+  75.6 s  cell 4 3
+   look 1: error ahead 20 -> 20, left -18 -> -18
+   HIT maze_x5_0 77.0 s in turn:213 < quarter:310 < solve:377 < maze:480; ahead -19 left 16 angle 30.5
+   HIT wall_0 77.1 s in turn:213 < quarter:310 < solve:377 < maze:480; ahead -20 left 16 angle 33.1
+   quarter None: error ahead 20 -> -19, left -18 -> -19
+   look 2: error ahead -18 -> 1, left -19 -> -19
+   quarter None: error ahead 1 -> 19, left -19 -> 0
+   true: ahead -39 left 2 angle -0.9; the program thinks ahead -14 left 3 angle -1.0
+  82.4 s  cell 4 4
+   look 2: error ahead 26 -> 0, left 1 -> 1
+   quarter None: error ahead 0 -> -1, left 1 -> -0
+   look 1: error ahead -1 -> -1, left -0 -> -0
+   true: ahead -19 left 2 angle 1.2; the program thinks ahead -14 left 0 angle 0.6
+  86.8 s  cell 3 4
+   look 2: error ahead 5 -> -0, left -2 -> -2
+   quarter None: error ahead -0 -> 1, left -2 -> -1
+   look 1: error ahead 1 -> 1, left -1 -> -1
+   true: ahead -23 left 11 angle 1.3; the program thinks ahead -13 left 1 angle -0.4
+  91.7 s  cell 3 3
+   look 2: error ahead 10 -> -2, left -10 -> -10
+   quarter None: error ahead -2 -> -10, left -10 -> 1
+   look 1: error ahead -9 -> -9, left 1 -> 1
+   true: ahead -9 left 5 angle -1.9; the program thinks ahead -13 left 5 angle -1.9
+  97.4 s  cell 2 3
+   look 1: error ahead -4 -> -5, left 0 -> 0
+   true: ahead -14 left 5 angle -1.4; the program thinks ahead -13 left 5 angle -1.4
+  99.9 s  cell 1 3
+   look 2: error ahead 1 -> -2, left 0 -> 0
+   quarter None: error ahead -2 -> 1, left 0 -> 2
+   look 1: error ahead 0 -> 0, left 2 -> 2
+   true: ahead -18 left -1 angle -2.6; the program thinks ahead -13 left 7 angle -1.6
+ 105.9 s  cell 1 4
+   look 2: error ahead 4 -> 4, left 8 -> 8
+   quarter None: error ahead 4 -> -8, left 8 -> 3
+   look 1: error ahead -8 -> -8, left 3 -> 3
+ 107.9 s  STATE MAZE_SOLVING
+   true: ahead -12 left -1 angle -0.1; the program thinks ahead -14 left 2 angle -0.3
+ 110.2 s  cell 0 4
+ 110.6 s  STATE MAZE_EXIT
+ 110.6 s  maze solved: 17 cells, 80 s
+ 115.0 s  STATE LINE_FOLLOWING
+ 115.0 s  corner left
+ 115.0 s  STATE LINE_REACQUISITION
+ 115.0 s  on the line behind the maze
+
+ok   L3  601 through            128.0 s cells 17/17 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.863, tape 0.941 0.938
+   2.7 s  STATE LINE_FOLLOWING
+  10.5 s  STATE ROADBLOCK_DETECTION
+  10.5 s  STATE ROADBLOCK_CONFIRMATION
+  12.1 s  roadblock; branches [-705]
+  13.6 s  STATE RETURN_TO_MAZE
+   true: junction 0 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -296, left -10, branch 1
+   probe -1: 53 mm, true: ahead 54, left 0
+  22.0 s  maze branch to the right
+   true: the line direction is 1.6 degrees wrong
+   true: the branch direction is 1.6 degrees wrong
+  23.3 s  STATE MAZE_ENTRANCE
+   true: ahead -17 left 8 angle 1.1; the program thinks ahead -14 left 2 angle -0.3
+  24.6 s  in the maze
+  24.6 s  STATE MAZE_MAPPING
+   look 2: error ahead 3 -> 0, left -6 -> -6
+   quarter None: error ahead 0 -> -6, left -6 -> 1
+   look 1: error ahead -6 -> -6, left 1 -> 1
+   true: ahead -15 left 2 angle -2.3; the program thinks ahead -14 left 5 angle -1.8
+  29.8 s  cell 0 1
+   look 2: error ahead 1 -> -0, left 3 -> 3
+   quarter None: error ahead -0 -> -4, left 3 -> -1
+   look 1: error ahead -4 -> -4, left -1 -> -1
+   true: ahead -14 left 11 angle -0.0; the program thinks ahead -13 left 3 angle -1.2
+  34.7 s  cell 1 1
+   look 2: error ahead 1 -> 0, left -8 -> -8
+   quarter None: error ahead 0 -> -7, left -8 -> -1
+   look 2: error ahead -7 -> 1, left -1 -> -1
+   quarter None: error ahead 1 -> 3, left -1 -> 1
+   quarter None: error ahead 2 -> -1, left 1 -> 1
+   look 1: error ahead -1 -> -2, left 1 -> 1
+   true: ahead -19 left 15 angle 1.6; the program thinks ahead -13 left 3 angle -0.7
+  44.7 s  cell 1 0
+   look 2: error ahead 6 -> 3, left -12 -> -12
+   quarter None: error ahead 3 -> -11, left -12 -> -1
+   look 1: error ahead -11 -> -11, left -1 -> -1
+   true: ahead -8 left 11 angle -1.1; the program thinks ahead -14 left 6 angle -1.6
+  50.7 s  cell 2 0
+   look 1: error ahead -6 -> -6, left -5 -> -5
+   quarter None: error ahead -6 -> -7, left -5 -> 5
+   look 2: error ahead -7 -> -0, left 5 -> 5
+   quarter None: error ahead -0 -> -6, left 5 -> -0
+   true: ahead -13 left 1 angle -1.0; the program thinks ahead -14 left 3 angle -0.7
+  57.5 s  cell 3 0
+   look 2: error ahead -1 -> -1, left 2 -> 2
+   quarter None: error ahead -1 -> 2, left 2 -> 1
+   look 1: error ahead 2 -> 2, left 1 -> 1
+   true: ahead -24 left -1 angle -3.0; the program thinks ahead -14 left 7 angle -1.6
+  62.9 s  cell 3 1
+   look 2: error ahead 10 -> 2, left 8 -> 8
+   quarter None: error ahead 2 -> 9, left 8 -> -3
+   look 2: error ahead 8 -> -3, left -3 -> -3
+   quarter None: error ahead -3 -> 3, left -3 -> -3
+   quarter None: error ahead 3 -> 1, left -3 -> 4
+   look 1: error ahead 1 -> 1, left 4 -> 4
+   true: ahead -21 left 1 angle -0.3; the program thinks ahead -14 left 2 angle -0.9
+  74.3 s  cell 4 1
+   look 2: error ahead 7 -> 0, left 1 -> 1
+   quarter None: error ahead 0 -> 0, left 1 -> 1
+   look 1: error ahead 0 -> 1, left 1 -> 1
+   true: ahead -19 left 5 angle -1.9; the program thinks ahead -13 left 5 angle -1.8
+  79.5 s  cell 4 2
+   look 2: error ahead 5 -> 2, left 0 -> 0
+   quarter None: error ahead 2 -> 1, left 0 -> -2
+   look 1: error ahead 1 -> 0, left -2 -> -2
+   true: ahead -19 left 3 angle -2.3; the program thinks ahead -14 left 5 angle -1.6
+  85.4 s  cell 3 2
+   look 1: error ahead 6 -> 5, left 2 -> 2
+   true: ahead -24 left -1 angle -1.9; the program thinks ahead -13 left 4 angle -1.2
+  87.9 s  cell 2 2
+   look 2: error ahead 10 -> -2, left 5 -> 5
+   quarter None: error ahead -2 -> -7, left 5 -> -3
+   look 1: error ahead -7 -> -7, left -3 -> -3
+   true: ahead -12 left 8 angle 0.9; the program thinks ahead -14 left 1 angle 0.0
+  92.8 s  cell 2 3
+   look 2: error ahead -2 -> 0, left -7 -> -7
+   quarter None: error ahead 0 -> -6, left -7 -> -1
+   look 1: error ahead -7 -> -7, left -0 -> -0
+   true: ahead -12 left 9 angle -1.3; the program thinks ahead -14 left 5 angle -1.7
+  98.5 s  cell 1 3
+   look 2: error ahead -1 -> 3, left -4 -> -4
+   quarter None: error ahead 3 -> 4, left -4 -> 3
+   look 2: error ahead 3 -> -1, left 3 -> 3
+   quarter None: error ahead -1 -> -3, left 3 -> -1
+   quarter None: error ahead -3 -> -1, left -1 -> -3
+   look 1: error ahead -0 -> -0, left -3 -> -3
+   true: ahead -22 left 18 angle 1.1; the program thinks ahead -14 left 3 angle -0.9
+ 108.3 s  cell 1 2
+   look 2: error ahead 9 -> -2, left -15 -> -15
+   quarter None: error ahead -2 -> 14, left -15 -> -2
+   look 1: error ahead 14 -> 13, left -2 -> -2
+   true: ahead -34 left 18 angle 2.1; the program thinks ahead -13 left 1 angle -0.5
+ 112.6 s  cell 0 2
+   look 2: error ahead 20 -> 3, left -17 -> -17
+   quarter None: error ahead 3 -> 16, left -17 -> 2
+   look 1: error ahead 15 -> 15, left 2 -> 2
+   true: ahead -34 left 5 angle 1.1; the program thinks ahead -13 left 2 angle 0.2
+ 117.4 s  cell 0 3
+   look 1: error ahead 20 -> 20, left -3 -> -3
+ 117.6 s  STATE MAZE_SOLVING
+   true: ahead -38 left 13 angle -0.6; the program thinks ahead -13 left 5 angle -1.6
+ 119.9 s  cell 0 4
+   look 2: error ahead 25 -> 3, left -8 -> -8
+   quarter None: error ahead 3 -> -7, left -8 -> -5
+ 121.7 s  STATE MAZE_EXIT
+ 121.7 s  maze solved: 17 cells, 97 s
+ 126.3 s  STATE LINE_FOLLOWING
+ 126.3 s  corner right
+ 126.3 s  STATE LINE_REACQUISITION
+ 126.3 s  on the line behind the maze
+
+ok   L3  602 through            104.8 s cells 15/15 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.940 0.938
+   2.7 s  STATE LINE_FOLLOWING
+   8.2 s  STATE ROADBLOCK_DETECTION
+   8.2 s  STATE ROADBLOCK_CONFIRMATION
+   9.7 s  roadblock; branches [-316]
+  11.2 s  STATE RETURN_TO_MAZE
+   true: junction -22 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -320, left -10, branch -1
+   probe -1: None mm, true: ahead 30, left -2
+   pick: ahead -321, left 9, branch -1
+   probe 1: None mm, true: ahead 28, left -1
+   pick: ahead -295, left -7, branch -1
+   probe -1: None mm, true: ahead 55, left 2
+   pick: ahead -345, left -7, branch -1
+   probe -1: None mm, true: ahead 5, left 2
+   pick: ahead -296, left 9, branch -1
+   probe 1: 52 mm, true: ahead 54, left -0
+  23.7 s  maze branch to the left
+   true: the line direction is -1.5 degrees wrong
+   true: the branch direction is -1.6 degrees wrong
+  24.9 s  STATE MAZE_ENTRANCE
+   true: ahead -17 left -7 angle -1.0; the program thinks ahead -14 left 1 angle 0.8
+  26.3 s  in the maze
+  26.3 s  STATE MAZE_MAPPING
+   look 2: error ahead 3 -> -1, left 8 -> 8
+   quarter None: error ahead -1 -> -7, left 8 -> -1
+   look 1: error ahead -6 -> -7, left -1 -> -1
+   true: ahead -9 left 3 angle -0.9; the program thinks ahead -13 left 3 angle -0.9
+  30.6 s  cell 0 1
+   look 2: error ahead -4 -> 1, left -0 -> -0
+   quarter None: error ahead 1 -> -1, left -0 -> -0
+   look 1: error ahead -0 -> -0, left -0 -> -0
+   true: ahead -20 left -2 angle -3.0; the program thinks ahead -14 left 5 angle -1.8
+  36.5 s  cell 1 1
+   look 2: error ahead 5 -> 0, left 7 -> 7
+   quarter None: error ahead 0 -> -7, left 7 -> 1
+   look 2: error ahead -7 -> 2, left 1 -> 1
+   quarter None: error ahead 2 -> -0, left 1 -> -1
+   quarter None: error ahead -0 -> -2, left -1 -> -1
+   look 1: error ahead -3 -> -3, left -1 -> -1
+   true: ahead -17 left -3 angle -3.3; the program thinks ahead -14 left 7 angle -1.4
+  45.3 s  cell 1 0
+   look 2: error ahead 3 -> 1, left 10 -> 10
+   quarter None: error ahead 1 -> -9, left 10 -> 1
+   look 1: error ahead -9 -> -10, left 1 -> 1
+   true: ahead -9 left -0 angle -0.9; the program thinks ahead -14 left 3 angle -0.8
+  49.5 s  cell 2 0
+   look 2: error ahead -4 -> 1, left 3 -> 3
+   quarter None: error ahead 1 -> -4, left 3 -> 0
+   look 1: error ahead -4 -> -4, left 0 -> 0
+   true: ahead -16 left 11 angle 0.6; the program thinks ahead -13 left 3 angle -1.0
+  54.3 s  cell 2 1
+   look 1: error ahead 3 -> 3, left -8 -> -8
+   true: ahead -21 left 21 angle 0.3; the program thinks ahead -13 left 4 angle -1.3
+  56.8 s  cell 2 2
+   look 2: error ahead 8 -> 1, left -17 -> -17
+   quarter None: error ahead 1 -> 18, left -17 -> 1
+   look 2: error ahead 18 -> 2, left 1 -> 1
+   quarter None: error ahead 2 -> 2, left 1 -> -1
+   quarter None: error ahead 2 -> -3, left -1 -> -4
+   look 1: error ahead -3 -> -3, left -4 -> -4
+   true: ahead -17 left 6 angle -2.2; the program thinks ahead -14 left 6 angle -1.5
+  66.9 s  cell 3 2
+   look 2: error ahead 4 -> 1, left 0 -> 0
+   quarter None: error ahead 1 -> -1, left 0 -> 2
+   look 1: error ahead -1 -> -1, left 2 -> 2
+   true: ahead -18 left 2 angle -0.7; the program thinks ahead -13 left 3 angle -1.0
+  71.2 s  cell 3 3
+   look 1: error ahead 5 -> 5, left 1 -> 1
+   true: ahead -23 left 5 angle -1.3; the program thinks ahead -13 left 4 angle -1.6
+  74.1 s  cell 3 4
+   look 2: error ahead 10 -> 3, left -1 -> -1
+   quarter None: error ahead 3 -> 1, left -1 -> 3
+   look 1: error ahead 1 -> 0, left 3 -> 3
+   true: ahead -20 left 6 angle 0.4; the program thinks ahead -13 left 3 angle -0.8
+  78.5 s  cell 2 4
+   look 1: error ahead 7 -> 7, left -3 -> -3
+   true: ahead -27 left 13 angle 0.1; the program thinks ahead -13 left 3 angle -1.1
+  81.3 s  cell 1 4
+   look 2: error ahead 14 -> -1, left -10 -> -10
+   quarter None: error ahead -1 -> 9, left -10 -> -1
+   look 1: error ahead 9 -> 9, left -1 -> -1
+   true: ahead -27 left 10 angle 1.3; the program thinks ahead -14 left 1 angle -0.0
+  85.7 s  cell 1 3
+   look 2: error ahead 13 -> 1, left -9 -> -9
+   quarter None: error ahead 1 -> -8, left -9 -> -3
+   look 1: error ahead -8 -> -9, left -3 -> -3
+   true: ahead -10 left 7 angle -2.1; the program thinks ahead -13 left 5 angle -1.7
+  91.2 s  cell 0 3
+   look 2: error ahead -3 -> 0, left -2 -> -2
+   quarter None: error ahead 0 -> -1, left -2 -> -1
+   look 1: error ahead -1 -> -1, left -1 -> -1
+  95.0 s  STATE MAZE_SOLVING
+   true: ahead -17 left -3 angle -3.0; the program thinks ahead -14 left 6 angle -1.4
+  97.3 s  cell 0 4
+   look 2: error ahead 4 -> -0, left 9 -> 9
+   quarter None: error ahead -0 -> -9, left 9 -> -0
+  98.6 s  STATE MAZE_EXIT
+  98.6 s  maze solved: 15 cells, 72 s
+ 103.0 s  STATE LINE_FOLLOWING
+ 103.0 s  corner left
+ 103.0 s  STATE LINE_REACQUISITION
+ 103.0 s  on the line behind the maze
+
+ok   L3  603 through             83.3 s cells 13/13 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.941 0.937
+   2.7 s  STATE LINE_FOLLOWING
+   5.9 s  STATE ROADBLOCK_DETECTION
+   5.9 s  STATE ROADBLOCK_CONFIRMATION
+   7.4 s  roadblock; branches [33]
+   8.9 s  STATE RETURN_TO_MAZE
+   true: junction 33 mm ahead of the axle, the program thinks 33, -1; all [33]
+   probe -1: 54 mm, true: ahead 53, left -4
+  12.6 s  maze branch to the right
+   true: the line direction is 1.8 degrees wrong
+   true: the branch direction is 1.8 degrees wrong
+  13.9 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left 8 angle 2.1; the program thinks ahead -14 left 1 angle 0.5
+  15.2 s  in the maze
+  15.2 s  STATE MAZE_MAPPING
+   look 1: error ahead 1 -> 1, left -7 -> -7
+   quarter None: error ahead 1 -> -6, left -7 -> -0
+   look 2: error ahead -7 -> -1, left -0 -> -0
+   quarter None: error ahead -1 -> 0, left -0 -> -0
+   true: ahead -19 left 8 angle 0.4; the program thinks ahead -14 left 3 angle -0.6
+  21.4 s  cell 1 0
+   look 1: error ahead 6 -> 6, left -5 -> -5
+   quarter None: error ahead 6 -> -6, left -5 -> -6
+   look 2: error ahead -6 -> 0, left -6 -> -6
+   quarter None: error ahead 0 -> 6, left -6 -> -1
+   true: ahead -23 left 4 angle -0.9; the program thinks ahead -14 left 4 angle -1.0
+  28.1 s  cell 2 0
+   look 1: error ahead 10 -> 10, left -0 -> -0
+   quarter None: error ahead 10 -> -1, left -0 -> -9
+   look 2: error ahead -1 -> 1, left -9 -> -9
+   quarter None: error ahead 1 -> 9, left -9 -> 0
+   true: ahead -28 left 2 angle -1.1; the program thinks ahead -14 left 4 angle -1.0
+  34.8 s  cell 3 0
+   look 1: error ahead 14 -> 14, left 2 -> 2
+   quarter None: error ahead 14 -> 2, left 2 -> -14
+   look 2: error ahead 1 -> -2, left -14 -> -14
+   quarter None: error ahead -2 -> 14, left -14 -> -2
+   true: ahead -32 left 5 angle -0.5; the program thinks ahead -13 left 3 angle -0.7
+  41.4 s  cell 4 0
+   look 2: error ahead 19 -> 0, left -2 -> -2
+   quarter None: error ahead 0 -> -4, left -2 -> 0
+   look 1: error ahead -4 -> -3, left 0 -> 0
+   true: ahead -19 left 1 angle -2.7; the program thinks ahead -14 left 6 angle -1.6
+  47.0 s  cell 4 1
+   look 2: error ahead 6 -> 1, left 5 -> 5
+   quarter None: error ahead 1 -> 5, left 5 -> -1
+   look 1: error ahead 5 -> 5, left -1 -> -1
+   true: ahead -25 left -6 angle -3.5; the program thinks ahead -13 left 5 angle -1.5
+  53.0 s  cell 3 1
+   look 1: error ahead 12 -> 12, left 11 -> 11
+   true: ahead -32 left -18 angle -3.1; the program thinks ahead -14 left 5 angle -1.1
+  55.6 s  cell 2 1
+   look 2: error ahead 18 -> -1, left 23 -> 23
+   quarter None: error ahead -1 -> -25, left 23 -> -3
+   look 1: error ahead -25 -> -25, left -3 -> -3
+   true: ahead -2 left 7 angle 1.5; the program thinks ahead -20 left 1 angle 0.7
+  60.3 s  cell 2 2
+   look 2: error ahead -18 -> 0, left -6 -> -6
+   quarter None: error ahead 0 -> -6, left -6 -> -0
+   look 1: error ahead -6 -> -5, left -0 -> -0
+   true: ahead -14 left 18 angle 0.1; the program thinks ahead -13 left 6 angle -1.8
+  65.7 s  cell 1 2
+   look 1: error ahead 1 -> 1, left -12 -> -12
+   true: ahead -18 left 28 angle 1.0; the program thinks ahead -14 left 3 angle -1.0
+  68.7 s  cell 0 2
+   look 2: error ahead 4 -> 1, left -25 -> -25
+   quarter None: error ahead 1 -> 22, left -25 -> -0
+   look 1: error ahead 21 -> 22, left -0 -> -0
+   true: ahead -42 left 12 angle 1.3; the program thinks ahead -14 left 2 angle -0.3
+  73.0 s  cell 0 3
+   look 1: error ahead 28 -> 28, left -10 -> -10
+  73.8 s  STATE MAZE_SOLVING
+   true: ahead -48 left 23 angle 0.6; the program thinks ahead -14 left 3 angle -1.1
+  76.0 s  cell 0 4
+   look 2: error ahead 34 -> 1, left -20 -> -20
+   quarter None: error ahead 1 -> -19, left -20 -> -2
+  77.3 s  STATE MAZE_EXIT
+  77.3 s  maze solved: 13 cells, 62 s
+  81.5 s  STATE LINE_FOLLOWING
+  81.5 s  corner right
+  81.5 s  STATE LINE_REACQUISITION
+  81.5 s  on the line behind the maze
+
+ok   L3  604 through            112.7 s cells 17/17 +40  
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.866 0.862, tape 0.942 0.937
+   2.6 s  STATE LINE_FOLLOWING
+   5.8 s  STATE ROADBLOCK_DETECTION
+   5.8 s  STATE ROADBLOCK_CONFIRMATION
+   7.4 s  roadblock; branches [36]
+   8.9 s  STATE RETURN_TO_MAZE
+   true: junction 35 mm ahead of the axle, the program thinks 36, -1; all [36]
+   pick: ahead -298, left -16, branch -1
+   probe -1: 52 mm, true: ahead 52, left -5
+  12.6 s  maze branch to the right
+   true: the line direction is 1.4 degrees wrong
+   true: the branch direction is 1.4 degrees wrong
+  13.9 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left 7 angle 2.0; the program thinks ahead -14 left 1 angle 0.8
+  15.2 s  in the maze
+  15.2 s  STATE MAZE_MAPPING
+   look 1: error ahead 1 -> 2, left -6 -> -6
+   quarter None: error ahead 2 -> -7, left -6 -> -0
+   look 2: error ahead -7 -> -1, left -0 -> -0
+   quarter None: error ahead -1 -> 1, left -0 -> 0
+   true: ahead -19 left 5 angle -0.2; the program thinks ahead -13 left 3 angle -0.7
+  21.4 s  cell 1 0
+   look 1: error ahead 6 -> 6, left -2 -> -2
+   quarter None: error ahead 6 -> -3, left -2 -> -5
+   look 2: error ahead -3 -> 1, left -5 -> -5
+   quarter None: error ahead 1 -> 6, left -5 -> 1
+   true: ahead -25 left -1 angle -0.8; the program thinks ahead -14 left 2 angle -0.5
+  27.9 s  cell 2 0
+   look 2: error ahead 12 -> -2, left 3 -> 3
+   quarter None: error ahead -2 -> 3, left 3 -> 3
+   look 1: error ahead 3 -> 3, left 3 -> 3
+   true: ahead -23 left -6 angle -3.6; the program thinks ahead -13 left 6 angle -1.7
+  33.5 s  cell 2 1
+   look 2: error ahead 10 -> -1, left 12 -> 12
+   quarter None: error ahead -1 -> 11, left 12 -> 1
+   look 2: error ahead 11 -> 0, left 1 -> 1
+   quarter None: error ahead 0 -> -0, left 1 -> -1
+   quarter None: error ahead -0 -> -2, left -1 -> -3
+   look 1: error ahead -2 -> -2, left -3 -> -3
+   true: ahead -18 left 7 angle -0.8; the program thinks ahead -13 left 3 angle -1.0
+  44.4 s  cell 3 1
+   look 2: error ahead 5 -> -5, left -4 -> -4
+   quarter None: error ahead -5 -> -3, left -4 -> 5
+   look 2: error ahead -3 -> 3, left 5 -> 5
+   quarter None: error ahead 3 -> -5, left 5 -> 2
+   quarter None: error ahead -5 -> -4, left 2 -> -6
+   look 1: error ahead -4 -> -4, left -6 -> -6
+   true: ahead -18 left 8 angle -0.1; the program thinks ahead -13 left 3 angle -0.3
+  54.7 s  cell 3 0
+   look 2: error ahead 5 -> -0, left -5 -> -5
+   quarter None: error ahead -0 -> -6, left -5 -> 0
+   look 1: error ahead -5 -> -6, left 0 -> 0
+   true: ahead -12 left 2 angle -2.3; the program thinks ahead -13 left 6 angle -1.7
+  60.0 s  cell 4 0
+   look 2: error ahead -1 -> 0, left 4 -> 4
+   quarter None: error ahead 0 -> 4, left 4 -> -1
+   look 1: error ahead 4 -> 4, left -1 -> -1
+   true: ahead -27 left 0 angle -3.1; the program thinks ahead -14 left 6 angle -1.7
+  66.1 s  cell 4 1
+   look 1: error ahead 14 -> 13, left 6 -> 6
+   true: ahead -32 left -10 angle -2.4; the program thinks ahead -14 left 4 angle -1.0
+  68.6 s  cell 4 2
+   look 2: error ahead 19 -> -0, left 14 -> 14
+   quarter None: error ahead -0 -> 14, left 14 -> 1
+   look 1: error ahead 15 -> 15, left 1 -> 1
+   true: ahead -34 left 9 angle -0.8; the program thinks ahead -13 left 5 angle -1.6
+  74.2 s  cell 3 2
+   look 1: error ahead 20 -> 20, left -4 -> -4
+   true: ahead -39 left 14 angle -0.7; the program thinks ahead -13 left 5 angle -1.5
+  76.8 s  cell 2 2
+   look 2: error ahead 26 -> 1, left -9 -> -9
+   quarter None: error ahead 1 -> 7, left -9 -> -0
+   look 1: error ahead 7 -> 7, left -0 -> -0
+   true: ahead -32 left 14 angle 2.0; the program thinks ahead -14 left 1 angle -0.4
+  81.7 s  cell 2 3
+   look 1: error ahead 18 -> 18, left -13 -> -13
+   true: ahead -41 left 29 angle 1.5; the program thinks ahead -13 left 2 angle -0.9
+  84.2 s  cell 2 4
+   look 2: error ahead 27 -> 4, left -27 -> -27
+   quarter None: error ahead 4 -> -25, left -27 -> -4
+   look 1: error ahead -26 -> -26, left -4 -> -4
+   true: ahead -4 left 22 angle 0.0; the program thinks ahead -26 left 7 angle -1.8
+  89.7 s  cell 1 4
+   look 2: error ahead -22 -> 1, left -15 -> -15
+   quarter None: error ahead 1 -> -13, left -15 -> -2
+   look 1: error ahead -13 -> -13, left -2 -> -2
+   true: ahead -8 left 13 angle -0.5; the program thinks ahead -14 left 5 angle -1.5
+  95.9 s  cell 1 3
+   look 2: error ahead -6 -> -1, left -8 -> -8
+   quarter None: error ahead -1 -> 8, left -8 -> -3
+   look 1: error ahead 7 -> 7, left -3 -> -3
+   true: ahead -25 left 10 angle -0.4; the program thinks ahead -14 left 3 angle -1.2
+ 100.3 s  cell 0 3
+   look 2: error ahead 11 -> 2, left -7 -> -7
+   quarter None: error ahead 2 -> 5, left -7 -> 1
+   look 1: error ahead 4 -> 5, left 1 -> 1
+ 102.7 s  STATE MAZE_SOLVING
+   true: ahead -24 left 2 angle 0.3; the program thinks ahead -14 left 2 angle 0.0
+ 105.0 s  cell 0 4
+   look 2: error ahead 10 -> 0, left -0 -> -0
+   quarter None: error ahead 0 -> 2, left -0 -> -3
+ 106.3 s  STATE MAZE_EXIT
+ 106.3 s  maze solved: 17 cells, 91 s
+ 110.9 s  STATE LINE_FOLLOWING
+ 110.9 s  corner right
+ 110.9 s  STATE LINE_REACQUISITION
+ 110.9 s  on the line behind the maze
+
+ok   L3  605 through             97.8 s cells 15/15 +40  
+   0.0 s  STATE SELF_TEST
+   2.8 s  floor 0.866 0.862, tape 0.940 0.937
+   2.8 s  STATE LINE_FOLLOWING
+   6.4 s  STATE ROADBLOCK_DETECTION
+   6.4 s  STATE ROADBLOCK_CONFIRMATION
+   8.0 s  roadblock; branches [-16]
+   9.5 s  STATE RETURN_TO_MAZE
+   true: junction -18 mm ahead of the axle, the program thinks 1, -1; all [1]
+   probe -1: None mm, true: ahead 34, left -3
+   probe 1: None mm, true: ahead 32, left -4
+   probe -1: None mm, true: ahead 58, left 0
+   probe -1: None mm, true: ahead 7, left -1
+   probe 1: 54 mm, true: ahead 57, left -2
+  20.1 s  maze branch to the left
+   true: the line direction is -1.7 degrees wrong
+   true: the branch direction is -1.8 degrees wrong
+  21.4 s  STATE MAZE_ENTRANCE
+   true: ahead -18 left -8 angle -1.5; the program thinks ahead -14 left 0 angle 0.4
+  22.7 s  in the maze
+  22.7 s  STATE MAZE_MAPPING
+   look 1: error ahead 4 -> 4, left 8 -> 8
+   quarter None: error ahead 4 -> -8, left 8 -> 3
+   look 2: error ahead -8 -> 1, left 3 -> 3
+   quarter None: error ahead 1 -> 3, left 3 -> -1
+   true: ahead -20 left -2 angle -2.4; the program thinks ahead -14 left 4 angle -1.2
+  28.3 s  cell 1 0
+   look 1: error ahead 6 -> 7, left 6 -> 6
+   quarter None: error ahead 7 -> -8, left 6 -> 5
+   look 2: error ahead -8 -> 1, left 5 -> 5
+   quarter None: error ahead 1 -> 6, left 5 -> -3
+   true: ahead -27 left 5 angle -1.9; the program thinks ahead -14 left 5 angle -1.6
+  34.2 s  cell 2 0
+   look 2: error ahead 14 -> 1, left -0 -> -0
+   quarter None: error ahead 1 -> 1, left -0 -> 1
+   look 1: error ahead 1 -> 0, left 1 -> 1
+   true: ahead -19 left 2 angle 0.4; the program thinks ahead -13 left 1 angle -0.1
+  38.6 s  cell 2 1
+   look 1: error ahead 6 -> 6, left -1 -> -1
+   true: ahead -25 left 6 angle -0.4; the program thinks ahead -13 left 3 angle -0.8
+  41.6 s  cell 2 2
+   look 2: error ahead 12 -> -3, left -3 -> -3
+   quarter None: error ahead -3 -> 3, left -3 -> -4
+   look 1: error ahead 3 -> 3, left -4 -> -4
+   true: ahead -22 left 12 angle 1.0; the program thinks ahead -14 left 2 angle -0.2
+  46.0 s  cell 1 2
+   look 1: error ahead 9 -> 9, left -10 -> -10
+   true: ahead -27 left 21 angle -0.1; the program thinks ahead -13 left 5 angle -1.2
+  49.0 s  cell 0 2
+   look 2: error ahead 14 -> -3, left -16 -> -16
+   quarter None: error ahead -3 -> -17, left -16 -> 2
+   look 1: error ahead -17 -> -17, left 2 -> 2
+   true: ahead -9 left -3 angle -2.9; the program thinks ahead -21 left 7 angle -1.5
+  54.3 s  cell 0 3
+   look 2: error ahead -12 -> 2, left 9 -> 9
+   quarter None: error ahead 2 -> 9, left 9 -> -3
+   look 1: error ahead 9 -> 9, left -3 -> -2
+   true: ahead -32 left -6 angle -4.1; the program thinks ahead -14 left 5 angle -1.8
+  60.5 s  cell 1 3
+   look 1: error ahead 18 -> 19, left 11 -> 11
+   quarter None: error ahead 19 -> -11, left 11 -> 17
+   look 2: error ahead -11 -> 0, left 17 -> 17
+   quarter None: error ahead 0 -> 17, left 17 -> -2
+   true: ahead -36 left -5 angle -2.9; the program thinks ahead -14 left 4 angle -1.3
+  66.6 s  cell 2 3
+   look 1: error ahead 23 -> 22, left 9 -> 9
+   quarter None: error ahead 22 -> -10, left 9 -> 21
+   look 2: error ahead -10 -> 2, left 21 -> 21
+   quarter None: error ahead 2 -> 22, left 21 -> -3
+   true: ahead -39 left 2 angle -2.7; the program thinks ahead -14 left 5 angle -1.6
+  72.8 s  cell 3 3
+   look 2: error ahead 25 -> 2, left 3 -> 3
+   quarter None: error ahead 2 -> -4, left 3 -> 1
+   look 1: error ahead -5 -> -4, left 1 -> 1
+   true: ahead -16 left -3 angle -0.9; the program thinks ahead -14 left 1 angle -0.6
+  77.0 s  cell 3 4
+   look 2: error ahead 2 -> 1, left 4 -> 4
+   quarter None: error ahead 1 -> -5, left 4 -> -1
+   look 1: error ahead -5 -> -5, left -1 -> -1
+   true: ahead -14 left -0 angle -1.6; the program thinks ahead -13 left 3 angle -1.2
+  81.9 s  cell 2 4
+   look 1: error ahead 1 -> 1, left 3 -> 3
+   true: ahead -20 left -1 angle -2.2; the program thinks ahead -14 left 4 angle -1.8
+  84.4 s  cell 1 4
+   look 1: error ahead 7 -> 7, left 5 -> 5
+  85.1 s  STATE MAZE_SOLVING
+   true: ahead -26 left -4 angle -1.8; the program thinks ahead -14 left 4 angle -1.4
+  87.4 s  cell 0 4
+   quarter None: error ahead 12 -> 9, left 8 -> -14
+   look 2: error ahead 9 -> 1, left -14 -> -14
+   quarter None: error ahead 1 -> 13, left -14 -> 1
+  91.0 s  STATE MAZE_EXIT
+  91.0 s  maze solved: 15 cells, 68 s
+  95.9 s  STATE LINE_FOLLOWING
+  95.9 s  corner left
+  95.9 s  STATE LINE_REACQUISITION
+  95.9 s  on the line behind the maze
+
+ok   L3  606 through             97.1 s cells 13/13 +40  {'maze_maze_y5_0@84': 43, 'maze_maze_y5_0@85': 50, 'maze_maze_y5_0@86': 27}
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.941 0.937
+   2.7 s  STATE LINE_FOLLOWING
+  10.7 s  STATE ROADBLOCK_DETECTION
+  10.7 s  STATE ROADBLOCK_CONFIRMATION
+  12.2 s  roadblock; branches [-713]
+  13.7 s  STATE RETURN_TO_MAZE
+   true: junction -6 mm ahead of the axle, the program thinks 1, -1; all [1]
+   pick: ahead -302, left -10, branch -1
+   probe -1: 46 mm, true: ahead 47, left 0
+  22.3 s  maze branch to the right
+   true: the line direction is 1.8 degrees wrong
+   true: the branch direction is 1.7 degrees wrong
+  23.5 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left 7 angle 2.3; the program thinks ahead -14 left 0 angle 0.7
+  24.9 s  in the maze
+  24.9 s  STATE MAZE_MAPPING
+   look 2: error ahead 1 -> 2, left -7 -> -7
+   quarter None: error ahead 2 -> -6, left -7 -> -3
+   look 1: error ahead -6 -> -7, left -3 -> -3
+   true: ahead -12 left 9 angle -1.9; the program thinks ahead -13 left 6 angle -1.8
+  30.1 s  cell 0 1
+   look 1: error ahead -1 -> -1, left -3 -> -3
+   true: ahead -19 left 8 angle -2.0; the program thinks ahead -14 left 6 angle -1.9
+  32.6 s  cell 0 2
+   look 2: error ahead 6 -> 1, left -2 -> -2
+   quarter None: error ahead 1 -> 2, left -2 -> 0
+   look 1: error ahead 2 -> 2, left 0 -> 0
+   true: ahead -21 left 12 angle 1.6; the program thinks ahead -13 left 2 angle -0.4
+  37.4 s  cell 1 2
+   look 2: error ahead 8 -> 1, left -10 -> -10
+   quarter None: error ahead 1 -> -11, left -10 -> -0
+   look 1: error ahead -11 -> -11, left -0 -> -0
+   true: ahead -9 left 7 angle -1.6; the program thinks ahead -14 left 7 angle -1.5
+  43.1 s  cell 1 3
+   look 2: error ahead -5 -> 4, left -0 -> -0
+   quarter None: error ahead 4 -> -2, left -0 -> -4
+   look 2: error ahead -2 -> 1, left -4 -> -4
+   quarter None: error ahead 1 -> 5, left -4 -> 1
+   quarter None: error ahead 4 -> -1, left 1 -> 3
+   look 1: error ahead -1 -> -2, left 3 -> 3
+   true: ahead -19 left 3 angle 0.6; the program thinks ahead -14 left 1 angle -0.5
+  53.4 s  cell 2 3
+   look 1: error ahead 6 -> 5, left -2 -> -2
+   quarter None: error ahead 5 -> -3, left -2 -> -4
+   look 2: error ahead -3 -> -0, left -4 -> -4
+   quarter None: error ahead -0 -> 5, left -4 -> -0
+   true: ahead -23 left 7 angle -0.6; the program thinks ahead -13 left 4 angle -1.3
+  60.0 s  cell 3 3
+   look 1: error ahead 10 -> 9, left -3 -> -3
+   quarter None: error ahead 9 -> -5, left -3 -> -9
+   look 2: error ahead -5 -> -0, left -9 -> -9
+   quarter None: error ahead -0 -> 9, left -9 -> 0
+   true: ahead -27 left 4 angle -0.4; the program thinks ahead -13 left 3 angle -0.8
+  66.8 s  cell 4 3
+   look 2: error ahead 14 -> -0, left -1 -> -1
+   quarter None: error ahead -0 -> -3, left -1 -> -1
+   look 1: error ahead -2 -> -2, left -1 -> -1
+   true: ahead -16 left 1 angle -2.8; the program thinks ahead -13 left 6 angle -1.8
+  72.6 s  cell 4 4
+   look 2: error ahead 3 -> -2, left 5 -> 5
+   quarter None: error ahead -2 -> 4, left 5 -> 1
+   look 1: error ahead 4 -> 4, left 1 -> 1
+   true: ahead -23 left -9 angle -3.9; the program thinks ahead -14 left 6 angle -1.5
+  78.1 s  cell 3 4
+   look 1: error ahead 9 -> 9, left 15 -> 15
+   true: ahead -28 left -25 angle -3.9; the program thinks ahead -13 left 5 angle -1.6
+  81.2 s  cell 2 4
+   look 1: error ahead 15 -> 15, left 30 -> 30
+   true: ahead -36 left -39 angle -4.2; the program thinks ahead -14 left 5 angle -1.8
+  83.7 s  cell 1 4
+   look 1: error ahead 23 -> 23, left 44 -> 44
+  84.0 s  STATE MAZE_SOLVING
+   HIT maze_y5_0 84.1 s in turn:213 < quarter:310 < solve:377 < maze:480; ahead -38 left -39 angle -18.4
+   quarter None: error ahead 23 -> -43, left 44 -> 22
+   look 2: error ahead -42 -> 1, left 22 -> 22
+   quarter None: error ahead 1 -> 23, left 22 -> -0
+   true: ahead -44 left 4 angle -1.5; the program thinks ahead -14 left 5 angle -1.3
+  90.4 s  cell 0 4
+  90.4 s  STATE MAZE_EXIT
+  90.4 s  maze solved: 13 cells, 65 s
+  95.4 s  STATE LINE_FOLLOWING
+  95.4 s  corner right
+  95.4 s  STATE LINE_REACQUISITION
+  95.4 s  on the line behind the maze
+
+ok   L3  607 through             88.9 s cells 13/13 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.865 0.863, tape 0.941 0.938
+   2.7 s  STATE LINE_FOLLOWING
+   8.1 s  STATE ROADBLOCK_DETECTION
+   8.1 s  STATE ROADBLOCK_CONFIRMATION
+   9.6 s  roadblock; branches []
+  11.1 s  STATE RETURN_TO_MAZE
+   true: junction 71 mm ahead of the axle, the program thinks 72, 1; all []
+   probe 1: 50 mm, true: ahead 51, left -11
+  17.2 s  maze branch to the left
+   true: the line direction is -1.6 degrees wrong
+   true: the branch direction is -1.6 degrees wrong
+  18.5 s  STATE MAZE_ENTRANCE
+   true: ahead -16 left -6 angle -1.1; the program thinks ahead -13 left 1 angle 0.6
+  19.8 s  in the maze
+  19.8 s  STATE MAZE_MAPPING
+   look 1: error ahead 3 -> 2, left 7 -> 7
+   quarter None: error ahead 2 -> -6, left 7 -> 2
+   look 2: error ahead -6 -> -1, left 2 -> 2
+   quarter None: error ahead -1 -> 2, left 2 -> 0
+   true: ahead -22 left -3 angle -3.2; the program thinks ahead -13 left 6 angle -2.0
+  25.3 s  cell 1 0
+   look 1: error ahead 9 -> 9, left 9 -> 9
+   quarter None: error ahead 9 -> -9, left 9 -> 8
+   look 2: error ahead -9 -> 1, left 8 -> 8
+   quarter None: error ahead 1 -> 8, left 8 -> -1
+   true: ahead -27 left 6 angle -1.8; the program thinks ahead -13 left 7 angle -1.7
+  31.3 s  cell 2 0
+   look 2: error ahead 14 -> 3, left 1 -> 1
+   quarter None: error ahead 3 -> -0, left 1 -> 3
+   look 1: error ahead -1 -> -1, left 3 -> 3
+   true: ahead -18 left 1 angle 1.0; the program thinks ahead -14 left 0 angle 0.3
+  35.6 s  cell 2 1
+   look 1: error ahead 4 -> 4, left -1 -> -1
+   true: ahead -23 left 9 angle -0.5; the program thinks ahead -14 left 5 angle -1.2
+  38.6 s  cell 2 2
+   look 2: error ahead 9 -> 1, left -4 -> -4
+   quarter None: error ahead 1 -> 4, left -4 -> 0
+   look 1: error ahead 4 -> 4, left 0 -> 0
+   true: ahead -22 left 10 angle 1.5; the program thinks ahead -14 left 2 angle -0.0
+  42.9 s  cell 1 2
+   look 2: error ahead 8 -> 1, left -8 -> -8
+   quarter None: error ahead 1 -> -7, left -8 -> -2
+   look 2: error ahead -7 -> 1, left -2 -> -2
+   quarter None: error ahead 1 -> -2, left -2 -> -1
+   quarter None: error ahead -2 -> -3, left -1 -> 1
+   look 1: error ahead -2 -> -2, left 1 -> 1
+   true: ahead -16 left -8 angle -3.3; the program thinks ahead -14 left 4 angle -1.4
+  53.4 s  cell 1 1
+   look 2: error ahead 1 -> -1, left 12 -> 12
+   quarter None: error ahead -1 -> 12, left 12 -> -0
+   look 1: error ahead 12 -> 12, left -0 -> -0
+   true: ahead -33 left -8 angle -4.3; the program thinks ahead -13 left 6 angle -1.7
+  58.8 s  cell 0 1
+   look 2: error ahead 20 -> -0, left 14 -> 14
+   quarter None: error ahead -0 -> 15, left 14 -> -0
+   look 1: error ahead 15 -> 15, left -0 -> -0
+   true: ahead -34 left 13 angle -0.8; the program thinks ahead -13 left 6 angle -1.7
+  64.7 s  cell 0 2
+   look 1: error ahead 21 -> 21, left -7 -> -7
+   true: ahead -39 left 15 angle -0.0; the program thinks ahead -13 left 4 angle -0.9
+  67.2 s  cell 0 3
+   look 2: error ahead 26 -> 1, left -11 -> -11
+   quarter None: error ahead 1 -> -10, left -11 -> -1
+   look 1: error ahead -10 -> -10, left -1 -> -1
+   true: ahead -9 left 20 angle -0.0; the program thinks ahead -14 left 8 angle -1.6
+  72.8 s  cell 1 3
+   look 2: error ahead -5 -> 3, left -12 -> -12
+   quarter None: error ahead 3 -> 10, left -12 -> 2
+   look 1: error ahead 10 -> 10, left 2 -> 2
+   true: ahead -29 left 7 angle 0.6; the program thinks ahead -13 left 2 angle -0.6
+  77.7 s  cell 1 4
+   look 2: error ahead 16 -> 1, left -5 -> -5
+   quarter None: error ahead 1 -> 3, left -5 -> -2
+   look 1: error ahead 3 -> 4, left -2 -> -2
+  79.8 s  STATE MAZE_SOLVING
+   true: ahead -23 left 5 angle -1.0; the program thinks ahead -13 left 4 angle -1.2
+  82.1 s  cell 0 4
+  82.6 s  STATE MAZE_EXIT
+  82.6 s  maze solved: 13 cells, 62 s
+  87.1 s  STATE LINE_FOLLOWING
+  87.1 s  corner left
+  87.1 s  STATE LINE_REACQUISITION
+  87.1 s  on the line behind the maze
+
+ok   L3  608 through            112.3 s cells 15/15 +40  {'maze_maze_y1_0@31': 11, 'maze_maze_y2_1@50': 11}
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.866 0.863, tape 0.940 0.938
+   2.6 s  STATE LINE_FOLLOWING
+  10.2 s  STATE ROADBLOCK_DETECTION
+  10.2 s  STATE ROADBLOCK_CONFIRMATION
+  11.8 s  roadblock; branches [-660]
+  13.3 s  STATE RETURN_TO_MAZE
+   true: junction -19 mm ahead of the axle, the program thinks 1, -1; all [1]
+   probe -1: None mm, true: ahead 34, left -5
+   probe 1: None mm, true: ahead 33, left -5
+   probe -1: None mm, true: ahead 60, left -1
+   probe -1: None mm, true: ahead 9, left -2
+   probe 1: 55 mm, true: ahead 59, left -5
+  27.9 s  maze branch to the left
+   true: the line direction is -2.6 degrees wrong
+   true: the branch direction is -2.6 degrees wrong
+  29.2 s  STATE MAZE_ENTRANCE
+   true: ahead -16 left -11 angle -2.3; the program thinks ahead -13 left 0 angle 0.5
+  30.5 s  in the maze
+  30.5 s  STATE MAZE_MAPPING
+   look 1: error ahead 3 -> 2, left 11 -> 11
+   HIT maze_y1_0 31.2 s in turn:213 < quarter:310 < solve:394 < maze:480; ahead -18 left -11 angle -34.0
+   quarter None: error ahead 2 -> -10, left 11 -> 1
+   look 2: error ahead -10 -> 0, left 1 -> 1
+   quarter None: error ahead 0 -> 1, left 1 -> -1
+   true: ahead -21 left -8 angle -3.5; the program thinks ahead -14 left 4 angle -1.5
+  36.1 s  cell 1 0
+   look 2: error ahead 8 -> -1, left 12 -> 12
+   quarter None: error ahead -1 -> -12, left 12 -> -2
+   look 1: error ahead -12 -> -12, left -2 -> -2
+   true: ahead -8 left -0 angle -1.3; the program thinks ahead -16 left 2 angle -0.8
+  40.9 s  cell 1 1
+   look 2: error ahead -8 -> -3, left 2 -> 2
+   quarter None: error ahead -3 -> -4, left 2 -> -4
+   look 2: error ahead -4 -> 3, left -4 -> -4
+   quarter None: error ahead 3 -> -4, left -4 -> -4
+   quarter None: error ahead -3 -> -6, left -4 -> 6
+   look 1: error ahead -6 -> -6, left 6 -> 6
+   true: ahead -13 left -10 angle -3.2; the program thinks ahead -13 left 4 angle -1.5
+  49.7 s  cell 2 1
+   look 1: error ahead -1 -> -0, left 14 -> 14
+   HIT maze_y2_1 50.4 s in turn:213 < quarter:310 < solve:394 < maze:480; ahead -14 left -11 angle -34.0
+   quarter None: error ahead -0 -> -14, left 14 -> -1
+   look 2: error ahead -14 -> -1, left -1 -> -1
+   quarter None: error ahead -1 -> -1, left -1 -> 0
+   true: ahead -19 left 3 angle -1.3; the program thinks ahead -14 left 4 angle -1.2
+  55.2 s  cell 3 1
+   look 2: error ahead 5 -> 1, left 1 -> 1
+   quarter None: error ahead 1 -> -2, left 1 -> 1
+   look 1: error ahead -2 -> -1, left 1 -> 1
+   true: ahead -20 left 5 angle 0.0; the program thinks ahead -13 left 2 angle -0.8
+  60.0 s  cell 3 2
+   look 1: error ahead 7 -> 7, left -3 -> -3
+   true: ahead -26 left 12 angle -0.5; the program thinks ahead -13 left 4 angle -1.3
+  62.6 s  cell 3 3
+   look 1: error ahead 13 -> 13, left -8 -> -8
+   true: ahead -32 left 18 angle -0.2; the program thinks ahead -14 left 5 angle -1.1
+  65.6 s  cell 3 4
+   look 2: error ahead 18 -> 3, left -13 -> -13
+   quarter None: error ahead 3 -> -13, left -13 -> -3
+   look 1: error ahead -13 -> -13, left -3 -> -3
+   quarter None: error ahead -13 -> 4, left -3 -> -13
+   quarter None: error ahead 3 -> 11, left -13 -> 2
+   look 1: error ahead 11 -> 11, left 2 -> 2
+   true: ahead -32 left 3 angle 0.7; the program thinks ahead -14 left 1 angle -0.2
+  75.7 s  cell 2 4
+   look 1: error ahead 18 -> 19, left -2 -> -2
+   true: ahead -39 left 10 angle -0.2; the program thinks ahead -13 left 3 angle -1.1
+  78.3 s  cell 1 4
+   look 2: error ahead 26 -> 2, left -7 -> -7
+   quarter None: error ahead 2 -> 7, left -7 -> 1
+   look 1: error ahead 6 -> 7, left 1 -> 1
+   true: ahead -24 left -3 angle 0.0; the program thinks ahead -13 left 0 angle 0.3
+  83.1 s  cell 1 3
+   look 1: error ahead 11 -> 11, left 3 -> 3
+   quarter None: error ahead 11 -> 5, left 3 -> -11
+   look 2: error ahead 4 -> -1, left -11 -> -11
+   quarter None: error ahead -1 -> 10, left -11 -> -2
+   true: ahead -30 left 4 angle -0.9; the program thinks ahead -13 left 3 angle -1.0
+  89.8 s  cell 1 2
+   look 2: error ahead 17 -> -1, left -1 -> -1
+   quarter None: error ahead -1 -> -2, left -1 -> -1
+   look 1: error ahead -1 -> -1, left -1 -> -1
+   true: ahead -20 left 1 angle -2.6; the program thinks ahead -14 left 6 angle -1.5
+  95.6 s  cell 0 2
+   look 2: error ahead 6 -> 1, left 5 -> 5
+   quarter None: error ahead 1 -> 6, left 5 -> -2
+   look 1: error ahead 6 -> 6, left -2 -> -2
+   true: ahead -26 left 1 angle -3.0; the program thinks ahead -13 left 6 angle -1.7
+ 101.1 s  cell 0 3
+   look 1: error ahead 13 -> 13, left 5 -> 5
+ 101.9 s  STATE MAZE_SOLVING
+   true: ahead -31 left -8 angle -2.6; the program thinks ahead -13 left 6 angle -1.3
+ 104.2 s  cell 0 4
+   look 2: error ahead 18 -> 1, left 14 -> 14
+   quarter None: error ahead 1 -> -15, left 14 -> -0
+ 105.5 s  STATE MAZE_EXIT
+ 105.5 s  maze solved: 15 cells, 74 s
+ 110.4 s  STATE LINE_FOLLOWING
+ 110.4 s  corner left
+ 110.4 s  STATE LINE_REACQUISITION
+ 110.4 s  on the line behind the maze
+
+ok   L3  609 through             94.9 s cells 15/15 +40  {'maze_maze_y5_0@63': 21, 'maze_maze_x1_3@75': 1, 'maze_maze_x1_3@76': 1}
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.941 0.938
+   2.7 s  STATE LINE_FOLLOWING
+   6.1 s  STATE ROADBLOCK_DETECTION
+   6.1 s  STATE ROADBLOCK_CONFIRMATION
+   7.6 s  roadblock; branches [2]
+   9.1 s  STATE RETURN_TO_MAZE
+   true: junction 1 mm ahead of the axle, the program thinks 2, -1; all [2]
+   probe -1: 53 mm, true: ahead 52, left -1
+  13.2 s  maze branch to the right
+   true: the line direction is 1.9 degrees wrong
+   true: the branch direction is 1.9 degrees wrong
+  14.4 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left 8 angle 1.7; the program thinks ahead -13 left 2 angle -0.0
+  15.7 s  in the maze
+  15.7 s  STATE MAZE_MAPPING
+   look 2: error ahead 2 -> 2, left -6 -> -6
+   quarter None: error ahead 2 -> -6, left -6 -> -2
+   look 1: error ahead -6 -> -7, left -2 -> -2
+   true: ahead -12 left 9 angle -1.8; the program thinks ahead -14 left 6 angle -1.8
+  21.1 s  cell 0 1
+   look 2: error ahead -1 -> 2, left -3 -> -3
+   quarter None: error ahead 2 -> 3, left -3 -> 2
+   look 1: error ahead 3 -> 3, left 2 -> 2
+   true: ahead -24 left 7 angle 0.9; the program thinks ahead -14 left 2 angle -0.5
+  26.0 s  cell 1 1
+   look 1: error ahead 11 -> 10, left -5 -> -5
+   quarter None: error ahead 10 -> -6, left -5 -> -9
+   look 2: error ahead -6 -> 1, left -9 -> -9
+   quarter None: error ahead 1 -> 9, left -9 -> 1
+   true: ahead -29 left 4 angle -0.6; the program thinks ahead -14 left 4 angle -1.0
+  32.7 s  cell 2 1
+   look 1: error ahead 15 -> 15, left -0 -> -0
+   quarter None: error ahead 15 -> 0, left -0 -> -17
+   look 2: error ahead 0 -> -0, left -17 -> -17
+   quarter None: error ahead -0 -> 17, left -17 -> -1
+   true: ahead -36 left 4 angle -0.1; the program thinks ahead -13 left 2 angle -0.5
+  39.4 s  cell 3 1
+   look 2: error ahead 23 -> -1, left -2 -> -2
+   quarter None: error ahead -1 -> -3, left -2 -> -0
+   look 1: error ahead -3 -> -3, left -0 -> -0
+   true: ahead -18 left -8 angle -4.1; the program thinks ahead -14 left 6 angle -1.5
+  44.6 s  cell 3 2
+   look 1: error ahead 4 -> 4, left 15 -> 15
+   true: ahead -22 left -26 angle -4.1; the program thinks ahead -13 left 4 angle -1.6
+  47.6 s  cell 3 3
+   look 1: error ahead 9 -> 9, left 30 -> 30
+   true: ahead -28 left -41 angle -4.1; the program thinks ahead -14 left 4 angle -1.6
+  50.1 s  cell 3 4
+   look 2: error ahead 14 -> -1, left 45 -> 45
+   quarter None: error ahead -1 -> -45, left 45 -> -1
+   look 1: error ahead -45 -> -45, left -1 -> -1
+   quarter None: error ahead -45 -> -2, left -1 -> 46
+   quarter None: error ahead -1 -> 45, left 46 -> 1
+   look 1: error ahead 44 -> 44, left 1 -> 1
+   true: ahead -67 left -10 angle -4.1; the program thinks ahead -14 left 5 angle -1.6
+  58.8 s  cell 2 4
+   look 1: error ahead 54 -> 54, left 15 -> 15
+   true: ahead -74 left -26 angle -3.4; the program thinks ahead -13 left 4 angle -0.9
+  61.9 s  cell 1 4
+   look 2: error ahead 61 -> 60, left 30 -> 30
+   HIT maze_y5_0 63.1 s in turn:213 < quarter:300 < solve:394 < maze:480; ahead -86 left -26 angle -23.8
+   quarter None: error ahead 60 -> 28, left 30 -> -62
+   look 1: error ahead 29 -> 28, left -62 -> -62
+   true: ahead -54 left 45 angle -5.6; the program thinks ahead -14 left 8 angle -1.5
+  67.9 s  cell 1 3
+   look 1: error ahead 40 -> 40, left -37 -> -37
+   quarter None: error ahead 40 -> 38, left -37 -> 39
+   look 2: error ahead 38 -> -2, left 39 -> 39
+   quarter None: error ahead -2 -> 37, left 39 -> 3
+   true: ahead -65 left -31 angle -7.6; the program thinks ahead -14 left 8 angle -1.5
+  73.9 s  cell 1 2
+   look 2: error ahead 51 -> -1, left 39 -> 39
+   HIT maze_x1_3 75.9 s in turn:213 < quarter:312 < solve:394 < maze:480; ahead 23 left -79 angle 1.3
+   quarter None: error ahead -1 -> -39, left 39 -> -2
+   look 1: error ahead -39 -> -39, left -2 -> -2
+   true: ahead -3 left -11 angle 0.2; the program thinks ahead -37 left -5 angle 1.1
+  79.0 s  cell 0 2
+   look 2: error ahead -34 -> 2, left 6 -> 6
+   quarter None: error ahead 2 -> -7, left 6 -> 1
+   look 1: error ahead -7 -> -7, left 1 -> 1
+   true: ahead -12 left 10 angle 0.2; the program thinks ahead -13 left 4 angle -1.2
+  84.6 s  cell 0 3
+   look 1: error ahead -2 -> -2, left -6 -> -6
+  85.3 s  STATE MAZE_SOLVING
+   true: ahead -20 left 19 angle -0.4; the program thinks ahead -14 left 5 angle -1.7
+  87.6 s  cell 0 4
+   look 2: error ahead 7 -> -1, left -14 -> -14
+   quarter None: error ahead -1 -> -15, left -14 -> 2
+  88.8 s  STATE MAZE_EXIT
+  88.8 s  maze solved: 15 cells, 73 s
+  93.2 s  STATE LINE_FOLLOWING
+  93.2 s  corner right
+  93.2 s  STATE LINE_REACQUISITION
+  93.2 s  on the line behind the maze
+
+ok   L3  610 through             93.9 s cells 15/15 +40  {'maze_maze_y5_0@81': 18, 'maze_maze_y5_0@82': 10}
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.941 0.938
+   2.7 s  STATE LINE_FOLLOWING
+   6.0 s  STATE ROADBLOCK_DETECTION
+   6.0 s  STATE ROADBLOCK_CONFIRMATION
+   7.5 s  roadblock; branches [50]
+   9.0 s  STATE RETURN_TO_MAZE
+   true: junction 40 mm ahead of the axle, the program thinks 50, -1; all [50]
+   probe -1: None mm, true: ahead 42, left -7
+   probe 1: 38 mm, true: ahead 39, left -9
+  13.3 s  maze branch to the left
+   true: the line direction is -1.6 degrees wrong
+   true: the branch direction is -1.6 degrees wrong
+  14.6 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left -6 angle -1.2; the program thinks ahead -13 left 1 angle 0.5
+  15.9 s  in the maze
+  15.9 s  STATE MAZE_MAPPING
+   look 2: error ahead 2 -> 2, left 7 -> 7
+   quarter None: error ahead 2 -> -5, left 7 -> 3
+   look 1: error ahead -5 -> -6, left 3 -> 3
+   true: ahead -14 left -2 angle -0.3; the program thinks ahead -14 left 2 angle -0.3
+  20.2 s  cell 0 1
+   look 1: error ahead 0 -> 1, left 4 -> 4
+   true: ahead -19 left 1 angle -1.3; the program thinks ahead -13 left 5 angle -1.4
+  22.8 s  cell 0 2
+   look 2: error ahead 6 -> -1, left 4 -> 4
+   quarter None: error ahead -1 -> 3, left 4 -> 2
+   look 1: error ahead 3 -> 2, left 2 -> 2
+   true: ahead -25 left -8 angle -3.9; the program thinks ahead -14 left 7 angle -1.6
+  28.7 s  cell 1 2
+   look 2: error ahead 12 -> 1, left 15 -> 15
+   quarter None: error ahead 1 -> -14, left 15 -> 1
+   look 1: error ahead -14 -> -14, left 1 -> 1
+   true: ahead -7 left -2 angle -0.3; the program thinks ahead -16 left 1 angle -0.2
+  33.4 s  cell 1 3
+   look 2: error ahead -9 -> -5, left 3 -> 3
+   quarter None: error ahead -5 -> -4, left 3 -> -5
+   look 2: error ahead -4 -> -1, left -5 -> -5
+   quarter None: error ahead -1 -> -5, left -5 -> 1
+   quarter None: error ahead -5 -> -1, left 1 -> 3
+   look 1: error ahead 0 -> 0, left 3 -> 3
+   true: ahead -18 left -4 angle -2.7; the program thinks ahead -14 left 6 angle -1.5
+  42.1 s  cell 2 3
+   look 2: error ahead 4 -> 0, left 10 -> 10
+   quarter None: error ahead 0 -> -10, left 10 -> 1
+   look 2: error ahead -10 -> -1, left 1 -> 1
+   quarter None: error ahead -1 -> 0, left 1 -> 1
+   quarter None: error ahead 0 -> 1, left 1 -> -0
+   look 1: error ahead 1 -> 1, left -0 -> -0
+   true: ahead -22 left 3 angle -2.2; the program thinks ahead -13 left 5 angle -1.7
+  50.7 s  cell 2 2
+   look 2: error ahead 9 -> -2, left 2 -> 2
+   quarter None: error ahead -2 -> -3, left 2 -> -4
+   look 1: error ahead -3 -> -3, left -4 -> -4
+   true: ahead -17 left 7 angle -0.2; the program thinks ahead -13 left 2 angle -0.7
+  54.9 s  cell 3 2
+   look 2: error ahead 4 -> -1, left -5 -> -5
+   quarter None: error ahead -1 -> 4, left -5 -> -2
+   look 1: error ahead 4 -> 5, left -2 -> -2
+   true: ahead -24 left 12 angle 0.6; the program thinks ahead -13 left 3 angle -0.8
+  59.8 s  cell 3 3
+   look 2: error ahead 11 -> -2, left -9 -> -9
+   quarter None: error ahead -2 -> -10, left -9 -> 1
+   look 1: error ahead -9 -> -9, left 1 -> 1
+   true: ahead -10 left 5 angle -1.8; the program thinks ahead -13 left 6 angle -1.6
+  65.6 s  cell 4 3
+   look 2: error ahead -4 -> -1, left 1 -> 1
+   quarter None: error ahead -1 -> -2, left 1 -> -2
+   look 1: error ahead -3 -> -2, left -2 -> -2
+   true: ahead -19 left 6 angle -0.2; the program thinks ahead -13 left 2 angle -0.7
+  69.8 s  cell 4 4
+   look 2: error ahead 6 -> 0, left -4 -> -4
+   quarter None: error ahead 0 -> 3, left -4 -> -1
+   look 1: error ahead 3 -> 3, left -1 -> -1
+   true: ahead -21 left 9 angle 0.4; the program thinks ahead -13 left 2 angle -0.7
+  74.4 s  cell 3 4
+   look 1: error ahead 8 -> 8, left -7 -> -7
+   true: ahead -27 left 18 angle -0.6; the program thinks ahead -14 left 5 angle -1.7
+  77.0 s  cell 2 4
+   look 1: error ahead 13 -> 13, left -13 -> -13
+   true: ahead -32 left 24 angle 0.0; the program thinks ahead -14 left 4 angle -1.1
+  80.1 s  cell 1 4
+   look 1: error ahead 18 -> 19, left -20 -> -20
+  80.3 s  STATE MAZE_SOLVING
+   HIT maze_y5_0 81.5 s in turn:213 < quarter:310 < solve:377 < maze:480; ahead -18 left 17 angle 29.1
+   quarter None: error ahead 19 -> -18, left -20 -> -18
+   look 2: error ahead -19 -> 1, left -18 -> -18
+   quarter None: error ahead 1 -> 18, left -18 -> 1
+   true: ahead -38 left 5 angle -0.6; the program thinks ahead -13 left 4 angle -0.9
+  87.0 s  cell 0 4
+  87.0 s  STATE MAZE_EXIT
+  87.0 s  maze solved: 15 cells, 71 s
+  91.9 s  STATE LINE_FOLLOWING
+  91.9 s  corner left
+  91.9 s  STATE LINE_REACQUISITION
+  91.9 s  on the line behind the maze
+
+ok   L3  611 through            104.6 s cells 17/17 +40  
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.866 0.862, tape 0.941 0.938
+   2.6 s  STATE LINE_FOLLOWING
+   5.9 s  STATE ROADBLOCK_DETECTION
+   5.9 s  STATE ROADBLOCK_CONFIRMATION
+   7.5 s  roadblock; branches [47]
+   9.0 s  STATE RETURN_TO_MAZE
+   true: junction 37 mm ahead of the axle, the program thinks 47, -1; all [47]
+   probe -1: None mm, true: ahead 44, left -8
+   probe 1: 40 mm, true: ahead 42, left -9
+  13.7 s  maze branch to the left
+   true: the line direction is -1.5 degrees wrong
+   true: the branch direction is -1.5 degrees wrong
+  14.9 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left -4 angle -1.3; the program thinks ahead -14 left 2 angle 0.3
+  16.3 s  in the maze
+  16.3 s  STATE MAZE_MAPPING
+   look 2: error ahead 2 -> -1, left 6 -> 6
+   quarter None: error ahead -1 -> -5, left 6 -> -1
+   look 1: error ahead -5 -> -4, left -1 -> -1
+   true: ahead -15 left 3 angle -0.6; the program thinks ahead -13 left 2 angle -0.8
+  20.6 s  cell 0 1
+   look 2: error ahead 2 -> -1, left -1 -> -1
+   quarter None: error ahead -1 -> -1, left -1 -> 2
+   look 1: error ahead -2 -> -2, left 2 -> 2
+   true: ahead -19 left -7 angle -3.5; the program thinks ahead -13 left 6 angle -1.7
+  26.5 s  cell 1 1
+   look 1: error ahead 6 -> 6, left 13 -> 13
+   quarter None: error ahead 6 -> -12, left 13 -> 5
+   look 2: error ahead -12 -> 2, left 5 -> 5
+   quarter None: error ahead 2 -> 6, left 5 -> -3
+   true: ahead -24 left 8 angle -1.5; the program thinks ahead -14 left 5 angle -1.5
+  32.0 s  cell 2 1
+   look 2: error ahead 11 -> 1, left -3 -> -3
+   quarter None: error ahead 1 -> 2, left -3 -> -0
+   look 2: error ahead 1 -> 1, left -0 -> -0
+   quarter None: error ahead 1 -> -0, left -0 -> -1
+   quarter None: error ahead -0 -> -1, left -1 -> -1
+   look 1: error ahead -1 -> -1, left -1 -> -1
+   true: ahead -16 left 7 angle -1.6; the program thinks ahead -13 left 7 angle -1.5
+  40.7 s  cell 2 0
+   look 2: error ahead 3 -> 3, left -0 -> -0
+   quarter None: error ahead 3 -> -1, left -0 -> 1
+   look 1: error ahead -1 -> -1, left 1 -> 1
+   true: ahead -20 left 5 angle 0.2; the program thinks ahead -14 left 3 angle -0.5
+  45.6 s  cell 3 0
+   look 2: error ahead 6 -> -1, left -2 -> -2
+   quarter None: error ahead -1 -> 2, left -2 -> -2
+   look 1: error ahead 2 -> 2, left -2 -> -2
+   true: ahead -20 left 11 angle 1.3; the program thinks ahead -14 left 1 angle -0.3
+  50.5 s  cell 3 1
+   look 2: error ahead 6 -> -0, left -10 -> -10
+   quarter None: error ahead -0 -> -9, left -10 -> -0
+   look 1: error ahead -9 -> -9, left -0 -> -0
+   true: ahead -10 left 7 angle -1.5; the program thinks ahead -13 left 6 angle -1.6
+  55.6 s  cell 4 1
+   look 2: error ahead -3 -> 2, left -1 -> -1
+   quarter None: error ahead 2 -> 0, left -1 -> 0
+   look 1: error ahead 0 -> 1, left 0 -> 0
+   true: ahead -18 left 6 angle 0.4; the program thinks ahead -14 left 2 angle -0.5
+  60.4 s  cell 4 2
+   look 2: error ahead 4 -> -0, left -4 -> -4
+   quarter None: error ahead -0 -> 4, left -4 -> 0
+   look 1: error ahead 3 -> 3, left 0 -> 0
+   true: ahead -23 left 8 angle 1.3; the program thinks ahead -13 left 0 angle -0.1
+  65.3 s  cell 3 2
+   look 1: error ahead 10 -> 9, left -8 -> -8
+   true: ahead -27 left 20 angle 0.0; the program thinks ahead -14 left 4 angle -1.4
+  67.8 s  cell 2 2
+   look 2: error ahead 13 -> -1, left -16 -> -16
+   quarter None: error ahead -1 -> -14, left -16 -> 0
+   look 1: error ahead -14 -> -14, left 0 -> 0
+   true: ahead -4 left 8 angle -1.5; the program thinks ahead -13 left 8 angle -1.6
+  73.5 s  cell 2 3
+   look 1: error ahead -9 -> -10, left -0 -> -0
+   true: ahead -9 left 5 angle -1.4; the program thinks ahead -14 left 4 angle -1.6
+  76.1 s  cell 2 4
+   look 2: error ahead -5 -> 1, left -1 -> -1
+   quarter None: error ahead 1 -> 0, left -1 -> -0
+   look 1: error ahead -0 -> -0, left -0 -> -0
+   true: ahead -19 left 7 angle 0.1; the program thinks ahead -13 left 3 angle -0.6
+  81.0 s  cell 1 4
+   look 2: error ahead 6 -> -0, left -4 -> -4
+   quarter None: error ahead -0 -> 3, left -4 -> -1
+   look 1: error ahead 3 -> 2, left -1 -> -1
+   true: ahead -22 left 8 angle 1.1; the program thinks ahead -14 left 2 angle -0.0
+  85.3 s  cell 1 3
+   look 2: error ahead 8 -> 1, left -6 -> -6
+   quarter None: error ahead 1 -> -6, left -6 -> -2
+   look 1: error ahead -6 -> -6, left -2 -> -2
+   true: ahead -12 left 9 angle -1.7; the program thinks ahead -14 left 5 angle -1.9
+  91.0 s  cell 0 3
+   look 2: error ahead -2 -> 2, left -4 -> -4
+   quarter None: error ahead 2 -> -5, left -4 -> -2
+   look 1: error ahead -4 -> -4, left -2 -> -2
+  94.8 s  STATE MAZE_SOLVING
+   true: ahead -16 left 6 angle -2.4; the program thinks ahead -13 left 6 angle -1.9
+  97.1 s  cell 0 4
+   look 2: error ahead 3 -> -1, left 0 -> 0
+   quarter None: error ahead -1 -> -2, left 0 -> -2
+  98.3 s  STATE MAZE_EXIT
+  98.3 s  maze solved: 17 cells, 82 s
+ 102.7 s  STATE LINE_FOLLOWING
+ 102.7 s  corner left
+ 102.7 s  STATE LINE_REACQUISITION
+ 102.7 s  on the line behind the maze
+
+ok   L3  612 through            106.7 s cells 13/13 +40  
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.866 0.862, tape 0.940 0.938
+   2.6 s  STATE LINE_FOLLOWING
+  10.3 s  STATE ROADBLOCK_DETECTION
+  10.3 s  STATE ROADBLOCK_CONFIRMATION
+  11.9 s  roadblock; branches [-666]
+  13.4 s  STATE RETURN_TO_MAZE
+   true: junction 3 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -293, left -10, branch 1
+   probe -1: 56 mm, true: ahead 56, left 0
+  21.8 s  maze branch to the right
+   true: the line direction is 1.7 degrees wrong
+   true: the branch direction is 1.7 degrees wrong
+  23.1 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left 7 angle 1.7; the program thinks ahead -14 left 1 angle 0.1
+  24.4 s  in the maze
+  24.4 s  STATE MAZE_MAPPING
+   look 1: error ahead 1 -> 2, left -6 -> -6
+   quarter None: error ahead 2 -> -7, left -6 -> -2
+   look 2: error ahead -7 -> -0, left -2 -> -2
+   quarter None: error ahead -0 -> 2, left -2 -> -0
+   true: ahead -24 left 8 angle 0.2; the program thinks ahead -13 left 3 angle -0.7
+  30.5 s  cell 1 0
+   look 2: error ahead 11 -> 2, left -5 -> -5
+   quarter None: error ahead 2 -> -5, left -5 -> -1
+   look 1: error ahead -5 -> -5, left -1 -> -1
+   true: ahead -16 left 4 angle -2.3; the program thinks ahead -14 left 6 angle -1.5
+  36.0 s  cell 1 1
+   look 2: error ahead 2 -> 1, left 2 -> 2
+   quarter None: error ahead 1 -> 1, left 2 -> -0
+   look 2: error ahead 0 -> 2, left -0 -> -0
+   quarter None: error ahead 2 -> 1, left -0 -> 3
+   quarter None: error ahead 1 -> -4, left 3 -> -0
+   look 1: error ahead -4 -> -4, left -0 -> -0
+   true: ahead -16 left 7 angle 0.4; the program thinks ahead -13 left 3 angle -0.6
+  46.3 s  cell 2 1
+   look 1: error ahead 3 -> 3, left -4 -> -4
+   quarter None: error ahead 3 -> -5, left -4 -> -4
+   look 2: error ahead -5 -> 3, left -4 -> -4
+   quarter None: error ahead 3 -> 2, left -4 -> 1
+   true: ahead -20 left 4 angle -1.5; the program thinks ahead -13 left 5 angle -1.5
+  53.0 s  cell 3 1
+   look 2: error ahead 7 -> 0, left 1 -> 1
+   quarter None: error ahead 0 -> 0, left 1 -> 0
+   look 1: error ahead 0 -> 1, left 0 -> 0
+   true: ahead -20 left -2 angle -3.3; the program thinks ahead -13 left 5 angle -1.9
+  58.9 s  cell 3 2
+   look 2: error ahead 7 -> 1, left 7 -> 7
+   quarter None: error ahead 1 -> 7, left 7 -> -0
+   look 2: error ahead 8 -> 1, left -0 -> -0
+   quarter None: error ahead 1 -> 0, left -0 -> 2
+   quarter None: error ahead 1 -> -4, left 2 -> -1
+   look 1: error ahead -4 -> -3, left -1 -> -1
+   true: ahead -13 left 7 angle -0.3; the program thinks ahead -13 left 3 angle -0.9
+  69.6 s  cell 4 2
+   look 2: error ahead -0 -> -2, left -4 -> -4
+   quarter None: error ahead -2 -> -4, left -4 -> 3
+   look 1: error ahead -4 -> -3, left 4 -> 4
+   true: ahead -16 left -1 angle -2.4; the program thinks ahead -14 left 6 angle -1.8
+  75.4 s  cell 4 3
+   look 2: error ahead 3 -> 0, left 7 -> 7
+   quarter None: error ahead 0 -> 5, left 7 -> 2
+   look 1: error ahead 5 -> 5, left 2 -> 2
+   true: ahead -26 left -6 angle -3.5; the program thinks ahead -14 left 5 angle -1.8
+  81.3 s  cell 3 3
+   look 2: error ahead 12 -> 0, left 11 -> 11
+   quarter None: error ahead 0 -> -11, left 11 -> -0
+   look 1: error ahead -12 -> -11, left -0 -> -0
+   true: ahead -7 left 2 angle 0.2; the program thinks ahead -14 left 1 angle -0.1
+  85.6 s  cell 3 4
+   look 2: error ahead -8 -> 2, left -1 -> -1
+   quarter None: error ahead 2 -> -1, left -1 -> -1
+   look 1: error ahead -1 -> -1, left -1 -> -1
+   true: ahead -22 left 7 angle -1.8; the program thinks ahead -14 left 5 angle -1.6
+  91.4 s  cell 2 4
+   look 1: error ahead 8 -> 9, left -2 -> -2
+   true: ahead -27 left 4 angle -1.3; the program thinks ahead -14 left 4 angle -1.1
+  94.0 s  cell 1 4
+   look 1: error ahead 13 -> 13, left -0 -> -0
+  94.7 s  STATE MAZE_SOLVING
+   true: ahead -31 left 3 angle -1.4; the program thinks ahead -14 left 4 angle -1.2
+  96.9 s  cell 0 4
+   quarter None: error ahead 17 -> -2, left 1 -> 17
+   look 2: error ahead -2 -> 0, left 17 -> 17
+   quarter None: error ahead 0 -> 16, left 17 -> -0
+  99.7 s  STATE MAZE_EXIT
+  99.7 s  maze solved: 13 cells, 75 s
+ 105.0 s  STATE LINE_FOLLOWING
+ 105.0 s  corner right
+ 105.0 s  STATE LINE_REACQUISITION
+ 105.0 s  on the line behind the maze
+
+ok   L3  613 through            117.6 s cells 17/15 +40  
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.865 0.862, tape 0.940 0.937
+   2.6 s  STATE LINE_FOLLOWING
+  10.0 s  STATE ROADBLOCK_DETECTION
+  10.0 s  STATE ROADBLOCK_CONFIRMATION
+  11.6 s  roadblock; branches [-665]
+  13.1 s  STATE RETURN_TO_MAZE
+   true: junction -20 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -318, left -15, branch -1
+   probe -1: None mm, true: ahead 32, left -4
+   pick: ahead -319, left 3, branch -1
+   probe 1: None mm, true: ahead 31, left -4
+   pick: ahead -293, left -12, branch -1
+   probe -1: None mm, true: ahead 57, left -1
+   pick: ahead -343, left -13, branch -1
+   probe -1: None mm, true: ahead 7, left -1
+   pick: ahead -292, left 3, branch -1
+   probe 1: 55 mm, true: ahead 58, left -3
+  27.7 s  maze branch to the left
+   true: the line direction is -2.1 degrees wrong
+   true: the branch direction is -2.2 degrees wrong
+  29.0 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left -7 angle -2.5; the program thinks ahead -14 left 3 angle -0.2
+  30.3 s  in the maze
+  30.3 s  STATE MAZE_MAPPING
+   look 1: error ahead 1 -> 2, left 10 -> 10
+   quarter None: error ahead 2 -> -9, left 10 -> 1
+   look 2: error ahead -9 -> 0, left 1 -> 1
+   quarter None: error ahead 0 -> 1, left 1 -> 0
+   true: ahead -22 left -5 angle -3.0; the program thinks ahead -13 left 4 angle -1.5
+  35.9 s  cell 1 0
+   look 1: error ahead 8 -> 9, left 9 -> 9
+   quarter None: error ahead 9 -> -10, left 9 -> 7
+   look 2: error ahead -10 -> -0, left 7 -> 7
+   quarter None: error ahead -0 -> 7, left 7 -> -0
+   true: ahead -25 left 3 angle -2.4; the program thinks ahead -13 left 5 angle -1.9
+  41.9 s  cell 2 0
+   look 2: error ahead 12 -> -1, left 2 -> 2
+   quarter None: error ahead -1 -> -3, left 2 -> -1
+   look 1: error ahead -3 -> -3, left -1 -> -1
+   true: ahead -15 left 6 angle -0.3; the program thinks ahead -13 left 3 angle -0.7
+  46.2 s  cell 2 1
+   look 1: error ahead 2 -> 2, left -3 -> -3
+   true: ahead -24 left 9 angle -1.3; the program thinks ahead -14 left 4 angle -1.6
+  49.0 s  cell 2 2
+   look 2: error ahead 10 -> -0, left -5 -> -5
+   quarter None: error ahead -0 -> 5, left -5 -> 0
+   look 2: error ahead 5 -> 1, left 0 -> 0
+   quarter None: error ahead 1 -> -1, left 0 -> 1
+   true: ahead -18 left 8 angle 1.1; the program thinks ahead -13 left 1 angle -0.5
+  53.9 s  cell 2 1
+   quarter None: error ahead 5 -> -7, left -7 -> -3
+   look 2: error ahead -7 -> -0, left -3 -> -3
+   quarter None: error ahead -0 -> -2, left -3 -> -1
+   true: ahead -14 left 3 angle -2.2; the program thinks ahead -13 left 5 angle -1.7
+  60.1 s  cell 2 2
+   look 2: error ahead 1 -> -2, left 2 -> 2
+   quarter None: error ahead -2 -> 1, left 2 -> 1
+   look 1: error ahead 2 -> 2, left 1 -> 1
+   true: ahead -19 left -2 angle -3.1; the program thinks ahead -14 left 6 angle -1.9
+  66.1 s  cell 3 2
+   look 2: error ahead 5 -> 1, left 8 -> 8
+   quarter None: error ahead 1 -> -9, left 8 -> -0
+   look 1: error ahead -9 -> -9, left -0 -> -0
+   true: ahead -10 left 0 angle -0.8; the program thinks ahead -13 left 3 angle -0.4
+  70.3 s  cell 3 3
+   look 2: error ahead -3 -> 4, left 3 -> 3
+   quarter None: error ahead 4 -> -4, left 3 -> 2
+   look 2: error ahead -4 -> 2, left 2 -> 2
+   quarter None: error ahead 2 -> 3, left 2 -> -2
+   quarter None: error ahead 3 -> -2, left -2 -> -4
+   look 1: error ahead -2 -> -2, left -4 -> -4
+   true: ahead -16 left 8 angle -1.9; the program thinks ahead -13 left 5 angle -1.5
+  79.1 s  cell 4 3
+   look 2: error ahead 2 -> 2, left -3 -> -3
+   quarter None: error ahead 2 -> 3, left -3 -> 2
+   look 1: error ahead 3 -> 2, left 2 -> 2
+   true: ahead -19 left 3 angle -0.6; the program thinks ahead -13 left 4 angle -0.9
+  83.9 s  cell 4 4
+   look 2: error ahead 6 -> 0, left 1 -> 1
+   quarter None: error ahead 0 -> -1, left 1 -> -1
+   look 1: error ahead -1 -> -1, left -1 -> -1
+   true: ahead -21 left 6 angle 0.9; the program thinks ahead -14 left 1 angle -0.1
+  88.8 s  cell 3 4
+   look 1: error ahead 7 -> 7, left -5 -> -5
+   true: ahead -25 left 14 angle -0.5; the program thinks ahead -13 left 4 angle -1.4
+  91.3 s  cell 2 4
+   look 2: error ahead 12 -> -0, left -10 -> -10
+   quarter None: error ahead -0 -> 8, left -10 -> -1
+   look 1: error ahead 9 -> 9, left -1 -> -1
+   true: ahead -27 left 7 angle 0.2; the program thinks ahead -14 left 2 angle -0.6
+  96.2 s  cell 2 3
+   look 2: error ahead 13 -> -2, left -5 -> -5
+   quarter None: error ahead -2 -> -5, left -5 -> -1
+   look 1: error ahead -5 -> -4, left -1 -> -1
+   true: ahead -15 left 2 angle -2.5; the program thinks ahead -13 left 6 angle -1.8
+ 101.4 s  cell 1 3
+   look 1: error ahead 2 -> 2, left 4 -> 4
+   true: ahead -20 left -3 angle -2.4; the program thinks ahead -13 left 4 angle -1.8
+ 104.3 s  cell 0 3
+   look 2: error ahead 7 -> -1, left 7 -> 7
+   quarter None: error ahead -1 -> 7, left 7 -> 1
+   look 1: error ahead 7 -> 7, left 1 -> 1
+ 107.3 s  STATE MAZE_SOLVING
+   true: ahead -26 left -0 angle -2.6; the program thinks ahead -14 left 5 angle -1.8
+ 109.6 s  cell 0 4
+   look 2: error ahead 12 -> -1, left 5 -> 5
+   quarter None: error ahead -1 -> -5, left 5 -> -1
+ 111.4 s  STATE MAZE_EXIT
+ 111.4 s  maze solved: 17 cells, 81 s
+ 115.8 s  STATE LINE_FOLLOWING
+ 115.8 s  corner left
+ 115.8 s  STATE LINE_REACQUISITION
+ 115.8 s  on the line behind the maze
+
+ok   L3  614 through             88.3 s cells 13/13 +40  {'maze_maze_x5_0@54': 2, 'maze_maze_x5_0@55': 7}
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.863, tape 0.941 0.937
+   2.7 s  STATE LINE_FOLLOWING
+   6.6 s  STATE ROADBLOCK_DETECTION
+   6.6 s  STATE ROADBLOCK_CONFIRMATION
+   8.2 s  roadblock; branches [-43]
+   9.8 s  STATE RETURN_TO_MAZE
+   true: junction -0 mm ahead of the axle, the program thinks 0, -1; all [0]
+   pick: ahead -297, left -14, branch 1
+   probe -1: 52 mm, true: ahead 53, left -4
+  14.1 s  maze branch to the right
+   true: the line direction is 1.8 degrees wrong
+   true: the branch direction is 1.8 degrees wrong
+  15.4 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left 8 angle 1.9; the program thinks ahead -13 left 2 angle 0.3
+  16.8 s  in the maze
+  16.8 s  STATE MAZE_MAPPING
+   look 1: error ahead 2 -> 2, left -6 -> -6
+   quarter None: error ahead 2 -> -7, left -6 -> -2
+   look 2: error ahead -7 -> 0, left -2 -> -2
+   quarter None: error ahead 0 -> 2, left -2 -> 1
+   true: ahead -21 left 7 angle -0.5; the program thinks ahead -13 left 4 angle -1.4
+  22.9 s  cell 1 0
+   look 1: error ahead 8 -> 8, left -3 -> -3
+   quarter None: error ahead 8 -> -6, left -3 -> -7
+   look 2: error ahead -6 -> -1, left -7 -> -7
+   quarter None: error ahead -1 -> 8, left -7 -> -2
+   true: ahead -26 left 7 angle -0.6; the program thinks ahead -14 left 4 angle -1.0
+  29.5 s  cell 2 0
+   look 1: error ahead 12 -> 12, left -3 -> -3
+   quarter None: error ahead 12 -> -5, left -3 -> -12
+   look 2: error ahead -3 -> -1, left -12 -> -12
+   quarter None: error ahead -1 -> 13, left -12 -> -1
+   true: ahead -31 left 4 angle -0.6; the program thinks ahead -14 left 2 angle -0.8
+  36.1 s  cell 3 0
+   look 1: error ahead 17 -> 17, left -2 -> -2
+   quarter None: error ahead 17 -> -1, left -2 -> -16
+   look 2: error ahead -2 -> 1, left -16 -> -16
+   quarter None: error ahead 1 -> 15, left -16 -> 1
+   true: ahead -33 left 3 angle -1.0; the program thinks ahead -13 left 3 angle -1.1
+  42.7 s  cell 4 0
+   look 2: error ahead 19 -> -1, left -0 -> -0
+   quarter None: error ahead -1 -> -1, left -0 -> -1
+   look 1: error ahead -1 -> -0, left -1 -> -1
+   true: ahead -19 left 2 angle -2.6; the program thinks ahead -14 left 7 angle -1.6
+  48.4 s  cell 4 1
+   look 1: error ahead 5 -> 5, left 5 -> 5
+   true: ahead -22 left -5 angle -2.6; the program thinks ahead -13 left 5 angle -1.7
+  50.9 s  cell 4 2
+   look 1: error ahead 9 -> 9, left 10 -> 10
+   true: ahead -29 left -11 angle -2.5; the program thinks ahead -13 left 5 angle -1.6
+  54.0 s  cell 4 3
+   look 2: error ahead 16 -> 0, left 16 -> 16
+   HIT maze_x5_0 54.7 s in go:226 < quarter:311 < solve:377 < maze:480; ahead -30 left -12 angle -33.2
+   quarter None: error ahead 0 -> -16, left 16 -> -0
+   look 2: error ahead -17 -> -0, left -0 -> -0
+   quarter None: error ahead -0 -> 1, left -0 -> 1
+   quarter None: error ahead 1 -> 0, left 1 -> -2
+   look 1: error ahead 1 -> 1, left -2 -> -2
+   true: ahead -21 left 8 angle -1.6; the program thinks ahead -14 left 6 angle -1.5
+  62.9 s  cell 3 3
+   look 1: error ahead 8 -> 7, left -2 -> -2
+   true: ahead -26 left 6 angle -1.7; the program thinks ahead -13 left 5 angle -1.6
+  65.4 s  cell 2 3
+   look 2: error ahead 13 -> 1, left -1 -> -1
+   quarter None: error ahead 1 -> 1, left -1 -> 1
+   look 1: error ahead 0 -> 0, left 1 -> 1
+   true: ahead -19 left 6 angle -0.0; the program thinks ahead -14 left 4 angle -0.7
+  70.2 s  cell 2 4
+   look 2: error ahead 5 -> -1, left -2 -> -2
+   quarter None: error ahead -1 -> -2, left -2 -> -0
+   look 1: error ahead -2 -> -3, left -0 -> -0
+   true: ahead -15 left 4 angle -2.3; the program thinks ahead -13 left 7 angle -1.7
+  75.7 s  cell 1 4
+   look 1: error ahead 2 -> 2, left 3 -> 3
+  76.5 s  STATE MAZE_SOLVING
+   true: ahead -24 left -0 angle -2.2; the program thinks ahead -13 left 6 angle -1.6
+  78.8 s  cell 0 4
+   quarter None: error ahead 10 -> -6, left 6 -> 9
+   look 2: error ahead -6 -> -0, left 9 -> 9
+   quarter None: error ahead -0 -> 10, left 9 -> -0
+  81.5 s  STATE MAZE_EXIT
+  81.5 s  maze solved: 13 cells, 64 s
+  86.5 s  STATE LINE_FOLLOWING
+  86.5 s  corner right
+  86.5 s  STATE LINE_REACQUISITION
+  86.5 s  on the line behind the maze
+
+ok   L3  615 through            109.9 s cells 17/17 +40  {'maze_maze_y2_0@83': 12}
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.865 0.862, tape 0.940 0.938
+   2.7 s  STATE LINE_FOLLOWING
+   5.8 s  STATE ROADBLOCK_DETECTION
+   5.8 s  STATE ROADBLOCK_CONFIRMATION
+   7.3 s  roadblock; branches [46]
+   8.8 s  STATE RETURN_TO_MAZE
+   true: junction 44 mm ahead of the axle, the program thinks 46, -1; all [46]
+   probe -1: 52 mm, true: ahead 52, left -7
+  12.3 s  maze branch to the right
+   true: the line direction is 1.8 degrees wrong
+   true: the branch direction is 1.8 degrees wrong
+  13.6 s  STATE MAZE_ENTRANCE
+   true: ahead -16 left 9 angle 1.7; the program thinks ahead -13 left 2 angle 0.1
+  14.9 s  in the maze
+  14.9 s  STATE MAZE_MAPPING
+   look 2: error ahead 3 -> 1, left -7 -> -7
+   quarter None: error ahead 1 -> -7, left -7 -> 0
+   look 1: error ahead -7 -> -6, left 0 -> 0
+   true: ahead -11 left 5 angle -1.8; the program thinks ahead -13 left 6 angle -1.7
+  20.3 s  cell 0 1
+   look 2: error ahead -2 -> 0, left 1 -> 1
+   quarter None: error ahead 0 -> 1, left 1 -> 0
+   look 1: error ahead 0 -> 0, left 0 -> 0
+   true: ahead -20 left 9 angle 0.9; the program thinks ahead -13 left 3 angle -0.5
+  25.0 s  cell 1 1
+   look 2: error ahead 7 -> 2, left -6 -> -6
+   quarter None: error ahead 2 -> -8, left -6 -> -1
+   look 2: error ahead -8 -> 0, left -1 -> -1
+   quarter None: error ahead 0 -> 1, left -1 -> 0
+   quarter None: error ahead 2 -> -1, left 0 -> 1
+   look 1: error ahead -1 -> -1, left 1 -> 1
+   true: ahead -21 left 12 angle 0.2; the program thinks ahead -13 left 4 angle -1.7
+  34.9 s  cell 1 0
+   look 2: error ahead 8 -> 2, left -8 -> -8
+   quarter None: error ahead 2 -> -9, left -8 -> -0
+   look 1: error ahead -9 -> -9, left -0 -> -0
+   true: ahead -12 left 7 angle -1.7; the program thinks ahead -13 left 5 angle -1.7
+  40.9 s  cell 2 0
+   look 2: error ahead -1 -> -1, left -2 -> -2
+   quarter None: error ahead -1 -> -3, left -2 -> 0
+   look 1: error ahead -3 -> -3, left 0 -> 0
+   true: ahead -18 left -5 angle -3.3; the program thinks ahead -14 left 5 angle -1.5
+  46.4 s  cell 2 1
+   look 2: error ahead 4 -> 3, left 10 -> 10
+   quarter None: error ahead 3 -> -8, left 10 -> 4
+   look 1: error ahead -8 -> -9, left 4 -> 4
+   true: ahead -9 left -3 angle -0.9; the program thinks ahead -13 left 2 angle -0.8
+  51.1 s  cell 3 1
+   look 2: error ahead -4 -> -3, left 5 -> 5
+   quarter None: error ahead -3 -> 5, left 5 -> 3
+   look 1: error ahead 5 -> 5, left 3 -> 3
+   true: ahead -25 left -7 angle -3.0; the program thinks ahead -14 left 6 angle -1.4
+  57.0 s  cell 3 2
+   look 1: error ahead 11 -> 12, left 13 -> 13
+   true: ahead -32 left -18 angle -2.9; the program thinks ahead -14 left 4 angle -1.3
+  59.5 s  cell 3 3
+   look 2: error ahead 18 -> -5, left 22 -> 22
+   quarter None: error ahead -5 -> 21, left 22 -> 6
+   look 1: error ahead 21 -> 21, left 6 -> 6
+   true: ahead -41 left -7 angle -3.0; the program thinks ahead -14 left 7 angle -1.6
+  65.3 s  cell 2 3
+   look 2: error ahead 27 -> 1, left 14 -> 14
+   quarter None: error ahead 1 -> -14, left 14 -> 1
+   look 2: error ahead -14 -> -2, left 1 -> 1
+   quarter None: error ahead -2 -> -2, left 1 -> -3
+   quarter None: error ahead -1 -> -2, left -3 -> -1
+   look 1: error ahead -2 -> -2, left -1 -> -1
+   true: ahead -20 left 26 angle 2.4; the program thinks ahead -14 left 3 angle -1.3
+  74.9 s  cell 2 2
+   look 2: error ahead 6 -> 1, left -23 -> -23
+   quarter None: error ahead 1 -> 20, left -23 -> 1
+   look 1: error ahead 20 -> 20, left 1 -> 1
+   true: ahead -42 left 28 angle 4.5; the program thinks ahead -14 left 2 angle -0.3
+  79.2 s  cell 1 2
+   look 1: error ahead 28 -> 28, left -26 -> -26
+   true: ahead -48 left 61 angle 3.2; the program thinks ahead -14 left 5 angle -1.5
+  82.2 s  cell 0 2
+   look 2: error ahead 34 -> 2, left -56 -> -56
+   HIT maze_y2_0 83.2 s in go:226 < quarter:311 < solve:394 < maze:480; ahead -57 left 66 angle -34.7
+   quarter None: error ahead 2 -> 54, left -56 -> 0
+   look 1: error ahead 54 -> 54, left 0 -> 0
+   true: ahead -72 left 5 angle 0.6; the program thinks ahead -13 left 1 angle -0.0
+  86.6 s  cell 0 3
+   look 2: error ahead 59 -> 1, left -4 -> -4
+   quarter None: error ahead 1 -> 3, left -4 -> -2
+   look 1: error ahead 3 -> 4, left -2 -> -2
+   true: ahead -21 left -17 angle 0.2; the program thinks ahead -15 left -9 angle 1.5
+  92.1 s  cell 1 3
+   look 2: error ahead 6 -> 0, left 8 -> 8
+   quarter None: error ahead 0 -> 9, left 8 -> -1
+   look 1: error ahead 9 -> 9, left -1 -> -1
+   true: ahead -31 left -4 angle -3.7; the program thinks ahead -13 left 6 angle -1.6
+  96.9 s  cell 1 4
+   look 2: error ahead 18 -> -1, left 10 -> 10
+   quarter None: error ahead -1 -> 11, left 10 -> -1
+   look 1: error ahead 11 -> 11, left -1 -> -1
+  99.9 s  STATE MAZE_SOLVING
+   true: ahead -31 left -3 angle -3.5; the program thinks ahead -13 left 6 angle -1.9
+ 102.2 s  cell 0 4
+ 102.7 s  STATE MAZE_EXIT
+ 102.7 s  maze solved: 17 cells, 87 s
+ 107.9 s  STATE LINE_FOLLOWING
+ 107.9 s  corner right
+ 107.9 s  STATE LINE_REACQUISITION
+ 107.9 s  on the line behind the maze
+
+ok   L4  600 through             83.6 s cells 11/11 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.863, tape 0.940 0.937
+   2.7 s  STATE LINE_FOLLOWING
+   8.6 s  STATE ROADBLOCK_DETECTION
+   8.6 s  STATE ROADBLOCK_CONFIRMATION
+  10.2 s  roadblock; branches [-380]
+  11.7 s  STATE RETURN_TO_MAZE
+   true: junction -22 mm ahead of the axle, the program thinks 1, -1; all [1]
+   probe -1: None mm, true: ahead 32, left -3
+   probe 1: None mm, true: ahead 31, left -2
+   probe -1: None mm, true: ahead 59, left 1
+   probe -1: None mm, true: ahead 8, left 0
+   probe 1: 56 mm, true: ahead 58, left -2
+  24.7 s  maze branch to the left
+   true: the line direction is -2.0 degrees wrong
+   true: the branch direction is -2.0 degrees wrong
+  26.0 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left -9 angle -1.6; the program thinks ahead -14 left 1 angle 0.6
+  27.3 s  in the maze
+  27.3 s  STATE MAZE_MAPPING
+   look 1: error ahead 2 -> 1, left 10 -> 10
+   quarter None: error ahead 1 -> -8, left 10 -> 2
+   look 2: error ahead -8 -> 2, left 2 -> 2
+   quarter None: error ahead 2 -> 1, left 2 -> -2
+   true: ahead -23 left -3 angle -3.2; the program thinks ahead -13 left 5 angle -1.8
+  32.9 s  cell 1 0
+   look 1: error ahead 10 -> 10, left 8 -> 8
+   quarter None: error ahead 10 -> -8, left 8 -> 9
+   look 2: error ahead -7 -> -1, left 9 -> 9
+   quarter None: error ahead -1 -> 9, left 9 -> 1
+   true: ahead -28 left -0 angle -2.3; the program thinks ahead -14 left 5 angle -1.6
+  38.9 s  cell 2 0
+   look 1: error ahead 14 -> 14, left 5 -> 6
+   quarter None: error ahead 14 -> -6, left 6 -> 15
+   look 1: error ahead -6 -> -6, left 15 -> 15
+   true: ahead -13 left -11 angle -0.9; the program thinks ahead -13 left 3 angle -1.2
+  43.2 s  cell 2 1
+   look 2: error ahead -1 -> -3, left 14 -> 14
+   quarter None: error ahead -3 -> -13, left 14 -> -3
+   look 2: error ahead -13 -> -1, left -3 -> -3
+   quarter None: error ahead -1 -> -3, left -3 -> 2
+   quarter None: error ahead -4 -> 0, left 2 -> 4
+   look 1: error ahead 0 -> -0, left 4 -> 4
+   true: ahead -22 left -2 angle -2.4; the program thinks ahead -14 left 5 angle -1.7
+  51.9 s  cell 3 1
+   look 2: error ahead 8 -> -1, left 7 -> 7
+   quarter None: error ahead -1 -> -7, left 7 -> -0
+   look 1: error ahead -7 -> -7, left -0 -> -0
+   true: ahead -13 left 8 angle 0.7; the program thinks ahead -14 left 2 angle -0.5
+  56.7 s  cell 3 2
+   look 2: error ahead -1 -> 1, left -6 -> -6
+   quarter None: error ahead 1 -> 5, left -6 -> 0
+   look 1: error ahead 5 -> 5, left 0 -> 0
+   true: ahead -26 left 18 angle 3.0; the program thinks ahead -13 left 1 angle -0.1
+  61.6 s  cell 2 2
+   look 1: error ahead 13 -> 12, left -17 -> -17
+   true: ahead -32 left 41 angle 1.5; the program thinks ahead -14 left 5 angle -1.6
+  64.1 s  cell 1 2
+   look 1: error ahead 19 -> 19, left -36 -> -36
+   true: ahead -37 left 60 angle 1.3; the program thinks ahead -13 left 5 angle -1.8
+  66.6 s  cell 0 2
+   look 2: error ahead 23 -> 2, left -55 -> -55
+   quarter None: error ahead 2 -> -54, left -55 -> -3
+   look 1: error ahead -55 -> -55, left -3 -> -3
+   true: ahead 35 left 11 angle -1.6; the program thinks ahead -14 left 8 angle -1.4
+  72.5 s  cell 0 3
+   look 1: error ahead -49 -> -49, left -3 -> -3
+  72.7 s  STATE MAZE_SOLVING
+   true: ahead 6 left 8 angle -0.4; the program thinks ahead -39 left 6 angle -0.2
+  74.7 s  cell 0 4
+   look 2: error ahead -45 -> -3, left -2 -> -2
+   quarter None: error ahead -3 -> 2, left -2 -> -5
+  77.2 s  STATE MAZE_EXIT
+  77.2 s  maze solved: 11 cells, 49 s
+  81.8 s  STATE LINE_FOLLOWING
+  81.8 s  corner left
+  81.8 s  STATE LINE_REACQUISITION
+  81.8 s  on the line behind the maze
+
+ok   L4  601 through            112.5 s cells 15/15 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.863, tape 0.941 0.938
+   2.7 s  STATE LINE_FOLLOWING
+  10.2 s  STATE ROADBLOCK_DETECTION
+  10.2 s  STATE ROADBLOCK_CONFIRMATION
+  11.8 s  roadblock; branches [-657]
+  13.3 s  STATE RETURN_TO_MAZE
+   true: junction -1 mm ahead of the axle, the program thinks 0, -1; all [0]
+   probe -1: 51 mm, true: ahead 54, left -2
+  21.5 s  maze branch to the right
+   true: the line direction is 1.7 degrees wrong
+   true: the branch direction is 1.7 degrees wrong
+  22.8 s  STATE MAZE_ENTRANCE
+   true: ahead -16 left 10 angle 1.4; the program thinks ahead -13 left 3 angle -0.1
+  24.1 s  in the maze
+  24.1 s  STATE MAZE_MAPPING
+   look 1: error ahead 3 -> 3, left -7 -> -7
+   quarter None: error ahead 3 -> -7, left -7 -> -1
+   look 2: error ahead -7 -> 0, left -1 -> -1
+   quarter None: error ahead 0 -> 0, left -1 -> 1
+   true: ahead -23 left 6 angle 0.0; the program thinks ahead -14 left 2 angle -0.7
+  30.3 s  cell 1 0
+   look 1: error ahead 9 -> 9, left -4 -> -4
+   quarter None: error ahead 9 -> -4, left -4 -> -9
+   look 2: error ahead -4 -> 2, left -9 -> -9
+   quarter None: error ahead 2 -> 10, left -9 -> 1
+   true: ahead -30 left 2 angle -0.8; the program thinks ahead -13 left 3 angle -1.1
+  36.8 s  cell 2 0
+   look 2: error ahead 16 -> 0, left 1 -> 1
+   quarter None: error ahead 0 -> 0, left 1 -> 0
+   look 1: error ahead 0 -> -0, left 0 -> 0
+   true: ahead -22 left 1 angle -2.4; the program thinks ahead -13 left 6 angle -1.6
+  42.5 s  cell 2 1
+   look 2: error ahead 9 -> -1, left 5 -> 5
+   quarter None: error ahead -1 -> 4, left 5 -> 0
+   look 2: error ahead 4 -> 3, left 0 -> 0
+   quarter None: error ahead 3 -> -1, left 0 -> 2
+   quarter None: error ahead -1 -> -3, left 2 -> -1
+   look 1: error ahead -3 -> -3, left -1 -> -1
+   true: ahead -18 left 11 angle 0.3; the program thinks ahead -13 left 3 angle -1.1
+  52.9 s  cell 3 1
+   look 1: error ahead 4 -> 4, left -8 -> -8
+   quarter None: error ahead 4 -> -8, left -8 -> -4
+   look 2: error ahead -8 -> -0, left -4 -> -4
+   quarter None: error ahead -0 -> 5, left -4 -> -1
+   true: ahead -24 left 6 angle -0.5; the program thinks ahead -14 left 3 angle -1.1
+  59.5 s  cell 4 1
+   look 2: error ahead 10 -> -1, left -3 -> -3
+   quarter None: error ahead -1 -> -3, left -3 -> -0
+   look 1: error ahead -3 -> -3, left -0 -> -0
+   true: ahead -19 left 5 angle -2.0; the program thinks ahead -14 left 6 angle -1.5
+  65.2 s  cell 4 2
+   look 1: error ahead 5 -> 5, left 1 -> 2
+   true: ahead -25 left 0 angle -2.0; the program thinks ahead -13 left 5 angle -1.6
+  67.8 s  cell 4 3
+   look 1: error ahead 12 -> 12, left 5 -> 5
+   true: ahead -31 left -1 angle -2.1; the program thinks ahead -13 left 5 angle -1.8
+  70.8 s  cell 4 4
+   look 2: error ahead 17 -> 1, left 6 -> 6
+   quarter None: error ahead 1 -> -9, left 6 -> 0
+   look 2: error ahead -8 -> -2, left 0 -> 0
+   quarter None: error ahead -2 -> 1, left 0 -> 2
+   quarter None: error ahead 1 -> 2, left 2 -> -2
+   look 1: error ahead 3 -> 3, left -2 -> -2
+   true: ahead -21 left 8 angle -1.6; the program thinks ahead -14 left 6 angle -1.5
+  79.5 s  cell 3 4
+   look 2: error ahead 7 -> -0, left -2 -> -2
+   quarter None: error ahead -0 -> -3, left -2 -> 0
+   look 1: error ahead -3 -> -3, left 0 -> 0
+   true: ahead -16 left 1 angle -2.5; the program thinks ahead -14 left 6 angle -1.7
+  84.9 s  cell 3 3
+   look 2: error ahead 3 -> 0, left 5 -> 5
+   quarter None: error ahead 0 -> -5, left 5 -> -1
+   look 1: error ahead -6 -> -6, left -1 -> -1
+   true: ahead -13 left 6 angle -0.1; the program thinks ahead -13 left 2 angle -0.6
+  89.7 s  cell 2 3
+   look 2: error ahead -0 -> 4, left -4 -> -4
+   quarter None: error ahead 4 -> 3, left -4 -> 3
+   look 1: error ahead 3 -> 3, left 3 -> 3
+   true: ahead -22 left 9 angle 1.3; the program thinks ahead -14 left 3 angle -0.3
+  94.7 s  cell 2 4
+   look 2: error ahead 8 -> 1, left -6 -> -6
+   quarter None: error ahead 1 -> -6, left -6 -> 1
+   look 1: error ahead -5 -> -5, left 1 -> 1
+   true: ahead -14 left 8 angle -1.2; the program thinks ahead -14 left 5 angle -1.6
+  99.8 s  cell 1 4
+   look 1: error ahead 1 -> 1, left -3 -> -3
+ 100.6 s  STATE MAZE_SOLVING
+   true: ahead -19 left 11 angle -1.0; the program thinks ahead -13 left 6 angle -1.5
+ 102.9 s  cell 0 4
+   quarter None: error ahead 6 -> 3, left -5 -> 5
+   look 2: error ahead 3 -> 0, left 5 -> 5
+   quarter None: error ahead 0 -> 5, left 5 -> -1
+ 105.6 s  STATE MAZE_EXIT
+ 105.6 s  maze solved: 15 cells, 81 s
+ 110.7 s  STATE LINE_FOLLOWING
+ 110.7 s  corner right
+ 110.7 s  STATE LINE_REACQUISITION
+ 110.7 s  on the line behind the maze
+
+ok   L4  602 through             90.3 s cells 13/13 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.863, tape 0.940 0.938
+   2.7 s  STATE LINE_FOLLOWING
+   6.0 s  STATE ROADBLOCK_DETECTION
+   6.0 s  STATE ROADBLOCK_CONFIRMATION
+   7.6 s  roadblock; branches [16]
+   9.1 s  STATE RETURN_TO_MAZE
+   true: junction 15 mm ahead of the axle, the program thinks 16, -1; all [16]
+   probe -1: 52 mm, true: ahead 53, left -6
+  12.8 s  maze branch to the right
+   true: the line direction is 1.8 degrees wrong
+   true: the branch direction is 1.8 degrees wrong
+  14.2 s  STATE MAZE_ENTRANCE
+   true: ahead -17 left 7 angle 2.4; the program thinks ahead -14 left 0 angle 0.8
+  15.5 s  in the maze
+  15.5 s  STATE MAZE_MAPPING
+   look 2: error ahead 3 -> 1, left -7 -> -7
+   quarter None: error ahead 1 -> -7, left -7 -> 1
+   look 1: error ahead -7 -> -8, left 1 -> 1
+   true: ahead -10 left 4 angle -2.0; the program thinks ahead -14 left 6 angle -1.8
+  20.6 s  cell 0 1
+   look 1: error ahead -3 -> -3, left 2 -> 2
+   true: ahead -17 left 2 angle -1.3; the program thinks ahead -14 left 4 angle -1.1
+  23.1 s  cell 0 2
+   look 2: error ahead 4 -> 1, left 2 -> 2
+   quarter None: error ahead 1 -> -2, left 2 -> 1
+   look 1: error ahead -3 -> -2, left 1 -> 1
+   true: ahead -18 left 9 angle 1.6; the program thinks ahead -14 left 1 angle -0.1
+  27.9 s  cell 1 2
+   look 2: error ahead 5 -> 2, left -8 -> -8
+   quarter None: error ahead 2 -> -8, left -8 -> -2
+   look 2: error ahead -8 -> -1, left -2 -> -2
+   quarter None: error ahead -1 -> 1, left -2 -> -3
+   quarter None: error ahead 1 -> 1, left -3 -> 1
+   look 1: error ahead 1 -> 2, left 1 -> 1
+   true: ahead -23 left 15 angle 2.5; the program thinks ahead -13 left 1 angle -0.4
+  37.8 s  cell 1 1
+   look 1: error ahead 9 -> 9, left -14 -> -14
+   quarter None: error ahead 9 -> -14, left -14 -> -9
+   look 1: error ahead -13 -> -14, left -9 -> -9
+   true: ahead -8 left 22 angle -0.4; the program thinks ahead -16 left 5 angle -1.6
+  43.3 s  cell 2 1
+   look 2: error ahead -9 -> -2, left -17 -> -17
+   quarter None: error ahead -2 -> -17, left -17 -> 1
+   look 1: error ahead -17 -> -17, left 1 -> 1
+   true: ahead -5 left 2 angle -2.1; the program thinks ahead -16 left 6 angle -1.6
+  49.3 s  cell 2 2
+   look 2: error ahead -11 -> 0, left 4 -> 4
+   quarter None: error ahead 0 -> -4, left 4 -> -0
+   look 1: error ahead -5 -> -4, left -0 -> -0
+   true: ahead -16 left 5 angle -1.1; the program thinks ahead -13 left 4 angle -1.3
+  53.7 s  cell 3 2
+   look 1: error ahead 3 -> 3, left -1 -> -1
+   quarter None: error ahead 3 -> -1, left -1 -> -3
+   look 1: error ahead -1 -> -1, left -3 -> -3
+   true: ahead -17 left 1 angle -2.2; the program thinks ahead -13 left 4 angle -1.1
+  59.3 s  cell 3 3
+   look 2: error ahead 4 -> -0, left 3 -> 3
+   quarter None: error ahead -0 -> 3, left 3 -> -1
+   look 1: error ahead 3 -> 3, left -1 -> -1
+   true: ahead -22 left -7 angle -3.6; the program thinks ahead -14 left 5 angle -1.2
+  65.2 s  cell 2 3
+   look 1: error ahead 8 -> 8, left 12 -> 12
+   true: ahead -29 left -21 angle -3.8; the program thinks ahead -13 left 5 angle -1.5
+  67.8 s  cell 1 3
+   look 1: error ahead 16 -> 16, left 26 -> 26
+   true: ahead -35 left -35 angle -3.9; the program thinks ahead -14 left 5 angle -1.6
+  70.3 s  cell 0 3
+   look 2: error ahead 22 -> -1, left 40 -> 40
+   quarter None: error ahead -1 -> 41, left 40 -> 0
+   look 2: error ahead 41 -> 3, left 0 -> 0
+   quarter None: error ahead 3 -> -0, left 0 -> 3
+   quarter None: error ahead -0 -> -6, left 3 -> 1
+   look 1: error ahead -5 -> -5, left 1 -> 1
+  80.4 s  STATE MAZE_SOLVING
+   true: ahead -13 left 10 angle 1.2; the program thinks ahead -13 left 2 angle -0.3
+  82.7 s  cell 0 4
+   look 2: error ahead -0 -> 0, left -8 -> -8
+   quarter None: error ahead 0 -> -9, left -8 -> -0
+  83.8 s  STATE MAZE_EXIT
+  83.8 s  maze solved: 13 cells, 68 s
+  88.5 s  STATE LINE_FOLLOWING
+  88.5 s  corner right
+  88.5 s  STATE LINE_REACQUISITION
+  88.5 s  on the line behind the maze
+
+ok   L4  603 through            106.9 s cells 17/15 +40  {'maze_maze_x3_1@50': 20, 'maze_maze_x3_1@51': 16}
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.941 0.937
+   2.7 s  STATE LINE_FOLLOWING
+   6.3 s  STATE ROADBLOCK_DETECTION
+   6.3 s  STATE ROADBLOCK_CONFIRMATION
+   7.9 s  roadblock; branches [-46]
+   9.4 s  STATE RETURN_TO_MAZE
+   true: junction -3 mm ahead of the axle, the program thinks 0, -1; all [0]
+   probe -1: 50 mm, true: ahead 49, left -3
+  13.7 s  maze branch to the right
+   true: the line direction is 1.8 degrees wrong
+   true: the branch direction is 1.8 degrees wrong
+  15.0 s  STATE MAZE_ENTRANCE
+   true: ahead -14 left 7 angle 1.9; the program thinks ahead -14 left 1 angle 0.3
+  16.3 s  in the maze
+  16.3 s  STATE MAZE_MAPPING
+   look 1: error ahead 0 -> 0, left -6 -> -6
+   quarter None: error ahead 0 -> -6, left -6 -> 0
+   look 2: error ahead -6 -> -0, left 0 -> 0
+   quarter None: error ahead -0 -> -1, left 0 -> -0
+   true: ahead -19 left 10 angle -0.2; the program thinks ahead -13 left 5 angle -1.2
+  22.5 s  cell 1 0
+   look 1: error ahead 5 -> 5, left -5 -> -5
+   quarter None: error ahead 5 -> -7, left -5 -> -4
+   look 2: error ahead -7 -> 0, left -4 -> -4
+   quarter None: error ahead 0 -> 6, left -4 -> 1
+   true: ahead -23 left 3 angle -1.2; the program thinks ahead -14 left 3 angle -1.3
+  29.2 s  cell 2 0
+   look 1: error ahead 9 -> 9, left 0 -> 0
+   quarter None: error ahead 9 -> 0, left 0 -> -10
+   look 2: error ahead 0 -> 1, left -10 -> -10
+   quarter None: error ahead 1 -> 11, left -10 -> 1
+   true: ahead -30 left 2 angle -1.0; the program thinks ahead -14 left 3 angle -1.1
+  35.9 s  cell 3 0
+   look 1: error ahead 16 -> 16, left 1 -> 1
+   quarter None: error ahead 16 -> 2, left 1 -> -17
+   look 1: error ahead 2 -> 1, left -17 -> -17
+   true: ahead -20 left 17 angle -2.7; the program thinks ahead -13 left 5 angle -1.8
+  41.6 s  cell 3 1
+   look 1: error ahead 7 -> 7, left -12 -> -12
+   true: ahead -29 left 9 angle -1.9; the program thinks ahead -14 left 3 angle -1.0
+  44.1 s  cell 3 2
+   look 2: error ahead 15 -> 0, left -6 -> -6
+   quarter None: error ahead 0 -> -7, left -6 -> -3
+   look 2: error ahead -5 -> -1, left -3 -> -3
+   quarter None: error ahead -1 -> -4, left -3 -> 1
+   true: ahead -16 left -17 angle -5.7; the program thinks ahead -14 left 5 angle -1.7
+  50.3 s  cell 3 1
+   HIT maze_x3_1 50.6 s in turn:213 < quarter:310 < solve:394 < maze:480; ahead -18 left -16 angle -30.3
+   quarter None: error ahead 2 -> -20, left 22 -> 2
+   look 2: error ahead -20 -> -0, left 2 -> 2
+   quarter None: error ahead -0 -> -1, left 2 -> -1
+   true: ahead -19 left -1 angle -1.8; the program thinks ahead -13 left 4 angle -0.7
+  55.7 s  cell 3 2
+   look 2: error ahead 6 -> -0, left 5 -> 5
+   quarter None: error ahead -0 -> -6, left 5 -> -2
+   look 1: error ahead -6 -> -6, left -2 -> -2
+   true: ahead -12 left 0 angle -0.9; the program thinks ahead -13 left 2 angle -0.4
+  60.0 s  cell 4 2
+   look 2: error ahead -2 -> 2, left 2 -> 2
+   quarter None: error ahead 2 -> 1, left 2 -> -2
+   look 1: error ahead 1 -> 1, left -2 -> -2
+   true: ahead -21 left 3 angle -2.8; the program thinks ahead -14 left 6 angle -1.8
+  65.7 s  cell 4 3
+   look 1: error ahead 7 -> 7, left 3 -> 3
+   true: ahead -27 left -7 angle -2.2; the program thinks ahead -13 left 3 angle -1.0
+  68.2 s  cell 4 4
+   look 2: error ahead 13 -> -0, left 10 -> 10
+   quarter None: error ahead -0 -> 10, left 10 -> -0
+   look 1: error ahead 11 -> 10, left -0 -> -0
+   true: ahead -29 left 3 angle -2.3; the program thinks ahead -13 left 7 angle -1.5
+  74.0 s  cell 3 4
+   look 2: error ahead 15 -> -1, left 4 -> 4
+   quarter None: error ahead -1 -> 4, left 4 -> 1
+   look 1: error ahead 4 -> 4, left 1 -> 1
+   true: ahead -23 left 4 angle -2.2; the program thinks ahead -13 left 6 angle -1.9
+  79.8 s  cell 3 3
+   look 2: error ahead 10 -> -4, left 2 -> 2
+   quarter None: error ahead -4 -> -2, left 2 -> -4
+   look 1: error ahead -2 -> -2, left -4 -> -4
+   true: ahead -15 left 9 angle 0.4; the program thinks ahead -14 left 2 angle -0.2
+  84.0 s  cell 2 3
+   look 2: error ahead 1 -> 0, left -7 -> -7
+   quarter None: error ahead 0 -> 6, left -7 -> -1
+   look 1: error ahead 6 -> 6, left -1 -> -1
+   true: ahead -24 left 6 angle 0.3; the program thinks ahead -14 left 1 angle -0.4
+  88.9 s  cell 2 4
+   look 2: error ahead 10 -> -6, left -5 -> -5
+   quarter None: error ahead -6 -> -4, left -5 -> 6
+   look 1: error ahead -5 -> -5, left 6 -> 6
+   true: ahead -16 left 1 angle -1.7; the program thinks ahead -14 left 7 angle -1.5
+  94.6 s  cell 1 4
+   look 1: error ahead 2 -> 3, left 6 -> 6
+  94.9 s  STATE MAZE_SOLVING
+   true: ahead -24 left -3 angle -2.1; the program thinks ahead -14 left 5 angle -1.9
+  97.1 s  cell 0 4
+   quarter None: error ahead 11 -> -9, left 8 -> 9
+   look 2: error ahead -9 -> 2, left 9 -> 9
+   quarter None: error ahead 2 -> 10, left 9 -> -4
+ 100.0 s  STATE MAZE_EXIT
+ 100.0 s  maze solved: 17 cells, 83 s
+ 105.1 s  STATE LINE_FOLLOWING
+ 105.1 s  corner right
+ 105.1 s  STATE LINE_REACQUISITION
+ 105.1 s  on the line behind the maze
+
+ok   L4  604 through            130.8 s cells 19/17 +40  {'maze_maze_x0_1@41': 46, 'roadblock_roadblock_0@41': 41, 'maze_maze_x0_1@42': 12}
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.866 0.862, tape 0.942 0.937
+   2.6 s  STATE LINE_FOLLOWING
+  10.5 s  STATE ROADBLOCK_DETECTION
+  10.5 s  STATE ROADBLOCK_CONFIRMATION
+  12.0 s  roadblock; branches [-714]
+  13.5 s  STATE RETURN_TO_MAZE
+   true: junction -21 mm ahead of the axle, the program thinks 1, -1; all [1]
+   probe -1: None mm, true: ahead 33, left -9
+   probe 1: None mm, true: ahead 32, left -10
+   probe -1: None mm, true: ahead 59, left -6
+   probe -1: None mm, true: ahead 8, left -6
+   probe 1: 55 mm, true: ahead 58, left -8
+  28.3 s  maze branch to the left
+   true: the line direction is -3.0 degrees wrong
+   true: the branch direction is -3.1 degrees wrong
+  29.6 s  STATE MAZE_ENTRANCE
+   true: ahead -14 left -12 angle -3.2; the program thinks ahead -14 left 1 angle 0.1
+  30.9 s  in the maze
+  30.9 s  STATE MAZE_MAPPING
+   look 2: error ahead 0 -> 0, left 13 -> 13
+   quarter None: error ahead 0 -> -11, left 13 -> -0
+   look 1: error ahead -12 -> -12, left -0 -> -0
+   true: ahead -7 left -10 angle -2.2; the program thinks ahead -13 left 2 angle -0.4
+  35.2 s  cell 0 1
+   look 1: error ahead -6 -> -7, left 12 -> 12
+   true: ahead -11 left -19 angle -3.4; the program thinks ahead -13 left 5 angle -1.4
+  37.7 s  cell 0 2
+   look 1: error ahead -2 -> -2, left 24 -> 24
+   true: ahead -19 left -32 angle -3.5; the program thinks ahead -14 left 4 angle -1.5
+  40.6 s  cell 0 3
+   look 2: error ahead 4 -> -1, left 36 -> 36
+   HIT maze_x0_1 41.1 s in turn:213 < quarter:310 < solve:377 < maze:480; ahead -22 left -31 angle -20.6
+   HIT roadblock_0 41.1 s in turn:213 < quarter:310 < solve:377 < maze:480; ahead -22 left -31 angle -26.1
+   quarter None: error ahead -1 -> -36, left 36 -> -2
+   look 2: error ahead -36 -> 2, left -2 -> -2
+   quarter None: error ahead 2 -> -1, left -2 -> -2
+   quarter None: error ahead -1 -> -2, left -2 -> 0
+   look 1: error ahead -3 -> -3, left 0 -> 0
+   true: ahead -20 left -8 angle -3.9; the program thinks ahead -14 left 5 angle -1.7
+  49.7 s  cell 1 3
+   look 2: error ahead 7 -> 3, left 13 -> 13
+   quarter None: error ahead 3 -> -13, left 13 -> 2
+   look 2: error ahead -13 -> -2, left 2 -> 2
+   quarter None: error ahead -2 -> 4, left 2 -> -0
+   quarter None: error ahead 4 -> -0, left -0 -> -5
+   look 1: error ahead -1 -> -1, left -5 -> -5
+   true: ahead -18 left 8 angle -2.2; the program thinks ahead -13 left 7 angle -1.6
+  58.6 s  cell 1 2
+   look 1: error ahead 6 -> 5, left -1 -> -1
+   quarter None: error ahead 5 -> 2, left -1 -> 5
+   look 2: error ahead 2 -> -1, left 5 -> 5
+   quarter None: error ahead -1 -> 5, left 5 -> 1
+   true: ahead -26 left 0 angle -2.1; the program thinks ahead -14 left 5 angle -1.3
+  63.9 s  cell 1 1
+   look 1: error ahead 12 -> 12, left 5 -> 5
+   quarter None: error ahead 12 -> -6, left 5 -> 11
+   look 1: error ahead -6 -> -6, left 11 -> 11
+   true: ahead -12 left -11 angle -0.6; the program thinks ahead -14 left 2 angle -0.3
+  68.6 s  cell 2 1
+   look 2: error ahead -2 -> 1, left 13 -> 13
+   quarter None: error ahead 1 -> -13, left 13 -> 1
+   look 1: error ahead -14 -> -14, left 1 -> 1
+   true: ahead -5 left 2 angle -0.5; the program thinks ahead -13 left 2 angle -0.6
+  73.4 s  cell 2 2
+   look 2: error ahead -8 -> 0, left -0 -> -0
+   quarter None: error ahead 0 -> 1, left -0 -> -0
+   look 1: error ahead 1 -> 1, left -0 -> -0
+   true: ahead -22 left 8 angle -1.4; the program thinks ahead -13 left 6 angle -1.5
+  78.9 s  cell 3 2
+   look 1: error ahead 8 -> 8, left -2 -> -2
+   quarter None: error ahead 8 -> 1, left -2 -> 7
+   look 2: error ahead 1 -> -1, left 7 -> 7
+   quarter None: error ahead -1 -> 8, left 7 -> 0
+   true: ahead -31 left 4 angle -1.3; the program thinks ahead -14 left 3 angle -1.2
+  84.8 s  cell 4 2
+   look 2: error ahead 17 -> -0, left -1 -> -1
+   quarter None: error ahead -0 -> -1, left -1 -> -0
+   look 1: error ahead -1 -> -1, left -0 -> -0
+   true: ahead -19 left 8 angle 1.2; the program thinks ahead -14 left 1 angle -0.1
+  89.6 s  cell 4 3
+   look 1: error ahead 5 -> 6, left -7 -> -7
+   true: ahead -25 left 19 angle -0.4; the program thinks ahead -13 left 4 angle -1.6
+  92.2 s  cell 4 4
+   look 2: error ahead 11 -> 1, left -15 -> -15
+   quarter None: error ahead 1 -> 14, left -15 -> 0
+   look 1: error ahead 13 -> 13, left 0 -> 0
+   true: ahead -34 left 8 angle 1.0; the program thinks ahead -13 left 2 angle -0.2
+  97.0 s  cell 3 4
+   look 2: error ahead 21 -> -1, left -6 -> -6
+   quarter None: error ahead -1 -> 6, left -6 -> -2
+   look 1: error ahead 6 -> 6, left -2 -> -2
+   true: ahead -23 left 4 angle 0.7; the program thinks ahead -14 left 0 angle 0.3
+ 101.3 s  cell 3 3
+   look 2: error ahead 9 -> 1, left -4 -> -4
+   quarter None: error ahead 1 -> -2, left -4 -> -1
+   look 1: error ahead -2 -> -3, left -1 -> -1
+   true: ahead -18 left 6 angle -2.0; the program thinks ahead -14 left 6 angle -1.6
+ 107.1 s  cell 2 3
+   look 2: error ahead 4 -> 3, left 0 -> 0
+   quarter None: error ahead 3 -> 0, left 0 -> -2
+   look 1: error ahead 1 -> 1, left -2 -> -2
+   true: ahead -19 left 3 angle -2.1; the program thinks ahead -14 left 6 angle -1.3
+ 113.2 s  cell 2 4
+   look 2: error ahead 6 -> 3, left 2 -> 2
+   quarter None: error ahead 3 -> -4, left 2 -> 2
+   look 1: error ahead -4 -> -3, left 2 -> 2
+   true: ahead -14 left -1 angle -1.3; the program thinks ahead -13 left 3 angle -1.0
+ 117.4 s  cell 1 4
+   look 1: error ahead -1 -> -1, left 4 -> 4
+ 118.2 s  STATE MAZE_SOLVING
+   true: ahead -17 left -1 angle -1.5; the program thinks ahead -13 left 4 angle -1.2
+ 120.5 s  cell 0 4
+   quarter None: error ahead 4 -> 6, left 5 -> -5
+   look 2: error ahead 6 -> 2, left -5 -> -5
+   quarter None: error ahead 2 -> 5, left -5 -> 1
+ 124.1 s  STATE MAZE_EXIT
+ 124.1 s  maze solved: 19 cells, 93 s
+ 129.0 s  STATE LINE_FOLLOWING
+ 129.0 s  corner left
+ 129.0 s  STATE LINE_REACQUISITION
+ 129.0 s  on the line behind the maze
+
+ok   L4  605 through             87.7 s cells 13/13 +40  {'maze_maze_y5_0@77': 44, 'maze_maze_y5_0@78': 50, 'maze_maze_y5_0@79': 20}
+   0.0 s  STATE SELF_TEST
+   2.8 s  floor 0.866 0.862, tape 0.940 0.937
+   2.8 s  STATE LINE_FOLLOWING
+   6.4 s  STATE ROADBLOCK_DETECTION
+   6.4 s  STATE ROADBLOCK_CONFIRMATION
+   8.0 s  roadblock; branches []
+   9.5 s  STATE RETURN_TO_MAZE
+   true: junction 72 mm ahead of the axle, the program thinks 72, 1; all []
+   probe 1: 50 mm, true: ahead 53, left -8
+  13.8 s  maze branch to the left
+   true: the line direction is -1.7 degrees wrong
+   true: the branch direction is -1.7 degrees wrong
+  15.0 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left -7 angle -1.5; the program thinks ahead -14 left 1 angle 0.4
+  16.3 s  in the maze
+  16.3 s  STATE MAZE_MAPPING
+   look 1: error ahead 2 -> 1, left 8 -> 8
+   quarter None: error ahead 1 -> -8, left 8 -> 1
+   look 2: error ahead -8 -> 0, left 1 -> 1
+   quarter None: error ahead 0 -> 1, left 1 -> -2
+   true: ahead -21 left -2 angle -2.9; the program thinks ahead -13 left 5 angle -1.7
+  21.9 s  cell 1 0
+   look 2: error ahead 8 -> 0, left 7 -> 7
+   quarter None: error ahead 0 -> -7, left 7 -> -0
+   look 1: error ahead -7 -> -7, left -0 -> -0
+   true: ahead -11 left 2 angle -0.1; the program thinks ahead -13 left 1 angle -0.4
+  26.6 s  cell 1 1
+   look 2: error ahead -2 -> -2, left -1 -> -1
+   quarter None: error ahead -2 -> 1, left -1 -> -1
+   look 1: error ahead 1 -> 1, left -1 -> -1
+   true: ahead -23 left 15 angle 1.1; the program thinks ahead -13 left 3 angle -0.8
+  31.0 s  cell 0 1
+   look 2: error ahead 10 -> 1, left -12 -> -12
+   quarter None: error ahead 1 -> -12, left -12 -> -2
+   look 1: error ahead -12 -> -11, left -2 -> -2
+   true: ahead -7 left 6 angle -2.2; the program thinks ahead -14 left 7 angle -1.6
+  36.6 s  cell 0 2
+   look 2: error ahead -7 -> -1, left 1 -> 1
+   quarter None: error ahead -1 -> 1, left 1 -> 1
+   look 1: error ahead 1 -> 1, left 1 -> 1
+   true: ahead -25 left -5 angle -3.5; the program thinks ahead -14 left 6 angle -1.6
+  42.7 s  cell 1 2
+   look 2: error ahead 11 -> 0, left 11 -> 11
+   quarter None: error ahead 0 -> -12, left 11 -> 1
+   look 1: error ahead -12 -> -11, left 1 -> 1
+   true: ahead -5 left 0 angle -1.3; the program thinks ahead -14 left 3 angle -1.0
+  47.0 s  cell 1 3
+   look 2: error ahead -9 -> 3, left 3 -> 3
+   quarter None: error ahead 3 -> -4, left 3 -> 2
+   look 2: error ahead -4 -> -1, left 2 -> 2
+   quarter None: error ahead -1 -> 4, left 2 -> -0
+   quarter None: error ahead 3 -> -1, left -0 -> -2
+   look 1: error ahead -1 -> -1, left -2 -> -2
+   true: ahead -16 left 6 angle -2.4; the program thinks ahead -14 left 7 angle -1.8
+  55.8 s  cell 2 3
+   look 1: error ahead 3 -> 3, left 1 -> 1
+   quarter None: error ahead 3 -> -1, left 1 -> 2
+   look 2: error ahead -1 -> 2, left 2 -> 2
+   quarter None: error ahead 2 -> 2, left 2 -> -2
+   true: ahead -24 left 7 angle -1.8; the program thinks ahead -14 left 5 angle -1.7
+  61.5 s  cell 3 3
+   look 2: error ahead 10 -> 1, left -2 -> -2
+   quarter None: error ahead 1 -> 1, left -2 -> 1
+   look 1: error ahead 2 -> 2, left 1 -> 1
+   true: ahead -21 left 8 angle 1.0; the program thinks ahead -13 left 2 angle -0.5
+  66.3 s  cell 3 4
+   look 2: error ahead 8 -> -2, left -6 -> -6
+   quarter None: error ahead -2 -> 6, left -6 -> -2
+   look 1: error ahead 6 -> 5, left -2 -> -2
+   true: ahead -28 left 18 angle 1.7; the program thinks ahead -14 left 2 angle -1.0
+  70.6 s  cell 2 4
+   look 1: error ahead 15 -> 15, left -16 -> -16
+   true: ahead -36 left 37 angle 0.9; the program thinks ahead -14 left 5 angle -1.9
+  73.7 s  cell 1 4
+   look 1: error ahead 23 -> 23, left -32 -> -32
+  73.9 s  STATE MAZE_SOLVING
+   true: ahead -43 left 53 angle 1.4; the program thinks ahead -13 left 4 angle -1.4
+  76.2 s  cell 0 4
+   HIT maze_y5_0 77.1 s in turn:213 < quarter:310 < solve:403 < maze:480; ahead -29 left 47 angle 12.8
+   quarter None: error ahead 29 -> -49, left -49 -> -27
+   look 2: error ahead -49 -> 2, left -27 -> -27
+   quarter None: error ahead 2 -> 26, left -27 -> 0
+  80.8 s  STATE MAZE_EXIT
+  80.8 s  maze solved: 13 cells, 64 s
+  85.7 s  STATE LINE_FOLLOWING
+  85.7 s  corner left
+  85.7 s  STATE LINE_REACQUISITION
+  85.7 s  on the line behind the maze
+
+ok   L4  606 through            105.3 s cells 17/17 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.941 0.937
+   2.7 s  STATE LINE_FOLLOWING
+   6.0 s  STATE ROADBLOCK_DETECTION
+   6.0 s  STATE ROADBLOCK_CONFIRMATION
+   7.5 s  roadblock; branches []
+   9.1 s  STATE RETURN_TO_MAZE
+   true: junction 72 mm ahead of the axle, the program thinks 72, 1; all []
+   probe 1: 52 mm, true: ahead 51, left -9
+  13.5 s  maze branch to the left
+   true: the line direction is -1.6 degrees wrong
+   true: the branch direction is -1.6 degrees wrong
+  14.7 s  STATE MAZE_ENTRANCE
+   true: ahead -18 left -6 angle -1.1; the program thinks ahead -14 left -0 angle 0.6
+  16.0 s  in the maze
+  16.0 s  STATE MAZE_MAPPING
+   look 1: error ahead 4 -> 4, left 6 -> 6
+   quarter None: error ahead 4 -> -5, left 6 -> 4
+   look 2: error ahead -5 -> -2, left 4 -> 4
+   quarter None: error ahead -2 -> 3, left 4 -> 2
+   true: ahead -23 left -6 angle -3.1; the program thinks ahead -14 left 5 angle -1.6
+  22.1 s  cell 1 0
+   look 2: error ahead 10 -> -0, left 11 -> 11
+   quarter None: error ahead -0 -> -11, left 11 -> -1
+   look 1: error ahead -11 -> -11, left -1 -> -1
+   true: ahead -8 left 4 angle -0.6; the program thinks ahead -14 left 3 angle -0.9
+  26.9 s  cell 1 1
+   look 2: error ahead -5 -> 1, left -1 -> -1
+   quarter None: error ahead 1 -> 1, left -1 -> 0
+   look 2: error ahead 1 -> -0, left 0 -> 0
+   quarter None: error ahead -0 -> 2, left 0 -> 1
+   quarter None: error ahead 2 -> 0, left 1 -> -0
+   look 1: error ahead 0 -> -0, left -0 -> -0
+   true: ahead -20 left 4 angle -2.3; the program thinks ahead -14 left 7 angle -1.7
+  36.1 s  cell 2 1
+   look 1: error ahead 7 -> 7, left 3 -> 3
+   quarter None: error ahead 7 -> -3, left 3 -> 6
+   look 2: error ahead -3 -> -2, left 6 -> 6
+   quarter None: error ahead -2 -> 7, left 6 -> 2
+   true: ahead -28 left 1 angle -2.3; the program thinks ahead -14 left 6 angle -1.7
+  42.0 s  cell 3 1
+   look 1: error ahead 14 -> 14, left 5 -> 5
+   quarter None: error ahead 14 -> -7, left 5 -> 12
+   look 2: error ahead -7 -> 0, left 12 -> 12
+   quarter None: error ahead 0 -> 13, left 12 -> -0
+   true: ahead -33 left 4 angle -2.0; the program thinks ahead -14 left 5 angle -1.7
+  47.8 s  cell 4 1
+   look 2: error ahead 19 -> 4, left 1 -> 1
+   quarter None: error ahead 4 -> -2, left 1 -> 3
+   look 1: error ahead -2 -> -2, left 3 -> 3
+   true: ahead -16 left 1 angle 0.7; the program thinks ahead -14 left 1 angle -0.0
+  52.1 s  cell 4 2
+   look 2: error ahead 2 -> 2, left -0 -> -0
+   quarter None: error ahead 2 -> -0, left -0 -> 1
+   look 1: error ahead -1 -> -0, left 1 -> 1
+   true: ahead -20 left 10 angle 1.3; the program thinks ahead -13 left 2 angle -0.5
+  56.9 s  cell 3 2
+   look 2: error ahead 7 -> 1, left -8 -> -8
+   quarter None: error ahead 1 -> -8, left -8 -> -1
+   look 1: error ahead -8 -> -8, left -1 -> -1
+   true: ahead -14 left 9 angle -1.2; the program thinks ahead -14 left 6 angle -1.6
+  62.7 s  cell 3 3
+   look 1: error ahead 0 -> -0, left -3 -> -3
+   true: ahead -19 left 11 angle -1.2; the program thinks ahead -14 left 6 angle -1.7
+  65.2 s  cell 3 4
+   look 2: error ahead 7 -> 1, left -5 -> -5
+   quarter None: error ahead 1 -> 5, left -5 -> 0
+   look 1: error ahead 5 -> 5, left 0 -> 0
+   true: ahead -26 left 12 angle 0.0; the program thinks ahead -14 left 4 angle -1.6
+  70.0 s  cell 2 4
+   look 2: error ahead 13 -> 1, left -8 -> -8
+   quarter None: error ahead 1 -> 8, left -8 -> 1
+   look 1: error ahead 8 -> 7, left 1 -> 1
+   true: ahead -27 left 10 angle 1.6; the program thinks ahead -13 left 1 angle -0.2
+  74.3 s  cell 2 3
+   look 1: error ahead 14 -> 14, left -9 -> -9
+   quarter None: error ahead 14 -> -9, left -9 -> -13
+   look 2: error ahead -8 -> -0, left -13 -> -13
+   quarter None: error ahead -0 -> 12, left -13 -> -1
+   true: ahead -32 left 12 angle 0.2; the program thinks ahead -13 left 3 angle -0.9
+  80.8 s  cell 2 2
+   look 2: error ahead 19 -> 2, left -9 -> -9
+   quarter None: error ahead 2 -> -8, left -9 -> -2
+   look 1: error ahead -8 -> -9, left -2 -> -2
+   true: ahead -9 left 8 angle -1.7; the program thinks ahead -14 left 7 angle -1.5
+  86.5 s  cell 1 2
+   look 1: error ahead -5 -> -5, left -1 -> -1
+   true: ahead -17 left 5 angle -1.8; the program thinks ahead -13 left 5 angle -1.6
+  89.0 s  cell 0 2
+   look 2: error ahead 4 -> -2, left -0 -> -0
+   quarter None: error ahead -2 -> -0, left -0 -> 0
+   look 1: error ahead -0 -> -0, left 0 -> 0
+   true: ahead -20 left 2 angle -2.0; the program thinks ahead -14 left 5 angle -1.6
+  94.8 s  cell 0 3
+   look 1: error ahead 6 -> 7, left 3 -> 3
+  95.0 s  STATE MAZE_SOLVING
+   true: ahead -24 left -1 angle -1.9; the program thinks ahead -14 left 4 angle -1.5
+  97.3 s  cell 0 4
+   look 2: error ahead 10 -> 4, left 5 -> 5
+   quarter None: error ahead 4 -> -4, left 5 -> 4
+  98.9 s  STATE MAZE_EXIT
+  98.9 s  maze solved: 17 cells, 82 s
+ 103.4 s  STATE LINE_FOLLOWING
+ 103.4 s  corner left
+ 103.4 s  STATE LINE_REACQUISITION
+ 103.4 s  on the line behind the maze
+
+ok   L4  607 through            136.6 s cells 21/21 +40  {'maze_maze_y5_0@94': 13, 'maze_maze_y5_0@95': 11}
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.865 0.863, tape 0.941 0.938
+   2.7 s  STATE LINE_FOLLOWING
+   6.0 s  STATE ROADBLOCK_DETECTION
+   6.0 s  STATE ROADBLOCK_CONFIRMATION
+   7.5 s  roadblock; branches [-7]
+   9.0 s  STATE RETURN_TO_MAZE
+   true: junction 1 mm ahead of the axle, the program thinks 1, -1; all [1]
+   probe -1: 53 mm, true: ahead 52, left -2
+  13.1 s  maze branch to the right
+   true: the line direction is 1.9 degrees wrong
+   true: the branch direction is 1.9 degrees wrong
+  14.4 s  STATE MAZE_ENTRANCE
+   true: ahead -16 left 10 angle 1.8; the program thinks ahead -13 left 3 angle 0.1
+  15.7 s  in the maze
+  15.7 s  STATE MAZE_MAPPING
+   look 1: error ahead 3 -> 3, left -7 -> -7
+   quarter None: error ahead 3 -> -7, left -7 -> -2
+   look 2: error ahead -7 -> 2, left -2 -> -2
+   quarter None: error ahead 2 -> 3, left -2 -> 2
+   true: ahead -20 left 6 angle -0.0; the program thinks ahead -14 left 3 angle -0.8
+  21.9 s  cell 1 0
+   look 1: error ahead 6 -> 6, left -3 -> -3
+   quarter None: error ahead 6 -> -3, left -3 -> -5
+   look 2: error ahead -3 -> -0, left -5 -> -5
+   quarter None: error ahead -0 -> 6, left -5 -> -1
+   true: ahead -24 left 5 angle -0.8; the program thinks ahead -13 left 3 angle -1.1
+  28.5 s  cell 2 0
+   look 1: error ahead 11 -> 11, left -2 -> -2
+   quarter None: error ahead 11 -> -2, left -2 -> -13
+   look 2: error ahead -2 -> 1, left -13 -> -13
+   quarter None: error ahead 1 -> 13, left -13 -> 2
+   true: ahead -32 left 1 angle -0.6; the program thinks ahead -14 left 2 angle -0.6
+  34.9 s  cell 3 0
+   look 1: error ahead 19 -> 18, left 1 -> 1
+   quarter None: error ahead 18 -> 0, left 1 -> -19
+   look 1: error ahead -0 -> 1, left -19 -> -19
+   true: ahead -21 left 16 angle -2.5; the program thinks ahead -14 left 5 angle -1.1
+  40.4 s  cell 3 1
+   look 2: error ahead 6 -> -2, left -11 -> -11
+   quarter None: error ahead -2 -> -12, left -11 -> 0
+   look 2: error ahead -12 -> 3, left 0 -> 0
+   quarter None: error ahead 3 -> 2, left 0 -> 3
+   quarter None: error ahead 2 -> -4, left 3 -> 1
+   look 1: error ahead -4 -> -4, left 1 -> 1
+   true: ahead -14 left 1 angle -0.7; the program thinks ahead -13 left 3 angle -0.7
+  50.4 s  cell 4 1
+   look 2: error ahead 1 -> -1, left 2 -> 2
+   quarter None: error ahead -1 -> 1, left 2 -> 2
+   look 1: error ahead 1 -> 2, left 2 -> 2
+   true: ahead -22 left -11 angle -4.3; the program thinks ahead -13 left 6 angle -1.7
+  56.1 s  cell 4 2
+   look 2: error ahead 9 -> -2, left 17 -> 17
+   quarter None: error ahead -2 -> 14, left 17 -> 3
+   look 1: error ahead 14 -> 14, left 3 -> 3
+   true: ahead -36 left -27 angle -6.9; the program thinks ahead -14 left 6 angle -1.8
+  62.0 s  cell 3 2
+   look 2: error ahead 23 -> 1, left 33 -> 33
+   quarter None: error ahead 1 -> -32, left 33 -> 1
+   look 1: error ahead -32 -> -33, left 1 -> 1
+   true: ahead 1 left -7 angle 0.7; the program thinks ahead -26 left 1 angle 1.6
+  66.1 s  cell 3 3
+   look 2: error ahead -27 -> 1, left 8 -> 8
+   quarter None: error ahead 1 -> 6, left 8 -> 2
+   look 2: error ahead 7 -> 2, left 2 -> 2
+   quarter None: error ahead 2 -> -0, left 2 -> 2
+   quarter None: error ahead -0 -> -3, left 2 -> 2
+   look 1: error ahead -3 -> -3, left 2 -> 2
+   true: ahead -17 left 12 angle 1.2; the program thinks ahead -14 left 2 angle -1.0
+  77.1 s  cell 4 3
+   look 2: error ahead 3 -> 1, left -10 -> -10
+   quarter None: error ahead 1 -> -10, left -10 -> -0
+   look 1: error ahead -9 -> -10, left -0 -> -0
+   true: ahead -12 left 8 angle -1.3; the program thinks ahead -13 left 5 angle -1.7
+  82.4 s  cell 4 4
+   look 2: error ahead -1 -> 3, left -3 -> -3
+   quarter None: error ahead 3 -> -5, left -3 -> -4
+   look 1: error ahead -4 -> -5, left -4 -> -4
+   true: ahead -15 left 3 angle -2.8; the program thinks ahead -13 left 7 angle -1.5
+  88.3 s  cell 3 4
+   look 1: error ahead 2 -> 2, left 4 -> 4
+   true: ahead -21 left -7 angle -2.5; the program thinks ahead -14 left 5 angle -1.3
+  90.9 s  cell 2 4
+   look 1: error ahead 7 -> 7, left 12 -> 12
+   true: ahead -25 left -14 angle -2.5; the program thinks ahead -14 left 4 angle -1.3
+  93.9 s  cell 1 4
+   look 2: error ahead 11 -> -0, left 18 -> 18
+   HIT maze_y5_0 94.5 s in turn:213 < quarter:310 < solve:377 < maze:480; ahead -27 left -14 angle -31.5
+   quarter None: error ahead -0 -> -18, left 18 -> 0
+   look 2: error ahead -18 -> 3, left 0 -> 0
+   quarter None: error ahead 3 -> -1, left 0 -> 2
+   quarter None: error ahead -1 -> -7, left 2 -> 1
+   look 1: error ahead -6 -> -6, left 1 -> 1
+   true: ahead -14 left 30 angle 2.6; the program thinks ahead -13 left 5 angle -1.8
+ 103.5 s  cell 1 3
+   look 1: error ahead 0 -> 0, left -25 -> -25
+   quarter None: error ahead 0 -> 23, left -25 -> 1
+   look 2: error ahead 23 -> 2, left 1 -> 1
+   quarter None: error ahead 2 -> 1, left 1 -> -2
+   true: ahead -17 left 27 angle 1.3; the program thinks ahead -13 left 5 angle -1.7
+ 108.8 s  cell 1 2
+   look 1: error ahead 3 -> 3, left -22 -> -22
+   quarter None: error ahead 3 -> 20, left -22 -> 3
+   look 2: error ahead 20 -> 2, left 3 -> 3
+   quarter None: error ahead 2 -> 3, left 3 -> -2
+   true: ahead -23 left 23 angle 0.4; the program thinks ahead -14 left 7 angle -1.7
+ 114.7 s  cell 1 1
+   look 2: error ahead 9 -> 0, left -16 -> -16
+   quarter None: error ahead 0 -> 15, left -16 -> 1
+   look 1: error ahead 15 -> 15, left 1 -> 1
+   true: ahead -37 left 19 angle 2.2; the program thinks ahead -13 left 3 angle -0.9
+ 119.4 s  cell 0 1
+   look 2: error ahead 24 -> 1, left -16 -> -16
+   quarter None: error ahead 1 -> 14, left -16 -> 1
+   look 1: error ahead 14 -> 14, left 1 -> 1
+   true: ahead -37 left 18 angle 3.4; the program thinks ahead -14 left -0 angle 0.1
+ 123.7 s  cell 0 2
+   look 1: error ahead 23 -> 23, left -18 -> -18
+   true: ahead -42 left 42 angle 2.4; the program thinks ahead -14 left 4 angle -1.0
+ 126.8 s  cell 0 3
+   look 1: error ahead 28 -> 28, left -38 -> -38
+ 127.0 s  STATE MAZE_SOLVING
+   true: ahead -49 left 63 angle 1.7; the program thinks ahead -13 left 5 angle -1.7
+ 129.3 s  cell 0 4
+   look 2: error ahead 36 -> -2, left -58 -> -58
+   quarter None: error ahead -2 -> -58, left -58 -> 2
+ 130.5 s  STATE MAZE_EXIT
+ 130.5 s  maze solved: 21 cells, 114 s
+ 134.6 s  STATE LINE_FOLLOWING
+ 134.6 s  corner right
+ 134.6 s  STATE LINE_REACQUISITION
+ 134.6 s  on the line behind the maze
+
+ok   L4  608 through            116.1 s cells 17/15 +40  
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.866 0.863, tape 0.940 0.938
+   2.6 s  STATE LINE_FOLLOWING
+   8.0 s  STATE ROADBLOCK_DETECTION
+   8.0 s  STATE ROADBLOCK_CONFIRMATION
+   9.5 s  roadblock; branches [-304]
+  11.0 s  STATE RETURN_TO_MAZE
+   true: junction 1 mm ahead of the axle, the program thinks 0, -1; all [0]
+   probe -1: 54 mm, true: ahead 54, left -3
+  17.0 s  maze branch to the right
+   true: the line direction is 1.4 degrees wrong
+   true: the branch direction is 1.3 degrees wrong
+  18.3 s  STATE MAZE_ENTRANCE
+   true: ahead -17 left 6 angle 1.7; the program thinks ahead -14 left 2 angle 0.5
+  19.6 s  in the maze
+  19.6 s  STATE MAZE_MAPPING
+   look 1: error ahead 3 -> 3, left -4 -> -4
+   quarter None: error ahead 3 -> -5, left -4 -> -3
+   look 2: error ahead -5 -> 0, left -3 -> -3
+   quarter None: error ahead 0 -> 3, left -3 -> 1
+   true: ahead -21 left 6 angle -0.5; the program thinks ahead -13 left 3 angle -1.0
+  25.8 s  cell 1 0
+   look 1: error ahead 8 -> 8, left -3 -> -3
+   quarter None: error ahead 8 -> -3, left -3 -> -8
+   look 1: error ahead -3 -> -3, left -8 -> -8
+   true: ahead -16 left 7 angle -3.1; the program thinks ahead -14 left 5 angle -1.9
+  31.4 s  cell 1 1
+   look 2: error ahead 3 -> -0, left -2 -> -2
+   quarter None: error ahead -0 -> -4, left -2 -> 1
+   look 1: error ahead -3 -> -3, left 2 -> 2
+   true: ahead -17 left -13 angle -4.8; the program thinks ahead -14 left 6 angle -1.7
+  37.3 s  cell 0 1
+   look 2: error ahead 3 -> 1, left 19 -> 19
+   quarter None: error ahead 1 -> -18, left 19 -> 1
+   look 1: error ahead -18 -> -17, left 1 -> 1
+   true: ahead -4 left -5 angle -1.0; the program thinks ahead -17 left 2 angle -0.2
+  41.4 s  cell 0 2
+   look 2: error ahead -14 -> -2, left 7 -> 7
+   quarter None: error ahead -2 -> -7, left 7 -> -3
+   look 1: error ahead -7 -> -7, left -3 -> -3
+   true: ahead -12 left 11 angle 0.8; the program thinks ahead -14 left 3 angle -0.3
+  46.4 s  cell 1 2
+   look 1: error ahead -2 -> -1, left -8 -> -8
+   quarter None: error ahead -1 -> -9, left -8 -> 3
+   look 2: error ahead -9 -> -0, left 3 -> 3
+   quarter None: error ahead -0 -> -3, left 3 -> -0
+   true: ahead -16 left 7 angle -0.9; the program thinks ahead -13 left 4 angle -1.4
+  53.1 s  cell 2 2
+   look 1: error ahead 3 -> 3, left -3 -> -3
+   quarter None: error ahead 3 -> -3, left -3 -> -3
+   look 2: error ahead -3 -> 2, left -3 -> -3
+   quarter None: error ahead 2 -> 2, left -3 -> 2
+   true: ahead -24 left 3 angle -0.7; the program thinks ahead -14 left 3 angle -1.0
+  59.8 s  cell 3 2
+   look 2: error ahead 10 -> -1, left 0 -> 0
+   quarter None: error ahead -1 -> -1, left 0 -> 1
+   look 1: error ahead -1 -> -1, left 1 -> 1
+   true: ahead -19 left -1 angle -2.8; the program thinks ahead -14 left 6 angle -1.7
+  65.5 s  cell 3 3
+   look 2: error ahead 6 -> 1, left 7 -> 7
+   quarter None: error ahead 1 -> 7, left 7 -> -2
+   look 2: error ahead 6 -> -2, left -2 -> -2
+   quarter None: error ahead -2 -> 3, left -2 -> -3
+   quarter None: error ahead 3 -> 1, left -3 -> 2
+   look 1: error ahead 1 -> 1, left 2 -> 2
+   true: ahead -22 left 2 angle 0.3; the program thinks ahead -14 left 2 angle -0.1
+  76.3 s  cell 4 3
+   look 2: error ahead 8 -> 2, left -0 -> -0
+   quarter None: error ahead 2 -> -1, left -0 -> -2
+   look 1: error ahead -1 -> -2, left -2 -> -2
+   true: ahead -17 left 7 angle -2.0; the program thinks ahead -14 left 7 angle -1.5
+  82.0 s  cell 4 4
+   look 2: error ahead 4 -> 1, left -0 -> -0
+   quarter None: error ahead 1 -> -1, left -0 -> -1
+   look 1: error ahead -1 -> -1, left -1 -> -1
+   true: ahead -20 left -0 angle -3.1; the program thinks ahead -14 left 5 angle -1.8
+  88.0 s  cell 3 4
+   look 1: error ahead 6 -> 7, left 5 -> 5
+   true: ahead -27 left -9 angle -2.7; the program thinks ahead -13 left 5 angle -1.5
+  90.5 s  cell 2 4
+   look 2: error ahead 13 -> -0, left 14 -> 14
+   quarter None: error ahead -0 -> 14, left 14 -> -1
+   look 1: error ahead 14 -> 14, left -1 -> -1
+   true: ahead -34 left 2 angle -2.6; the program thinks ahead -14 left 5 angle -1.8
+  96.3 s  cell 2 3
+   look 2: error ahead 21 -> 0, left 3 -> 3
+   quarter None: error ahead 0 -> -5, left 3 -> -1
+   look 1: error ahead -4 -> -4, left -1 -> -1
+   true: ahead -17 left 7 angle 0.9; the program thinks ahead -14 left 2 angle -0.2
+ 100.6 s  cell 1 3
+   look 1: error ahead 4 -> 4, left -5 -> -5
+   true: ahead -23 left 17 angle -0.4; the program thinks ahead -14 left 5 angle -1.4
+ 103.7 s  cell 0 3
+   look 2: error ahead 10 -> 1, left -12 -> -12
+   quarter None: error ahead 1 -> 11, left -12 -> 0
+   look 1: error ahead 11 -> 11, left 0 -> 0
+ 105.7 s  STATE MAZE_SOLVING
+   true: ahead -31 left 9 angle 0.3; the program thinks ahead -14 left 3 angle -0.9
+ 108.0 s  cell 0 4
+   look 2: error ahead 18 -> 2, left -6 -> -6
+   quarter None: error ahead 2 -> -5, left -6 -> -2
+ 109.7 s  STATE MAZE_EXIT
+ 109.7 s  maze solved: 17 cells, 90 s
+ 114.3 s  STATE LINE_FOLLOWING
+ 114.3 s  corner right
+ 114.3 s  STATE LINE_REACQUISITION
+ 114.3 s  on the line behind the maze
+
+ok   L4  609 through            110.8 s cells 17/15 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.941 0.938
+   2.7 s  STATE LINE_FOLLOWING
+   5.8 s  STATE ROADBLOCK_DETECTION
+   5.8 s  STATE ROADBLOCK_CONFIRMATION
+   7.3 s  roadblock; branches [46]
+   8.8 s  STATE RETURN_TO_MAZE
+   true: junction 44 mm ahead of the axle, the program thinks 46, -1; all [46]
+   probe -1: 51 mm, true: ahead 52, left -5
+  12.5 s  maze branch to the right
+   true: the line direction is 1.9 degrees wrong
+   true: the branch direction is 1.8 degrees wrong
+  13.8 s  STATE MAZE_ENTRANCE
+   true: ahead -16 left 8 angle 1.7; the program thinks ahead -14 left 2 angle -0.1
+  15.1 s  in the maze
+  15.1 s  STATE MAZE_MAPPING
+   look 1: error ahead 2 -> 2, left -6 -> -6
+   quarter None: error ahead 2 -> -6, left -6 -> -3
+   look 2: error ahead -6 -> 1, left -3 -> -3
+   quarter None: error ahead 1 -> 3, left -3 -> -0
+   true: ahead -21 left 10 angle 0.1; the program thinks ahead -13 left 4 angle -1.0
+  21.2 s  cell 1 0
+   look 1: error ahead 8 -> 8, left -6 -> -6
+   quarter None: error ahead 8 -> -6, left -6 -> -8
+   look 2: error ahead -6 -> 0, left -8 -> -8
+   quarter None: error ahead 0 -> 6, left -8 -> -0
+   true: ahead -25 left 5 angle -0.9; the program thinks ahead -13 left 4 angle -1.2
+  27.7 s  cell 2 0
+   look 1: error ahead 11 -> 11, left -1 -> -1
+   quarter None: error ahead 11 -> -3, left -1 -> -11
+   look 2: error ahead -3 -> 1, left -11 -> -11
+   quarter None: error ahead 1 -> 10, left -11 -> 0
+   true: ahead -30 left 4 angle -0.8; the program thinks ahead -13 left 4 angle -0.9
+  34.3 s  cell 3 0
+   look 1: error ahead 16 -> 16, left 0 -> 0
+   quarter None: error ahead 16 -> 0, left 0 -> -16
+   look 2: error ahead 0 -> 0, left -16 -> -16
+   quarter None: error ahead 0 -> 16, left -16 -> -1
+   true: ahead -35 left 4 angle -1.4; the program thinks ahead -13 left 4 angle -1.4
+  40.9 s  cell 4 0
+   look 2: error ahead 21 -> 2, left -0 -> -0
+   quarter None: error ahead 2 -> -0, left -0 -> -2
+   look 1: error ahead -0 -> -1, left -2 -> -2
+   true: ahead -22 left 2 angle -2.5; the program thinks ahead -14 left 5 angle -1.5
+  46.6 s  cell 4 1
+   look 2: error ahead 7 -> 0, left 3 -> 3
+   quarter None: error ahead 0 -> 3, left 3 -> 0
+   look 1: error ahead 3 -> 3, left 0 -> 0
+   true: ahead -21 left -5 angle -3.5; the program thinks ahead -14 left 5 angle -1.8
+  52.4 s  cell 3 1
+   look 1: error ahead 7 -> 8, left 10 -> 10
+   true: ahead -27 left -16 angle -2.6; the program thinks ahead -14 left 4 angle -1.0
+  54.9 s  cell 2 1
+   look 2: error ahead 13 -> -0, left 20 -> 20
+   quarter None: error ahead -0 -> -22, left 20 -> -3
+   look 1: error ahead -22 -> -22, left -3 -> -3
+   true: ahead 0 left 5 angle 0.7; the program thinks ahead -14 left 1 angle 0.1
+  59.8 s  cell 2 2
+   look 2: error ahead -14 -> -3, left -4 -> -4
+   quarter None: error ahead -3 -> -3, left -4 -> 2
+   look 2: error ahead -3 -> 2, left 2 -> 2
+   quarter None: error ahead 2 -> -3, left 2 -> 1
+   quarter None: error ahead -3 -> -2, left 1 -> -4
+   look 1: error ahead -2 -> -2, left -4 -> -4
+   true: ahead -16 left 11 angle -1.0; the program thinks ahead -13 left 4 angle -1.6
+  69.9 s  cell 3 2
+   look 1: error ahead 3 -> 3, left -7 -> -7
+   quarter None: error ahead 3 -> -5, left -7 -> -4
+   look 2: error ahead -4 -> -2, left -4 -> -4
+   quarter None: error ahead -2 -> 1, left -4 -> -4
+   true: ahead -22 left 8 angle -0.7; the program thinks ahead -13 left 3 angle -0.9
+  76.6 s  cell 4 2
+   look 2: error ahead 8 -> 2, left -5 -> -5
+   quarter None: error ahead 2 -> -3, left -5 -> -3
+   look 1: error ahead -3 -> -3, left -3 -> -3
+   true: ahead -15 left 12 angle -1.2; the program thinks ahead -13 left 6 angle -1.8
+  82.4 s  cell 4 3
+   look 2: error ahead 2 -> -1, left -6 -> -6
+   quarter None: error ahead -1 -> -4, left -6 -> -1
+   look 1: error ahead -4 -> -4, left -1 -> -1
+   true: ahead -15 left 13 angle -0.5; the program thinks ahead -13 left 6 angle -1.6
+  87.9 s  cell 3 3
+   look 1: error ahead 2 -> 2, left -7 -> -7
+   true: ahead -22 left 20 angle -0.6; the program thinks ahead -13 left 6 angle -1.8
+  91.0 s  cell 2 3
+   look 1: error ahead 9 -> 8, left -14 -> -14
+   true: ahead -28 left 26 angle -0.1; the program thinks ahead -14 left 4 angle -1.3
+  93.6 s  cell 1 3
+   look 1: error ahead 14 -> 15, left -22 -> -22
+   quarter None: error ahead 15 -> 20, left -22 -> 13
+   look 1: error ahead 20 -> 20, left 13 -> 13
+   true: ahead -39 left -4 angle 0.7; the program thinks ahead -14 left 3 angle -0.4
+  98.4 s  cell 1 4
+   look 2: error ahead 25 -> -4, left 7 -> 7
+   quarter None: error ahead -4 -> 8, left 7 -> 2
+   look 1: error ahead 9 -> 8, left 2 -> 2
+ 101.4 s  STATE MAZE_SOLVING
+   true: ahead -27 left 7 angle -1.7; the program thinks ahead -14 left 8 angle -1.6
+ 103.8 s  cell 0 4
+ 104.4 s  STATE MAZE_EXIT
+ 104.4 s  maze solved: 17 cells, 89 s
+ 109.0 s  STATE LINE_FOLLOWING
+ 109.0 s  corner right
+ 109.0 s  STATE LINE_REACQUISITION
+ 109.0 s  on the line behind the maze
+
+ok   L4  610 through            109.9 s cells 17/15 +40  {'maze_maze_x5_0@70': 39, 'wall_wall_0@70': 37, 'wall_wall_0@71': 13, 'maze_maze_x5_0@71': 16}
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.941 0.938
+   2.7 s  STATE LINE_FOLLOWING
+   8.2 s  STATE ROADBLOCK_DETECTION
+   8.2 s  STATE ROADBLOCK_CONFIRMATION
+   9.7 s  roadblock; branches [-318]
+  11.2 s  STATE RETURN_TO_MAZE
+   true: junction 1 mm ahead of the axle, the program thinks 1, -1; all [1]
+   probe -1: 55 mm, true: ahead 54, left -0
+  17.3 s  maze branch to the right
+   true: the line direction is 1.9 degrees wrong
+   true: the branch direction is 1.9 degrees wrong
+  18.6 s  STATE MAZE_ENTRANCE
+   true: ahead -16 left 9 angle 2.4; the program thinks ahead -14 left 1 angle 0.6
+  20.0 s  in the maze
+  20.0 s  STATE MAZE_MAPPING
+   look 2: error ahead 2 -> 1, left -8 -> -8
+   quarter None: error ahead 1 -> -8, left -8 -> 0
+   look 1: error ahead -8 -> -7, left 0 -> 0
+   true: ahead -14 left 8 angle -1.5; the program thinks ahead -14 left 7 angle -1.6
+  25.2 s  cell 0 1
+   look 2: error ahead 0 -> 1, left -1 -> -1
+   quarter None: error ahead 1 -> 1, left -1 -> 1
+   look 1: error ahead 1 -> 1, left 1 -> 1
+   true: ahead -23 left 11 angle 0.6; the program thinks ahead -13 left 4 angle -1.1
+  30.0 s  cell 1 1
+   look 2: error ahead 10 -> -1, left -7 -> -7
+   quarter None: error ahead -1 -> -7, left -7 -> 1
+   look 2: error ahead -7 -> 1, left 1 -> 1
+   quarter None: error ahead 1 -> -1, left 1 -> 0
+   quarter None: error ahead -1 -> -1, left 0 -> -1
+   look 1: error ahead -1 -> -1, left -1 -> -1
+   true: ahead -21 left 11 angle 0.8; the program thinks ahead -13 left 2 angle -0.8
+  39.8 s  cell 1 0
+   look 2: error ahead 8 -> 2, left -9 -> -9
+   quarter None: error ahead 2 -> -9, left -9 -> -0
+   look 1: error ahead -9 -> -9, left -0 -> -0
+   true: ahead -9 left 8 angle -1.7; the program thinks ahead -14 left 6 angle -1.8
+  45.5 s  cell 2 0
+   look 1: error ahead -4 -> -4, left -2 -> -2
+   quarter None: error ahead -4 -> -3, left -2 -> 5
+   look 2: error ahead -3 -> -1, left 5 -> 5
+   quarter None: error ahead -1 -> -5, left 5 -> -1
+   true: ahead -17 left 3 angle -1.0; the program thinks ahead -14 left 2 angle -0.9
+  52.2 s  cell 3 0
+   look 1: error ahead 3 -> 3, left -1 -> -1
+   quarter None: error ahead 3 -> -1, left -1 -> -2
+   look 2: error ahead -1 -> -1, left -2 -> -2
+   quarter None: error ahead -1 -> 3, left -2 -> -1
+   true: ahead -23 left 2 angle -0.9; the program thinks ahead -14 left 3 angle -0.8
+  58.9 s  cell 4 0
+   look 2: error ahead 9 -> -3, left 1 -> 1
+   quarter None: error ahead -3 -> -1, left 1 -> 4
+   look 1: error ahead -1 -> -1, left 4 -> 4
+   true: ahead -22 left -6 angle -3.2; the program thinks ahead -14 left 7 angle -1.6
+  64.1 s  cell 4 1
+   look 1: error ahead 9 -> 9, left 13 -> 13
+   true: ahead -26 left -16 angle -3.3; the program thinks ahead -13 left 6 angle -1.7
+  67.2 s  cell 4 2
+   look 1: error ahead 13 -> 13, left 22 -> 22
+   true: ahead -33 left -28 angle -3.0; the program thinks ahead -14 left 4 angle -1.4
+  69.7 s  cell 4 3
+   look 1: error ahead 19 -> 19, left 32 -> 32
+   HIT maze_x5_0 70.2 s in turn:213 < quarter:310 < solve:377 < maze:480; ahead -36 left -27 angle -22.9
+   HIT wall_0 70.3 s in turn:213 < quarter:310 < solve:377 < maze:480; ahead -36 left -27 angle -25.9
+   quarter None: error ahead 19 -> -32, left 32 -> 19
+   look 2: error ahead -32 -> 2, left 19 -> 19
+   quarter None: error ahead 2 -> 19, left 19 -> -1
+   true: ahead -38 left 6 angle -1.6; the program thinks ahead -14 left 5 angle -1.6
+  76.0 s  cell 4 4
+   look 2: error ahead 24 -> 0, left -1 -> -1
+   quarter None: error ahead 0 -> -1, left -1 -> 0
+   look 1: error ahead -1 -> -1, left 0 -> 0
+   true: ahead -21 left 0 angle -2.6; the program thinks ahead -14 left 6 angle -1.6
+  81.8 s  cell 3 4
+   look 2: error ahead 7 -> -2, left 6 -> 6
+   quarter None: error ahead -2 -> 4, left 6 -> 1
+   look 1: error ahead 4 -> 4, left 1 -> 1
+   true: ahead -25 left -9 angle -3.9; the program thinks ahead -13 left 6 angle -1.6
+  87.1 s  cell 3 3
+   look 2: error ahead 11 -> -2, left 15 -> 15
+   quarter None: error ahead -2 -> -14, left 15 -> -2
+   look 1: error ahead -14 -> -14, left -2 -> -2
+   true: ahead -5 left 1 angle -0.7; the program thinks ahead -14 left 2 angle -0.5
+  91.9 s  cell 2 3
+   look 1: error ahead -9 -> -9, left 1 -> 1
+   true: ahead -8 left 2 angle -1.6; the program thinks ahead -14 left 4 angle -1.4
+  94.5 s  cell 1 3
+   look 1: error ahead -4 -> -4, left 2 -> 2
+   true: ahead -14 left 1 angle -0.9; the program thinks ahead -14 left 4 angle -0.7
+  97.5 s  cell 0 3
+   look 2: error ahead 0 -> -2, left 3 -> 3
+   quarter None: error ahead -2 -> -3, left 3 -> -1
+   look 1: error ahead -3 -> -3, left -1 -> -1
+  99.5 s  STATE MAZE_SOLVING
+   true: ahead -15 left 12 angle 0.8; the program thinks ahead -13 left 3 angle -0.6
+ 101.8 s  cell 0 4
+   look 2: error ahead 2 -> 1, left -9 -> -9
+   quarter None: error ahead 1 -> -9, left -9 -> -2
+ 103.5 s  STATE MAZE_EXIT
+ 103.5 s  maze solved: 17 cells, 83 s
+ 108.1 s  STATE LINE_FOLLOWING
+ 108.1 s  corner right
+ 108.1 s  STATE LINE_REACQUISITION
+ 108.1 s  on the line behind the maze
+
+ok   L4  611 through             98.1 s cells 15/15 +40  {'maze_maze_y5_0@70': 39, 'maze_maze_y5_0@71': 15}
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.866 0.862, tape 0.941 0.938
+   2.6 s  STATE LINE_FOLLOWING
+   5.9 s  STATE ROADBLOCK_DETECTION
+   5.9 s  STATE ROADBLOCK_CONFIRMATION
+   7.5 s  roadblock; branches []
+   9.0 s  STATE RETURN_TO_MAZE
+   true: junction 72 mm ahead of the axle, the program thinks 72, 1; all []
+   probe 1: 50 mm, true: ahead 52, left -9
+  13.1 s  maze branch to the left
+   true: the line direction is -1.5 degrees wrong
+   true: the branch direction is -1.5 degrees wrong
+  14.4 s  STATE MAZE_ENTRANCE
+   true: ahead -14 left -4 angle -1.4; the program thinks ahead -13 left 2 angle 0.2
+  15.7 s  in the maze
+  15.7 s  STATE MAZE_MAPPING
+   look 1: error ahead 1 -> 0, left 6 -> 6
+   quarter None: error ahead 0 -> -5, left 6 -> 0
+   look 1: error ahead -5 -> -6, left 0 -> 0
+   true: ahead -13 left 1 angle -0.8; the program thinks ahead -13 left 2 angle -0.8
+  20.0 s  cell 0 1
+   look 2: error ahead -0 -> -2, left 1 -> 1
+   quarter None: error ahead -2 -> 1, left 1 -> 2
+   look 1: error ahead 1 -> 1, left 2 -> 2
+   true: ahead -22 left -6 angle -3.4; the program thinks ahead -14 left 6 angle -1.5
+  25.9 s  cell 1 1
+   look 1: error ahead 9 -> 8, left 12 -> 12
+   quarter None: error ahead 8 -> -13, left 12 -> 9
+   look 2: error ahead -13 -> -1, left 9 -> 9
+   quarter None: error ahead -1 -> 9, left 9 -> 1
+   true: ahead -27 left 1 angle -2.3; the program thinks ahead -14 left 6 angle -1.8
+  31.4 s  cell 2 1
+   look 2: error ahead 14 -> -0, left 5 -> 5
+   quarter None: error ahead -0 -> -4, left 5 -> 0
+   look 1: error ahead -4 -> -4, left 0 -> 0
+   true: ahead -13 left 8 angle 1.0; the program thinks ahead -14 left 1 angle -0.2
+  36.1 s  cell 2 2
+   look 2: error ahead -1 -> 0, left -7 -> -7
+   quarter None: error ahead 0 -> 5, left -7 -> 1
+   look 2: error ahead 5 -> -1, left 1 -> 1
+   quarter None: error ahead -1 -> 1, left 1 -> 2
+   quarter None: error ahead 1 -> 1, left 2 -> 1
+   look 1: error ahead 1 -> 1, left 1 -> 1
+   true: ahead -21 left 5 angle -1.8; the program thinks ahead -13 left 6 angle -1.7
+  45.5 s  cell 3 2
+   look 1: error ahead 7 -> 7, left 1 -> 1
+   quarter None: error ahead 7 -> -1, left 1 -> 7
+   look 2: error ahead -1 -> -1, left 7 -> 7
+   quarter None: error ahead -1 -> 7, left 7 -> 1
+   true: ahead -26 left 2 angle -0.9; the program thinks ahead -14 left 3 angle -0.9
+  51.4 s  cell 4 2
+   look 2: error ahead 12 -> 1, left 1 -> 1
+   quarter None: error ahead 1 -> -1, left 1 -> -1
+   look 1: error ahead -2 -> -2, left -1 -> -1
+   true: ahead -18 left 7 angle 0.8; the program thinks ahead -13 left 2 angle -0.3
+  56.2 s  cell 4 3
+   look 1: error ahead 5 -> 5, left -5 -> -5
+   true: ahead -24 left 15 angle -0.2; the program thinks ahead -14 left 3 angle -1.3
+  58.7 s  cell 4 4
+   look 2: error ahead 10 -> -3, left -12 -> -12
+   quarter None: error ahead -3 -> 11, left -12 -> -2
+   look 1: error ahead 11 -> 11, left -3 -> -3
+   true: ahead -31 left 14 angle 0.8; the program thinks ahead -13 left 3 angle -0.8
+  63.4 s  cell 3 4
+   look 1: error ahead 18 -> 18, left -11 -> -11
+   true: ahead -36 left 24 angle 0.8; the program thinks ahead -13 left 3 angle -0.7
+  65.9 s  cell 2 4
+   look 1: error ahead 23 -> 23, left -21 -> -21
+   true: ahead -41 left 33 angle 0.0; the program thinks ahead -14 left 4 angle -1.4
+  68.5 s  cell 1 4
+   look 2: error ahead 27 -> 2, left -29 -> -29
+   HIT maze_y5_0 70.2 s in turn:213 < quarter:310 < solve:377 < maze:480; ahead -27 left 27 angle 23.5
+   quarter None: error ahead 2 -> -30, left -29 -> -4
+   look 2: error ahead -30 -> 1, left -4 -> -4
+   quarter None: error ahead 1 -> -4, left -4 -> -1
+   quarter None: error ahead -4 -> -4, left -1 -> 3
+   look 1: error ahead -5 -> -5, left 3 -> 3
+   true: ahead -15 left -19 angle -4.5; the program thinks ahead -13 left 4 angle -1.4
+  79.3 s  cell 1 3
+   look 1: error ahead 2 -> 1, left 23 -> 23
+   quarter None: error ahead 1 -> 23, left 23 -> -3
+   look 1: error ahead 23 -> 22, left -3 -> -3
+   true: ahead -45 left -13 angle -5.5; the program thinks ahead -13 left 6 angle -1.8
+  84.6 s  cell 0 3
+   look 2: error ahead 32 -> -2, left 19 -> 19
+   quarter None: error ahead -2 -> 19, left 19 -> 0
+   look 1: error ahead 20 -> 20, left 0 -> 0
+  88.0 s  STATE MAZE_SOLVING
+   true: ahead -38 left 12 angle -0.7; the program thinks ahead -14 left 7 angle -1.5
+  90.4 s  cell 0 4
+   look 2: error ahead 24 -> 2, left -5 -> -5
+   quarter None: error ahead 2 -> 4, left -5 -> 1
+  91.7 s  STATE MAZE_EXIT
+  91.7 s  maze solved: 15 cells, 75 s
+  96.3 s  STATE LINE_FOLLOWING
+  96.3 s  corner left
+  96.3 s  STATE LINE_REACQUISITION
+  96.3 s  on the line behind the maze
+
+ok   L4  612 through             73.8 s cells 11/11 +40  {'maze_maze_y5_0@64': 37, 'maze_maze_y5_0@65': 8}
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.866 0.862, tape 0.940 0.938
+   2.6 s  STATE LINE_FOLLOWING
+   5.7 s  STATE ROADBLOCK_DETECTION
+   5.7 s  STATE ROADBLOCK_CONFIRMATION
+   7.2 s  roadblock; branches [54]
+   8.7 s  STATE RETURN_TO_MAZE
+   true: junction 38 mm ahead of the axle, the program thinks 54, -1; all [54]
+   probe -1: None mm, true: ahead 40, left -5
+   probe 1: 37 mm, true: ahead 38, left -6
+  13.1 s  maze branch to the left
+   true: the line direction is -1.7 degrees wrong
+   true: the branch direction is -1.7 degrees wrong
+  14.3 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left -6 angle -1.2; the program thinks ahead -13 left 1 angle 0.6
+  15.7 s  in the maze
+  15.7 s  STATE MAZE_MAPPING
+   look 1: error ahead 2 -> 1, left 7 -> 7
+   quarter None: error ahead 1 -> -6, left 7 -> 1
+   look 2: error ahead -6 -> -0, left 1 -> 1
+   quarter None: error ahead -0 -> 1, left 1 -> 1
+   true: ahead -19 left -4 angle -3.0; the program thinks ahead -13 left 6 angle -1.6
+  21.3 s  cell 1 0
+   look 1: error ahead 6 -> 6, left 10 -> 10
+   quarter None: error ahead 6 -> -10, left 10 -> 5
+   look 1: error ahead -9 -> -9, left 5 -> 5
+   true: ahead -10 left -3 angle -0.5; the program thinks ahead -14 left 2 angle -0.8
+  26.1 s  cell 1 1
+   look 1: error ahead -4 -> -4, left 5 -> 5
+   true: ahead -17 left 2 angle -1.3; the program thinks ahead -13 left 5 angle -1.6
+  28.7 s  cell 1 2
+   look 2: error ahead 4 -> 3, left 3 -> 3
+   quarter None: error ahead 3 -> -5, left 3 -> 2
+   look 1: error ahead -4 -> -4, left 2 -> 2
+   true: ahead -18 left 10 angle 1.4; the program thinks ahead -14 left 2 angle -0.6
+  33.4 s  cell 0 2
+   look 2: error ahead 5 -> -0, left -8 -> -8
+   quarter None: error ahead -0 -> -8, left -8 -> 0
+   look 1: error ahead -8 -> -9, left 0 -> 0
+   true: ahead -11 left 4 angle -1.7; the program thinks ahead -14 left 5 angle -1.6
+  38.6 s  cell 0 3
+   look 2: error ahead -3 -> 2, left 1 -> 1
+   quarter None: error ahead 2 -> -0, left 1 -> -2
+   look 1: error ahead -0 -> -1, left -2 -> -2
+   true: ahead -21 left -2 angle -3.4; the program thinks ahead -14 left 6 angle -1.6
+  44.6 s  cell 1 3
+   look 1: error ahead 7 -> 8, left 8 -> 8
+   quarter None: error ahead 8 -> -8, left 8 -> 7
+   look 2: error ahead -8 -> 1, left 7 -> 7
+   quarter None: error ahead 1 -> 8, left 7 -> -1
+   true: ahead -31 left -2 angle -2.8; the program thinks ahead -13 left 5 angle -1.6
+  50.7 s  cell 2 3
+   look 2: error ahead 17 -> -0, left 7 -> 7
+   quarter None: error ahead -0 -> -7, left 7 -> 0
+   look 1: error ahead -7 -> -7, left 0 -> 0
+   true: ahead -12 left 3 angle 0.2; the program thinks ahead -13 left 1 angle -0.4
+  55.0 s  cell 2 4
+   look 2: error ahead -2 -> 3, left -2 -> -2
+   quarter None: error ahead 3 -> -1, left -2 -> 2
+   look 1: error ahead -1 -> -0, left 2 -> 2
+   true: ahead -21 left 15 angle 0.9; the program thinks ahead -13 left 4 angle -1.5
+  59.9 s  cell 1 4
+   look 1: error ahead 8 -> 8, left -11 -> -11
+  60.2 s  STATE MAZE_SOLVING
+   true: ahead -27 left 29 angle 0.6; the program thinks ahead -14 left 4 angle -1.7
+  62.4 s  cell 0 4
+   HIT maze_y5_0 64.1 s in turn:213 < quarter:310 < solve:403 < maze:480; ahead -13 left 22 angle 26.4
+   quarter None: error ahead 14 -> -25, left -25 -> -12
+   look 2: error ahead -25 -> -1, left -12 -> -12
+   quarter None: error ahead -1 -> 12, left -12 -> -1
+  66.9 s  STATE MAZE_EXIT
+  66.9 s  maze solved: 11 cells, 51 s
+  71.8 s  STATE LINE_FOLLOWING
+  71.8 s  corner left
+  71.8 s  STATE LINE_REACQUISITION
+  71.8 s  on the line behind the maze
+
+ok   L4  613 through             97.1 s cells 13/13 +40  {'maze_maze_y5_0@74': 25}
+   0.0 s  STATE SELF_TEST
+   2.6 s  floor 0.865 0.862, tape 0.940 0.937
+   2.6 s  STATE LINE_FOLLOWING
+  10.6 s  STATE ROADBLOCK_DETECTION
+  10.6 s  STATE ROADBLOCK_CONFIRMATION
+  12.2 s  roadblock; branches [-741]
+  13.7 s  STATE RETURN_TO_MAZE
+   true: junction -1 mm ahead of the axle, the program thinks 0, -1; all [0]
+   probe -1: 50 mm, true: ahead 50, left -3
+  22.4 s  maze branch to the right
+   true: the line direction is 1.5 degrees wrong
+   true: the branch direction is 1.4 degrees wrong
+  23.7 s  STATE MAZE_ENTRANCE
+   true: ahead -16 left 7 angle 1.7; the program thinks ahead -14 left 1 angle 0.4
+  25.0 s  in the maze
+  25.0 s  STATE MAZE_MAPPING
+   look 2: error ahead 2 -> 4, left -6 -> -6
+   quarter None: error ahead 4 -> -6, left -6 -> -3
+   look 1: error ahead -6 -> -6, left -3 -> -3
+   true: ahead -13 left 8 angle -2.0; the program thinks ahead -13 left 7 angle -1.5
+  30.3 s  cell 0 1
+   look 2: error ahead -0 -> 2, left -1 -> -1
+   quarter None: error ahead 2 -> 1, left -1 -> 2
+   look 1: error ahead 1 -> 1, left 2 -> 2
+   true: ahead -21 left 7 angle -0.4; the program thinks ahead -13 left 4 angle -1.4
+  35.1 s  cell 1 1
+   look 2: error ahead 8 -> 2, left -3 -> -3
+   quarter None: error ahead 2 -> -4, left -3 -> -2
+   look 2: error ahead -5 -> -2, left -2 -> -2
+   quarter None: error ahead -2 -> 2, left -2 -> -2
+   quarter None: error ahead 2 -> 1, left -2 -> 3
+   look 1: error ahead 1 -> 1, left 3 -> 3
+   true: ahead -22 left 7 angle 1.2; the program thinks ahead -14 left 2 angle -0.4
+  45.2 s  cell 1 0
+   look 2: error ahead 8 -> -2, left -5 -> -5
+   quarter None: error ahead -2 -> -5, left -5 -> 2
+   look 1: error ahead -4 -> -4, left 2 -> 2
+   true: ahead -13 left 3 angle -1.9; the program thinks ahead -13 left 6 angle -1.8
+  50.9 s  cell 2 0
+   look 1: error ahead -0 -> -0, left 3 -> 3
+   quarter None: error ahead -0 -> 1, left 3 -> -1
+   look 1: error ahead 0 -> 1, left -1 -> -1
+   true: ahead -19 left -7 angle -3.3; the program thinks ahead -14 left 4 angle -1.4
+  56.1 s  cell 2 1
+   look 1: error ahead 6 -> 6, left 11 -> 11
+   true: ahead -25 left -17 angle -3.7; the program thinks ahead -14 left 5 angle -1.8
+  59.2 s  cell 2 2
+   look 1: error ahead 12 -> 12, left 22 -> 22
+   true: ahead -33 left -28 angle -3.2; the program thinks ahead -14 left 5 angle -1.3
+  61.7 s  cell 2 3
+   look 1: error ahead 20 -> 20, left 33 -> 33
+   true: ahead -37 left -40 angle -3.1; the program thinks ahead -13 left 4 angle -1.3
+  64.2 s  cell 2 4
+   look 2: error ahead 24 -> -0, left 44 -> 44
+   quarter None: error ahead -0 -> -42, left 44 -> 2
+   look 1: error ahead -42 -> -42, left 2 -> 2
+   quarter None: error ahead -42 -> -1, left 2 -> 44
+   quarter None: error ahead -0 -> 40, left 44 -> 3
+   look 1: error ahead 40 -> 40, left 3 -> 3
+   true: ahead -64 left -28 angle -7.0; the program thinks ahead -13 left 6 angle -1.6
+  72.8 s  cell 1 4
+   look 2: error ahead 51 -> 3, left 34 -> 34
+   HIT maze_y5_0 74.3 s in turn:213 < quarter:300 < solve:394 < maze:480; ahead -66 left -27 angle -22.9
+   quarter None: error ahead 3 -> 33, left 34 -> -4
+   look 1: error ahead 33 -> 33, left -4 -> -4
+   true: ahead -57 left -15 angle -6.4; the program thinks ahead -14 left 9 angle -1.6
+  79.1 s  cell 1 3
+   look 2: error ahead 43 -> -1, left 24 -> 24
+   quarter None: error ahead -1 -> -21, left 24 -> -1
+   look 1: error ahead -21 -> -21, left -1 -> -1
+   true: ahead -2 left -8 angle 0.7; the program thinks ahead -22 left -1 angle 1.6
+  83.7 s  cell 0 3
+   look 2: error ahead -20 -> 1, left 7 -> 7
+   quarter None: error ahead 1 -> -8, left 7 -> 2
+   look 1: error ahead -8 -> -7, left 2 -> 2
+  86.7 s  STATE MAZE_SOLVING
+   true: ahead -17 left 22 angle 4.0; the program thinks ahead -13 left 2 angle -0.0
+  89.0 s  cell 0 4
+   look 2: error ahead 4 -> 1, left -20 -> -20
+   quarter None: error ahead 1 -> -22, left -20 -> 1
+  90.7 s  STATE MAZE_EXIT
+  90.7 s  maze solved: 13 cells, 65 s
+  95.3 s  STATE LINE_FOLLOWING
+  95.3 s  corner right
+  95.3 s  STATE LINE_REACQUISITION
+  95.3 s  on the line behind the maze
+
+ok   L4  614 through            101.4 s cells 15/15 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.863, tape 0.941 0.937
+   2.7 s  STATE LINE_FOLLOWING
+   8.5 s  STATE ROADBLOCK_DETECTION
+   8.5 s  STATE ROADBLOCK_CONFIRMATION
+  10.0 s  roadblock; branches [-381]
+  11.5 s  STATE RETURN_TO_MAZE
+   true: junction 1 mm ahead of the axle, the program thinks 0, -1; all [0]
+   probe -1: 54 mm, true: ahead 53, left 1
+  18.2 s  maze branch to the right
+   true: the line direction is 1.7 degrees wrong
+   true: the branch direction is 1.7 degrees wrong
+  19.4 s  STATE MAZE_ENTRANCE
+   true: ahead -16 left 8 angle 2.3; the program thinks ahead -13 left 1 angle 0.7
+  20.8 s  in the maze
+  20.8 s  STATE MAZE_MAPPING
+   look 2: error ahead 2 -> -2, left -7 -> -7
+   quarter None: error ahead -2 -> -8, left -7 -> 4
+   look 1: error ahead -8 -> -9, left 4 -> 4
+   true: ahead -11 left 1 angle -1.9; the program thinks ahead -14 left 5 angle -1.7
+  25.9 s  cell 0 1
+   look 2: error ahead -3 -> -1, left 4 -> 4
+   quarter None: error ahead -1 -> -4, left 4 -> -0
+   look 1: error ahead -4 -> -4, left -0 -> -0
+   true: ahead -17 left 12 angle 1.0; the program thinks ahead -14 left 4 angle -0.4
+  30.7 s  cell 1 1
+   look 2: error ahead 3 -> -1, left -8 -> -8
+   quarter None: error ahead -1 -> -9, left -8 -> 3
+   look 2: error ahead -9 -> 1, left 3 -> 3
+   quarter None: error ahead 1 -> -3, left 3 -> 1
+   quarter None: error ahead -2 -> -2, left 1 -> -1
+   look 1: error ahead -2 -> -2, left -1 -> -1
+   true: ahead -21 left 14 angle 0.9; the program thinks ahead -13 left 2 angle -1.0
+  40.6 s  cell 1 0
+   look 2: error ahead 8 -> -1, left -12 -> -12
+   quarter None: error ahead -1 -> -12, left -12 -> 1
+   look 1: error ahead -13 -> -13, left 1 -> 1
+   true: ahead -10 left 7 angle -1.5; the program thinks ahead -17 left 7 angle -1.8
+  46.4 s  cell 2 0
+   look 2: error ahead -7 -> 2, left -0 -> -0
+   quarter None: error ahead 2 -> -2, left -0 -> -3
+   look 1: error ahead -2 -> -1, left -3 -> -3
+   true: ahead -19 left 0 angle -3.0; the program thinks ahead -14 left 7 angle -1.5
+  52.0 s  cell 2 1
+   look 2: error ahead 6 -> 1, left 7 -> 7
+   quarter None: error ahead 1 -> -6, left 7 -> -0
+   look 1: error ahead -6 -> -6, left -0 -> -0
+   true: ahead -14 left 0 angle -0.7; the program thinks ahead -14 left 2 angle -0.5
+  56.6 s  cell 3 1
+   look 1: error ahead 0 -> 0, left 2 -> 2
+   quarter None: error ahead 0 -> 2, left 2 -> -1
+   look 2: error ahead 2 -> 1, left -1 -> -1
+   quarter None: error ahead 1 -> 2, left -1 -> 0
+   true: ahead -20 left 3 angle -1.4; the program thinks ahead -13 left 5 angle -1.3
+  63.4 s  cell 4 1
+   look 2: error ahead 7 -> -1, left 2 -> 2
+   quarter None: error ahead -1 -> 1, left 2 -> 1
+   look 1: error ahead 1 -> 1, left 1 -> 1
+   true: ahead -21 left -3 angle -3.0; the program thinks ahead -14 left 5 angle -1.7
+  69.4 s  cell 4 2
+   look 2: error ahead 8 -> -1, left 8 -> 8
+   quarter None: error ahead -1 -> 8, left 8 -> -1
+   look 1: error ahead 8 -> 8, left -1 -> -1
+   true: ahead -30 left -1 angle -3.2; the program thinks ahead -14 left 6 angle -1.6
+  74.8 s  cell 3 2
+   look 1: error ahead 16 -> 16, left 7 -> 7
+   true: ahead -34 left -12 angle -3.3; the program thinks ahead -13 left 6 angle -1.7
+  77.9 s  cell 2 2
+   look 1: error ahead 21 -> 20, left 18 -> 18
+   true: ahead -39 left -22 angle -2.6; the program thinks ahead -13 left 4 angle -1.1
+  80.5 s  cell 1 2
+   look 1: error ahead 26 -> 26, left 26 -> 26
+   quarter None: error ahead 26 -> 27, left 26 -> -27
+   look 2: error ahead 26 -> -1, left -27 -> -27
+   quarter None: error ahead -1 -> 26, left -27 -> -3
+   true: ahead -46 left 2 angle -0.5; the program thinks ahead -13 left 2 angle -0.4
+  87.1 s  cell 0 2
+   look 2: error ahead 33 -> 2, left -0 -> -0
+   quarter None: error ahead 2 -> -1, left -0 -> 2
+   look 1: error ahead -1 -> -1, left 2 -> 2
+   true: ahead -21 left 13 angle 3.3; the program thinks ahead -13 left -0 angle 0.4
+  91.5 s  cell 0 3
+   look 1: error ahead 8 -> 8, left -13 -> -13
+  92.2 s  STATE MAZE_SOLVING
+   true: ahead -30 left 34 angle 1.8; the program thinks ahead -14 left 4 angle -1.1
+  94.4 s  cell 0 4
+   look 2: error ahead 16 -> 1, left -30 -> -30
+   quarter None: error ahead 1 -> -31, left -30 -> -1
+  95.6 s  STATE MAZE_EXIT
+  95.6 s  maze solved: 15 cells, 74 s
+  99.6 s  STATE LINE_FOLLOWING
+  99.6 s  corner right
+  99.6 s  STATE LINE_REACQUISITION
+  99.6 s  on the line behind the maze
+
+ok   L4  615 through             85.3 s cells 11/11 +40  
+   0.0 s  STATE SELF_TEST
+   2.7 s  floor 0.866 0.862, tape 0.940 0.938
+   2.7 s  STATE LINE_FOLLOWING
+   5.9 s  STATE ROADBLOCK_DETECTION
+   5.9 s  STATE ROADBLOCK_CONFIRMATION
+   7.5 s  roadblock; branches [47]
+   9.0 s  STATE RETURN_TO_MAZE
+   true: junction 31 mm ahead of the axle, the program thinks 47, -1; all [47]
+   probe -1: None mm, true: ahead 38, left -7
+   probe 1: None mm, true: ahead 36, left -8
+   probe -1: None mm, true: ahead 63, left -1
+   probe -1: None mm, true: ahead 13, left 1
+   probe 1: 61 mm, true: ahead 62, left -0
+  19.3 s  maze branch to the left
+   true: the line direction is -1.7 degrees wrong
+   true: the branch direction is -1.7 degrees wrong
+  20.6 s  STATE MAZE_ENTRANCE
+   true: ahead -15 left -5 angle -1.5; the program thinks ahead -14 left 2 angle 0.4
+  22.0 s  in the maze
+  22.0 s  STATE MAZE_MAPPING
+   look 1: error ahead 2 -> 1, left 7 -> 7
+   quarter None: error ahead 1 -> -7, left 7 -> 0
+   look 2: error ahead -7 -> -2, left 0 -> 0
+   quarter None: error ahead -2 -> 1, left 0 -> 1
+   true: ahead -20 left -6 angle -3.3; the program thinks ahead -14 left 5 angle -1.8
+  27.5 s  cell 1 0
+   look 1: error ahead 7 -> 7, left 11 -> 11
+   quarter None: error ahead 7 -> -12, left 11 -> 6
+   look 1: error ahead -11 -> -11, left 6 -> 6
+   true: ahead -7 left -3 angle -0.7; the program thinks ahead -13 left 3 angle -0.8
+  32.2 s  cell 1 1
+   look 2: error ahead -6 -> 2, left 6 -> 6
+   quarter None: error ahead 2 -> -7, left 6 -> 1
+   look 2: error ahead -7 -> -0, left 1 -> 1
+   quarter None: error ahead -0 -> 3, left 1 -> -0
+   quarter None: error ahead 2 -> -1, left -0 -> -3
+   look 1: error ahead -1 -> -1, left -3 -> -3
+   true: ahead -21 left 6 angle -2.2; the program thinks ahead -14 left 6 angle -1.7
+  41.1 s  cell 2 1
+   look 2: error ahead 7 -> 3, left 0 -> 0
+   quarter None: error ahead 3 -> -0, left 0 -> 2
+   look 1: error ahead -0 -> -0, left 2 -> 2
+   true: ahead -20 left 4 angle 0.2; the program thinks ahead -14 left 2 angle -0.6
+  45.4 s  cell 2 2
+   look 1: error ahead 6 -> 6, left -2 -> -2
+   true: ahead -26 left 11 angle -0.2; the program thinks ahead -13 left 5 angle -1.0
+  48.2 s  cell 2 3
+   look 1: error ahead 13 -> 13, left -6 -> -6
+   true: ahead -31 left 17 angle -0.6; the program thinks ahead -13 left 5 angle -1.4
+  50.7 s  cell 2 4
+   look 2: error ahead 18 -> 5, left -12 -> -12
+   quarter None: error ahead 5 -> -13, left -12 -> -5
+   look 1: error ahead -13 -> -13, left -5 -> -5
+   quarter None: error ahead -13 -> 5, left -5 -> -12
+   quarter None: error ahead 5 -> 11, left -12 -> 5
+   look 1: error ahead 11 -> 11, left 5 -> 5
+   true: ahead -31 left 8 angle 2.1; the program thinks ahead -14 left 1 angle -0.2
+  61.0 s  cell 1 4
+   look 2: error ahead 17 -> 1, left -7 -> -7
+   quarter None: error ahead 1 -> 6, left -7 -> 1
+   look 1: error ahead 6 -> 6, left 1 -> 1
+   true: ahead -28 left 16 angle 3.5; the program thinks ahead -13 left 0 angle 0.5
+  65.8 s  cell 1 3
+   look 2: error ahead 15 -> -4, left -16 -> -16
+   quarter None: error ahead -4 -> -16, left -16 -> 5
+   look 1: error ahead -15 -> -15, left 5 -> 5
+   true: ahead -7 left 8 angle -0.8; the program thinks ahead -18 left 7 angle -1.6
+  71.4 s  cell 0 3
+   look 2: error ahead -11 -> 1, left -1 -> -1
+   quarter None: error ahead 1 -> -2, left -1 -> -1
+   look 1: error ahead -2 -> -2, left -1 -> -1
+  74.7 s  STATE MAZE_SOLVING
+   true: ahead -16 left -1 angle -3.1; the program thinks ahead -13 left 5 angle -1.9
+  77.0 s  cell 0 4
+   look 2: error ahead 3 -> 0, left 6 -> 6
+   quarter None: error ahead 0 -> -7, left 6 -> 0
+  78.8 s  STATE MAZE_EXIT
+  78.8 s  maze solved: 11 cells, 56 s
+  83.5 s  STATE LINE_FOLLOWING
+  83.5 s  corner left
+  83.5 s  STATE LINE_REACQUISITION
+  83.5 s  on the line behind the maze
+
+48 of 48 through, 18 touched something, 48 with at most 2 cells extra, 90 s on average

@@ -1,0 +1,26 @@
+# For the simulator and the checks only. A robot program must not read this file.
+basket: [-0.35, -0.35, -1.5708]
+gaps: []
+junctions:
+  drop:
+    at: [0.7, 0.0]
+    yaw: -1.5708
+  pick:
+    at: [-0.35, 0.0]
+    yaw: -1.5708
+level: 1
+maze: null
+name: practice basket
+route:
+- [-1.4, 0.0]
+- [-1.05, 0.0]
+- [-0.7, 0.0]
+- [-0.35, 0.0]
+- [0.0, 0.0]
+- [0.35, 0.0]
+- [0.7, 0.0]
+- [1.05, 0.0]
+- [1.4, 0.0]
+seed: 5
+settings: line_sensor.noise=0.001 motor.gain_right=1.0 battery.used=0.0
+start: [-1.4605, 0.0, 0.0]

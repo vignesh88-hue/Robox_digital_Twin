@@ -1,0 +1,40 @@
+[
+ {
+  "program": "robot",
+  "level": 4,
+  "seed": 1,
+  "part": "A",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": true,
+  "said": "blocked",
+  "cells": "9/9",
+  "gaps": "0/0",
+  "touched_wall": false,
+  "hits": [],
+  "pushed_obstacle": false,
+  "seconds": 80.7,
+  "roadblock_mm": 143,
+  "skid": 27.2,
+  "used": "line_sensor.white=0.8694 line_sensor.black=0.9224 line_sensor.noise=0.004 line_sensor.floor_uneven=0.01 line_sensor.glare_share=0.12 line_sensor.glare_loss=0.45 wheel.friction_left=0.3903 wheel.slip_left=0.915 wheel.friction_right=0.7 motor.gain_right=0.9615 motor.ripple=0.05 battery.used=0.4328 imu.gyro_drift_dps=0.03 ultrasonic.dropout=0.04 ultrasonic.false_echo=0.01 ultrasonic.noise_cm=0.4 wheel.diameter=58.79 wheel.track=149.98",
+  "world": "level4_1"
+ },
+ {
+  "program": "robot",
+  "level": 4,
+  "seed": 1,
+  "part": "B",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": true,
+  "said": "finish",
+  "cells": "23/23",
+  "gaps": "2/2",
+  "touched_wall": false,
+  "hits": [],
+  "pushed_obstacle": false,
+  "seconds": 160.6,
+  "roadblock_mm": null,
+  "skid": 26.2,
+  "used": "line_sensor.white=0.8694 line_sensor.black=0.9224 line_sensor.noise=0.004 line_sensor.floor_uneven=0.01 line_sensor.glare_share=0.12 line_sensor.glare_loss=0.45 wheel.friction_left=0.3903 wheel.slip_left=0.915 wheel.friction_right=0.7 motor.gain_right=0.9615 motor.ripple=0.05 battery.used=0.4328 imu.gyro_drift_dps=0.03 ultrasonic.dropout=0.04 ultrasonic.false_echo=0.01 ultrasonic.noise_cm=0.4 wheel.diameter=58.79 wheel.track=149.98",
+  "world": "level4_1"
+ }
+]

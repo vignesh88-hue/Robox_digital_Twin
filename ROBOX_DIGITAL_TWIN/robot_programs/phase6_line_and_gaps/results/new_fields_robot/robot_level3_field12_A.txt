@@ -1,0 +1,12 @@
+WiFi: No module named 'network'
+Bluetooth: No module named 'bluetooth'
+READY, battery 5.5 V. Press the user button.
+run-code: the program waits for the user button; pressing it now
+   3.5 s  floor 0.782 0.780, tape 0.939 0.937
+  12.5 s  corner right
+referee: pick branch reached after 16.5 s
+  24.1 s  corner left
+  33.1 s  corner left
+referee: maze entrance branch reached after 37.3 s
+  45.4 s  result: blocked; left wheel lost 15.9 % by skidding
+READY, battery 5.5 V. Press the user button.

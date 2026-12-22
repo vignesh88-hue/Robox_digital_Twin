@@ -1,0 +1,80 @@
+STATE POWER_ON                                                                                       | pick: ahead -761 left -700 angle 0.0 t 3.5
+WiFi: No module named 'network'                                                                      | pick: ahead -761 left -700 angle 0.0 t 3.5
+Bluetooth: No module named 'bluetooth'                                                               | pick: ahead -761 left -700 angle 0.0 t 3.5
+READY, battery 6.0 V, free memory 0. Press the user button.                                          | pick: ahead -761 left -700 angle 0.0 t 3.5
+STATE WAIT_FOR_START                                                                                 | pick: ahead -761 left -700 angle 0.0 t 3.5
+run-code: the program waits for the user button; pressing it now                                     | pick: ahead -761 left -700 angle 0.0 t 3.5
+   0.0 s  STATE SELF_TEST                                                                            | pick: ahead -760 left -700 angle 0.2 t 6.0
+   3.9 s  floor 0.867 0.863, tape 0.942 0.939                                                        | pick: ahead -762 left -705 angle 0.4 t 9.9
+   3.9 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -762 left -705 angle 0.4 t 9.9
+   6.6 s  STATE PICKUP_STATION                                                                       | pick: ahead -398 left -702 angle 2.2 t 12.6
+   6.6 s  branch? side 1, -7 from the grid, sideways -2.1                                            | pick: ahead -398 left -702 angle 2.2 t 12.6
+   probe 47 1 -> None | s 362 p 0.9 turned 2.2 | s 359 x 359 y -2 th 1.6 h 0.2                       | pick: ahead -399 left -703 angle 1.2 t 15.2
+   probe 50 -1 -> None | s 359 p -1.4 turned 1.5 | s 354 x 354 y -5 th -1.2 h 0.2                    | pick: ahead -404 left -705 angle -1.7 t 17.0
+   probe 29 1 -> None | s 354 p -7.1 turned -1.3 | s 332 x 334 y -5 th 1.7 h 0.2                     | pick: ahead -423 left -706 angle 1.1 t 19.5
+   probe 103 1 -> None | s 332 p -4.7 turned 1.6 | s 384 x 386 y 0 th 1.6 h 0.2                      | pick: ahead -371 left -701 angle 0.9 t 22.4
+   probe -1 -1 -> None | s 384 p 0.3 turned 1.5 | s 328 x 328 y -0 th -1.4 h 0.2                     | pick: ahead -427 left -701 angle -1.8 t 25.2
+   probe 107 -1 -> None | s 328 p -3.4 turned -1.6 | s 380 x 379 y 1 th -1.4 h 0.2                   | pick: ahead -377 left -701 angle -1.9 t 27.8
+  21.7 s  no branch here (29)                                                                        | pick: ahead -377 left -701 angle -1.9 t 27.8
+  21.7 s  no station here                                                                            | pick: ahead -377 left -701 angle -1.9 t 27.8
+  21.7 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -377 left -701 angle -1.9 t 27.8
+  24.4 s  STATE PICKUP_STATION                                                                       | pick: ahead -83 left -702 angle -0.9 t 30.5
+  24.4 s  branch? side 1, -47 from the grid, sideways -3.5                                           | pick: ahead -83 left -702 angle -0.9 t 30.5
+   probe 89 1 -> 46 | s 671 p 0.2 turned 0.2 | s 709 x 709 y 1 th 2.0 h 0.5                          | pick: ahead -45 left -705 angle 1.2 t 32.6
+  33.2 s  the line does not go on: a corner                                                          | pick: ahead -3 left -703 angle -1.3 t 39.2
+  34.2 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -703 left -2 angle -14.2 t 40.2
+  34.2 s  corner left                                                                                | pick: ahead -703 left -2 angle -14.2 t 40.2
+  36.7 s  STATE PICKUP_STATION                                                                       | pick: ahead -386 left -2 angle 3.4 t 42.7
+  36.7 s  branch? side 1, 7 from the grid, sideways -4.4                                             | pick: ahead -386 left -2 angle 3.4 t 42.7
+   probe 33 1 -> None | s 1070 p 2.1 turned 3.6 | s 1053 x 736 y 301 th 95.0 h 93.6                  | pick: ahead -399 left -1 angle 0.7 t 45.4
+   probe 50 -1 -> None | s 1053 p -0.3 turned 1.3 | s 1049 x 739 y 295 th 92.2 h 93.6                | pick: ahead -405 left -4 angle -2.1 t 47.0
+   probe 29 1 -> None | s 1049 p -5.8 turned -1.4 | s 1027 x 741 y 275 th 95.0 h 93.6                | pick: ahead -424 left -4 angle 0.1 t 49.7
+   probe 103 1 -> None | s 1027 p -3.4 turned 1.4 | s 1079 x 733 y 327 th 95.2 h 93.6                | pick: ahead -370 left -1 angle -0.4 t 52.5
+   probe -1 -1 -> None | s 1079 p 1.0 turned 1.5 | s 1022 x 737 y 270 th 92.1 h 93.6                 | pick: ahead -426 left 0 angle -3.5 t 55.1
+   probe 107 -1 -> None | s 1022 p -2.8 turned -1.5 | s 1074 x 734 y 320 th 92.0 h 93.6              | pick: ahead -375 left -2 angle -4.3 t 57.7
+  51.7 s  no branch here (29)                                                                        | pick: ahead -375 left -2 angle -4.3 t 57.7
+  51.7 s  no station here                                                                            | pick: ahead -375 left -2 angle -4.3 t 57.7
+  51.7 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -375 left -2 angle -4.3 t 57.7
+referee: pick branch reached after 55.8 s                                                            | pick: ahead -198 left -3 angle 2.2 t 59.3 basket -211 345 z -0 up 1.00
+  54.3 s  STATE PICKUP_STATION                                                                       | pick: ahead -27 left -1 angle -0.9 t 60.3 basket -21 352 z -0 up 1.00
+  54.3 s  branch? side 1, -12 from the grid, sideways -7.6                                           | pick: ahead -27 left -1 angle -0.9 t 60.3 basket -21 352 z -0 up 1.00
+   probe 35 1 -> 41 | s 1418 p 0.3 turned -0.0 | s 1403 x 694 y 647 th 98.4 h 96.7                   | pick: ahead -42 left -1 angle 0.7 t 62.7 basket -46 350 z -0 up 1.00
+  63.0 s  station: 253 deep, stop bar 245, direction 1.3, -0.1 beside the line                       | pick: ahead -247 left -5 angle 1.7 t 69.0 basket 102 8 z -0 up 1.00
+  63.0 s  STATE BASKET_PICKUP                                                                        | pick: ahead -247 left -5 angle 1.7 t 69.0 basket 102 8 z -0 up 1.00
+  70.3 s  STATE BASKET_CARRYING                                                                      | pick: ahead 11 left -8 angle -2.3 t 76.4 basket 114 -33 z 37 up 0.79
+  72.8 s  STATE GAP_DETECTION                                                                        | pick: ahead 332 left -3 angle -5.2 t 78.8 basket 121 -21 z 37 up 0.80
+  80.1 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -12 left -337 angle -26.1 t 86.1 basket 119 -26 z 37 up 0.79
+  80.1 s  corner left                                                                                | pick: ahead -12 left -337 angle -26.1 t 86.1 basket 119 -26 z 37 up 0.79
+referee: maze entrance branch reached after 84.3 s                                                   | entrance: ahead -200 left -0 angle -0.7 t 87.7 basket 126 -2 z 37 up 0.80
+  88.6 s  STATE ROADBLOCK_DETECTION                                                                  | cell 0 2: ahead 106 left 347 angle 0.3 t 94.6 basket 124 -9 z 36 up 0.80
+  88.6 s  STATE ROADBLOCK_CONFIRMATION                                                               | cell 0 2: ahead 106 left 347 angle 0.3 t 94.6 basket 124 -9 z 36 up 0.80
+  90.9 s  roadblock; branches [-711]                                                                 | cell 0 2: ahead 22 left 364 angle -4.4 t 97.0 basket 120 -22 z 37 up 0.80
+  92.4 s  STATE RETURN_TO_MAZE                                                                       | cell 0 2: ahead 22 left 364 angle -4.6 t 98.4 basket 126 -3 z 37 up 0.80
+   probe -553 -1 -> 39 | s 2694 p 24.5 turned 4.6 | s 2084 x 341 y 960 th 195.5 h 196.0              | entrance: ahead -34 left 65 angle -9.1 t 108.5 basket 118 -28 z 37 up 0.79
+ 104.9 s  maze branch to the right                                                                   | entrance: ahead -55 left 3 angle -8.3 t 110.9 basket 127 3 z 36 up 0.80
+ 106.7 s  STATE MAZE_ENTRANCE                                                                        | entrance: ahead 160 left -20 angle -17.8 t 112.7 basket 125 -8 z 36 up 0.80
+   travel (0,)None: ahead -12 left -1 angle -0.7                                                     | cell 0 0: ahead -10 left -49 angle -10.6 t 114.1 basket 124 -10 z 36 up 0.80
+ 108.1 s  in the maze                                                                                | cell 0 0: ahead -10 left -49 angle -10.6 t 114.1 basket 124 -10 z 36 up 0.80
+ 108.1 s  STATE MAZE_MAPPING                                                                         | cell 0 0: ahead -10 left -49 angle -10.6 t 114.1 basket 124 -10 z 36 up 0.80
+   look ()1: ahead -11 left -1 angle -1.9                                                            | cell 0 0: ahead -9 left -50 angle -11.4 t 114.5 basket 124 -11 z 36 up 0.80
+   quarter (1,)None: ahead -19 left 34 angle -12.0                                                   | cell 0 0: ahead -64 left 34 angle -21.0 t 119.7 basket 104 83 z 79 up 0.40
+   look ()2: ahead 5 left 24 angle -31.4                                                             | cell 0 0: ahead -41 left 21 angle -41.2 t 120.9 basket 130 30 z 47 up 0.71
+   quarter (0,)None: ahead -29 left -12 angle 1.0                                                    | cell 0 0: ahead -29 left -57 angle -8.4 t 122.7 basket 125 -5 z 37 up 0.81
+   travel (0,)None: ahead -28 left 29 angle 8.5                                                      | cell 1 0: ahead -24 left -74 angle -0.8 t 133.9 basket 124 -10 z 37 up 0.80
+ 127.9 s  cell 1 0                                                                                   | cell 1 0: ahead -24 left -74 angle -0.8 t 133.9 basket 124 -10 z 37 up 0.80
+   look ()2: ahead -22 left 29 angle 8.5                                                             | cell 1 0: ahead -24 left -74 angle -0.8 t 134.8 basket 126 -4 z 37 up 0.80
+   quarter (1,)None: ahead -2 left 150 angle -10.1                                                   | cell 1 0: ahead -69 left 146 angle -21.9 t 153.1 basket 102 85 z 80 up 0.39
+   look ()1: ahead 29 left 137 angle -36.4                                                           | cell 1 0: ahead -125 left -40 angle 41.6 t 154.8 basket 127 8 z 39 up 0.80
+   travel (1,)None: ahead -16 left 49 angle -1.5                                                     | cell 1 1: ahead -111 left -24 angle -13.8 t 157.4 basket 122 -19 z 37 up 0.80
+ 151.4 s  cell 1 1                                                                                   | cell 1 1: ahead -111 left -24 angle -13.8 t 157.4 basket 122 -19 z 37 up 0.80
+   look ()1: ahead -17 left 49 angle -1.0                                                            | cell 1 1: ahead -111 left -24 angle -13.4 t 157.8 basket 125 -5 z 36 up 0.81
+   travel (1,)None: ahead -32 left 75 angle 12.8                                                     | cell 1 2: ahead -125 left -72 angle -1.7 t 167.7 basket 126 -3 z 37 up 0.80
+ 161.8 s  cell 1 2                                                                                   | cell 1 2: ahead -125 left -72 angle -1.7 t 167.7 basket 126 -3 z 37 up 0.80
+   look ()1: ahead -32 left 75 angle 12.8                                                            | cell 1 2: ahead -125 left -72 angle -1.7 t 168.5 basket 125 -7 z 37 up 0.80
+   travel (1,)None: ahead -31 left 161 angle 13.3                                                    | cell 1 3: ahead -113 left -75 angle -0.1 t 178.5 basket 126 -4 z 37 up 0.80
+ 172.5 s  cell 1 3                                                                                   | cell 1 3: ahead -113 left -75 angle -0.1 t 178.5 basket 126 -4 z 37 up 0.80
+   look ()2: ahead -31 left 161 angle 13.3                                                           | cell 1 3: ahead -113 left -75 angle -0.1 t 180.1 basket 126 -4 z 37 up 0.80
+   quarter (0,)None: ahead -157 left -48 angle 103.4                                                 | cell 1 3: ahead -126 left -75 angle -0.2 t 184.1 basket 126 -4 z 37 up 0.80
+   look ()2: ahead -127 left -48 angle 102.5                                                         | cell 1 3: ahead -126 left -75 angle -0.2 t 184.4 basket 126 -4 z 37 up 0.80
+   quarter (3,)None: ahead 64 left -123 angle -167.4                                                 | cell 1 3: ahead -136 left -75 angle -0.2 t 188.4 basket 126 -4 z 37 up 0.80
+                                                                                                     | 

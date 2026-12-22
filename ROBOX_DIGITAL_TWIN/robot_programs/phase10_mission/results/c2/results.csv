@@ -1,0 +1,2 @@
+program,level,field,part,ok,said,cells,gaps,seconds,touched_wall,pushed_obstacle,roadblock_mm,skid,basket,used
+full,2,602,W,False,finish,19/19,2/2,257.1,False,False,,16.8,pushed 14 mm,line_sensor.noise=0.002 line_sensor.floor_uneven=0.003 motor.gain_right=0.98 battery.used=0.05 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1

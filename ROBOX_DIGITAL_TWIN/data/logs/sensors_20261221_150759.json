@@ -1,0 +1,68 @@
+[
+ {
+  "id": "IMU-01",
+  "name": "Before calibration the gyro shows a constant error and noise",
+  "status": "PASS",
+  "detail": "error -0.41, +0.41, -0.05; noise 0.043, 0.044, 0.050 deg/s"
+ },
+ {
+  "id": "IMU-02",
+  "name": "At rest the accelerometer shows gravity",
+  "status": "PASS",
+  "detail": "9, -5, 993 mg"
+ },
+ {
+  "id": "IMU-03",
+  "name": "Calibrated and at rest, the heading drifts only slowly",
+  "status": "PASS",
+  "detail": "+0.017 deg in 30 s"
+ },
+ {
+  "id": "IMU-04",
+  "name": "90 deg turns: IMU follows the true turn (scale error up to a few %)",
+  "status": "PASS",
+  "detail": "+90: true +88.1, IMU +90.0; +90: true +88.2, IMU +90.2; -90: true -88.2, IMU -90.0; -90: true -88.7, IMU -90.4"
+ },
+ {
+  "id": "IMU-05",
+  "name": "Driving shakes the gyro more than standing still",
+  "status": "PASS",
+  "detail": "0.114 against 0.043 deg/s"
+ },
+ {
+  "id": "SON-01",
+  "name": "Distance to a wall, 5 cm to 380 cm (middle of 15 readings)",
+  "status": "PASS",
+  "detail": "5\u21925.7, 10\u219210.5, 20\u219220.5, 50\u219250.3, 100\u2192100.0, 200\u2192199.2, 300\u2192298.6, 380\u2192378.2 cm"
+ },
+ {
+  "id": "SON-02",
+  "name": "Readings are not all the same (noise)",
+  "status": "PASS",
+  "detail": "spread 0.20 cm"
+ },
+ {
+  "id": "SON-03",
+  "name": "Closer than 2 cm: no valid reading",
+  "status": "PASS",
+  "detail": "15 of 15 invalid at 1.3 cm"
+ },
+ {
+  "id": "SON-04",
+  "name": "Nothing in range: time-out value 65535",
+  "status": "PASS",
+  "detail": "40 of 40 invalid"
+ },
+ {
+  "id": "SON-05",
+  "name": "A 120 mm wide obstacle is seen up to 2 m",
+  "status": "PASS",
+  "detail": "30\u219230.5, 100\u219299.8, 200\u2192199.4 cm"
+ },
+ {
+  "id": "SON-06",
+  "name": "Now and then a reading is lost or wrong",
+  "status": "PASS",
+  "detail": "3 lost and 2 wrong of 400 (set to 1 % and 0.3 %)"
+ }
+]

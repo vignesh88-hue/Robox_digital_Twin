@@ -1,0 +1,93 @@
+# How the simulated motors, battery, servo and sensors behave (positions are in robot_params.yaml).
+#
+# Same convention as robot_params.yaml:
+#   v = value used, est = true while it is only an estimate, src = where it comes from
+#   XRPLib = SparkFun's robot library; DATASHEET = part maker or seller; REFERENCE = published typical
+#   value; RULEBOOK; COMPUTED; GUESS = engineering guess; DESIGN = our own choice, tune it freely.
+# Lines with est: true should be replaced by measurements of the real robot (Phase 12).
+# Restart the simulation after a change. No rebuild is needed.
+
+motor:                     # both drive motors, at the wheel (after the 48.75:1 gearbox)
+  stall_torque_n_m:  {v: 0.098, est: false, src: "DATASHEET SparkFun, 6 V"}
+  no_load_rpm:       {v: 240,   est: false, src: "DATASHEET SparkFun, 6 V"}
+  stall_current_a:   {v: 0.70,  est: false, src: "DATASHEET SparkFun, 6 V"}
+  rated_voltage:     {v: 6.0,   est: false, src: "DATASHEET SparkFun"}
+  friction_effort:   {v: 0.12,  est: true,  src: "XRPLib kS: effort needed at 6 V before a wheel moves"}
+  rotor_inertia_kg_m2: {v: 0.00023, est: true, src: "GUESS, small rotor seen through the gearbox"}
+  gain_left:         {v: 1.00,  est: true,  src: "GUESS, 1.0 = exactly as the datasheet"}
+  gain_right:        {v: 0.96,  est: true,  src: "GUESS, the two motors are never equal"}
+  ripple:            {v: 0.03,  est: true,  src: "GUESS, slow random change of torque, 1 sigma"}
+  ripple_time_s:     {v: 0.5,   est: true,  src: "GUESS"}
+  pwm_hz:            {v: 50,    est: false, src: "XRPLib motor.py for the Beta board"}
+  pwm_pulses:        {v: true,  est: false, src: "DESIGN: true = real 50 Hz pulses, false = smooth average"}
+
+battery:                   # 4 AA alkaline cells in series
+  charge_ah:         {v: 2.0,   est: true,  src: "DATASHEET 1.7 to 2.85 Ah depending on load"}
+  used:              {v: 0.0,   est: true,  src: "DESIGN: 0 = new cells, 1 = empty. Try 0.5 for used cells"}
+  resistance_ohm:    {v: 0.8,   est: true,  src: "REFERENCE about 0.2 ohm per cell incl. contacts"}
+  controller_a:      {v: 0.08,  est: true,  src: "GUESS, Pico W and sensors"}
+  # open-circuit voltage of the pack, by part of the charge used
+  curve_used:        {v: [0.0, 0.05, 0.2, 0.5, 0.8, 0.95, 1.0], est: true, src: "REFERENCE alkaline curve"}
+  curve_volts:       {v: [6.3, 6.1, 5.7, 5.2, 4.7, 4.2, 3.6],   est: true, src: "REFERENCE alkaline curve"}
+
+encoder:
+  counts_per_rev:    {v: 585,   est: false, src: "XRPLib: 12 counts x 48.75 gearbox"}
+  counts_per_motor_rev: {v: 12, est: false, src: "XRPLib"}
+  edge_error:        {v: 0.10,  est: true,  src: "GUESS, uneven magnet spacing, part of one count"}
+  missed_chance:     {v: 0.0,   est: true,  src: "DESIGN: chance to lose a count; raise it to test robustness"}
+
+imu:                       # LSM6DSO
+  rate_hz:           {v: 208,   est: false, src: "XRPLib"}
+  gyro_lsb_mdps:     {v: 70.0,  est: false, src: "DATASHEET, +-2000 deg/s range"}
+  gyro_range_dps:    {v: 2000,  est: false, src: "XRPLib"}
+  gyro_noise_mdps:   {v: 38.0,  est: false, src: "DATASHEET 3.8 mdps/sqrt(Hz) at about 100 Hz bandwidth"}
+  gyro_bias_dps:     {v: 1.0,   est: false, src: "DATASHEET typical zero-rate level; new random value each start"}
+  gyro_drift_dps:    {v: 0.020, est: true,  src: "GUESS, random walk per sqrt(second); real robot drifted about 0.075 deg/s after calibration"}
+  gyro_scale_error:  {v: 0.015, est: true,  src: "REAL ROBOT: a 90 degree turn read 91.4 (one measurement)"}
+  acc_lsb_mg:        {v: 0.488, est: false, src: "DATASHEET, +-16 g range"}
+  acc_noise_mg:      {v: 2.0,   est: true,  src: "DATASHEET about 0.11 mg/sqrt(Hz) and motor hum"}
+  acc_bias_mg:       {v: 20.0,  est: false, src: "DATASHEET typical"}
+  vibration_dps:     {v: 0.4,   est: true,  src: "GUESS, extra gyro noise while the wheels turn"}
+
+ultrasonic:                # HC-SR04, distances in cm as XRPLib reports them
+  min_cm:            {v: 2.0,   est: false, src: "DATASHEET"}
+  max_cm:            {v: 400.0, est: false, src: "DATASHEET"}
+  timeout_us:        {v: 30000, est: false, src: "XRPLib"}
+  us_per_cm:         {v: 29.1,  est: false, src: "XRPLib, assumes about 20 C air"}
+  invalid_value:     {v: 65535, est: false, src: "XRPLib"}
+  rate_hz:           {v: 25,    est: false, src: "DESIGN, pings per second (XRPLib pings when asked)"}
+  air_c:             {v: 25.0,  est: true,  src: "GUESS, room temperature; changes the speed of sound"}
+  noise_cm:          {v: 0.2,   est: true,  src: "DATASHEET resolution 0.3 cm"}
+  offset_cm:         {v: 0.69,  est: true,  src: "REAL ROBOT: 120 mm read 126.9; one distance only, so a scale error is also possible"}
+  dropout:           {v: 0.01,  est: true,  src: "GUESS, chance that an echo is lost"}
+  false_echo:        {v: 0.003, est: true,  src: "GUESS, chance of a reading that is too short"}
+  beam_deg:          {v: 15.0,  est: true,  src: "DATASHEET measuring angle"}
+  mirror_deg:        {v: 12.0,  est: true,  src: "GUESS, flat faces turned further than this echo badly"}
+  scatter:           {v: 0.02,  est: true,  src: "GUESS, part that rough surfaces send back anyway"}
+  threshold:         {v: 0.03,  est: true,  src: "GUESS, set so that the 12 cm obstacle is seen at 2 m"}
+
+line_sensor:               # XRP reflectance board, 0 = white ... 1 = black
+  white:             {v: 0.8645, est: true, src: "REAL ROBOT on LIGHT GREY floor, 0.868 left 0.861 right; official white mat not measured"}
+  black:             {v: 0.9375, est: true, src: "REAL ROBOT black tape, 0.938 left 0.937 right"}
+  open_air:          {v: 0.97,  est: true,  src: "GUESS, reading when nothing reflects"}
+  offset_left:       {v: 0.002, est: true,  src: "REAL ROBOT, half the left-right difference"}
+  offset_right:      {v: -0.002, est: true, src: "REAL ROBOT"}
+  spot_mm:           {v: 5.0,   est: true,  src: "GUESS, diameter of the floor patch one sensor sees"}
+  noise:             {v: 0.002, est: true,  src: "GUESS, not measured"}
+  response_ms:       {v: 1.0,   est: true,  src: "GUESS, below 1 ms for bare phototransistors"}
+  floor_uneven:      {v: 0.0,   est: true,  src: "GUESS: slow change of the reading over the floor (light, dirt), largest value"}
+  glare_share:       {v: 0.0,   est: true,  src: "GUESS: part of the tape with shiny or wrinkled patches"}
+  glare_loss:        {v: 0.4,   est: true,  src: "GUESS: part of the blackness lost in such a patch"}
+
+servo:                     # GPIO16. Command 0 to 200 degrees as in XRPLib
+  hold_torque_n_m:   {v: 0.15,  est: true,  src: "REFERENCE 9 g micro servo"}
+  stiffness_n_m_rad: {v: 0.75,  est: true,  src: "GUESS"}
+  gear_friction_n_m: {v: 0.02,  est: true,  src: "GUESS, holds the arm when the servo is released"}
+  zero_deg:          {v: 0.0,   est: true,  src: "DESIGN: arm angle at servo command 0"}
+  direction:         {v: 1,     est: true,  src: "DESIGN: 1 or -1, depends on how the servo is mounted"}
+  # arm angles: 0 = flat over the robot, 90 = up, 180 = flat behind. Checked in Phase 8.
+  stowed:            {v: 0,     est: true,  src: "DESIGN"}
+  pickup:            {v: 160,   est: true,  src: "DESIGN"}
+  lift:              {v: 135,   est: true,  src: "DESIGN"}
+  carry:             {v: 120,   est: true,  src: "DESIGN"}
+  release:           {v: 165,   est: true,  src: "DESIGN"}

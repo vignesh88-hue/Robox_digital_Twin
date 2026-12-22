@@ -1,0 +1,38 @@
+STATE POWER_ON                                                                                       | entrance: ahead 289 left -1050 angle -0.0 t 3.3
+WiFi: No module named 'network'                                                                      | entrance: ahead 289 left -1050 angle 0.0 t 3.3
+Bluetooth: No module named 'bluetooth'                                                               | entrance: ahead 289 left -1050 angle 0.0 t 3.3
+READY, battery 5.6 V, free memory 0. Press the user button.                                          | entrance: ahead 289 left -1050 angle 0.0 t 3.3
+STATE WAIT_FOR_START                                                                                 | entrance: ahead 289 left -1050 angle 0.0 t 3.3
+run-code: the program waits for the user button; pressing it now                                     | entrance: ahead 289 left -1050 angle 0.0 t 3.3
+   0.0 s  STATE SELF_TEST                                                                            | entrance: ahead 290 left -1050 angle 0.2 t 5.8
+   4.0 s  floor 0.785 0.782, tape 0.944 0.942                                                        | entrance: ahead 288 left -1054 angle 0.1 t 9.8
+   4.0 s  STATE LINE_FOLLOWING                                                                       | entrance: ahead 288 left -1054 angle 0.1 t 9.8
+   7.1 s  STATE GAP_DETECTION                                                                        | entrance: ahead 677 left -1053 angle -9.7 t 12.9
+  14.1 s  STATE LINE_FOLLOWING                                                                       | entrance: ahead -1059 left -683 angle -29.3 t 20.0
+  14.1 s  corner left                                                                                | entrance: ahead -1059 left -683 angle -29.3 t 20.0
+  18.7 s  STATE PICKUP_STATION                                                                       | cell 0 2: ahead -784 left -2 angle 2.2 t 24.5
+  18.7 s  branch? side 1, -35 from the grid, sideways -2.3                                           | cell 0 2: ahead -784 left -2 angle 2.2 t 24.5
+   probe 74 1 -> 58 | s 1017 p 0.9 turned 2.1 | s 1040 x 385 y 642 th 93.6 h 92.2                    | cell 0 2: ahead -759 left -3 angle 1.7 t 26.6
+  23.6 s  the line does not go on: a corner                                                          | cell 0 2: ahead -699 left -2 angle 0.3 t 29.4
+  24.6 s  STATE LINE_FOLLOWING                                                                       | cell 0 2: ahead -2 left 695 angle -9.3 t 30.4
+  24.6 s  corner left                                                                                | cell 0 2: ahead -2 left 695 angle -9.3 t 30.4
+referee: start of gap 1 reached after 28.7 s                                                         | entrance: ahead -547 left 347 angle 1.3 t 32.0
+  26.9 s  STATE PICKUP_STATION                                                                       | entrance: ahead -424 left 348 angle -1.7 t 32.7
+  26.9 s  branch? side -1, -31 from the grid, sideways 4.8                                           | entrance: ahead -424 left 348 angle -1.7 t 32.7
+   probe 72 -1 -> None | s 1378 p -1.7 turned -1.6 | s 1395 x 90 y 686 th 181.6 h 183.1              | entrance: ahead -408 left 345 angle -1.5 t 34.6
+   probe 55 1 -> None | s 1395 p -4.0 turned -1.5 | s 1400 x 85 y 687 th 184.7 h 183.1               | entrance: ahead -402 left 344 angle 1.6 t 36.4
+   probe 25 -1 -> None | s 1400 p -1.8 turned 1.6 | s 1369 x 116 y 688 th 181.3 h 183.1              | entrance: ahead -434 left 345 angle -1.7 t 39.3
+   probe 107 -1 -> None | s 1369 p -4.7 turned -1.7 | s 1421 x 65 y 683 th 181.5 h 183.1             | entrance: ahead -383 left 346 angle -1.6 t 42.1
+   probe 3 1 -> None | s 1421 p -2.6 turned -1.5 | s 1374 x 112 y 685 th 184.6 h 183.1               | entrance: ahead -428 left 347 angle 1.2 t 44.6
+   probe 103 1 -> None | s 1374 p 1.5 turned 1.5 | s 1426 x 59 y 681 th 184.5 h 183.1                | entrance: ahead -375 left 348 angle 1.0 t 47.1
+  41.3 s  no branch here (24)                                                                        | entrance: ahead -375 left 348 angle 1.0 t 47.1
+  41.3 s  no station here                                                                            | entrance: ahead -375 left 348 angle 1.0 t 47.1
+  41.3 s  STATE LINE_FOLLOWING                                                                       | entrance: ahead -375 left 348 angle 1.0 t 47.1
+  41.8 s  STATE GAP_DETECTION                                                                        | entrance: ahead -338 left 345 angle -10.7 t 47.7
+  53.6 s  gap, obstacle 235 mm ahead, going left                                                     | entrance: ahead 324 left 331 angle -2.5 t 59.4
+  53.6 s  STATE GAP_NAVIGATION                                                                       | entrance: ahead 324 left 331 angle -2.5 t 59.4
+referee: end of gap 1 reached after 65.6 s                                                           | pick: ahead -11 left 523 angle -44.4 t 68.8
+  65.3 s  on the line again                                                                          | pick: ahead 143 left 358 angle -3.3 t 71.1
+  65.3 s  STATE LINE_FOLLOWING                                                                       | pick: ahead 143 left 358 angle -3.3 t 71.1
+  67.6 s  STATE GAP_DETECTION                                                                        | pick: ahead 327 left 345 angle -10.0 t 73.4
+                                                                                                     | 

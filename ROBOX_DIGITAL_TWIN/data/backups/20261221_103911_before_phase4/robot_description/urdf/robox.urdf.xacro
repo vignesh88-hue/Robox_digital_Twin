@@ -1,0 +1,205 @@
+<?xml version="1.0"?>
+<!-- RoboX XRP robot. All numbers come from config/robot_params.yaml (mm, g, deg);
+     the shapes are simple boxes, cylinders and spheres. The few plain numbers below
+     are cosmetic or read from the same official drawings. x forward, y left, z up. -->
+<robot name="robox" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="params" default="$(find robox_description)/config/robot_params.yaml"/>
+  <xacro:arg name="gazebo" default="true"/>
+  <xacro:property name="p" value="${xacro.load_yaml('$(arg params)')}"/>
+  <xacro:property name="mm" value="0.001"/>
+  <xacro:property name="g" value="0.001"/>
+  <xacro:property name="F" value="${p.frame}"/>
+  <xacro:property name="wheel_r" value="${p.wheel.diameter.v / 2}"/>
+
+  <material name="chassis"><color rgba="0.10 0.35 0.75 1"/></material>
+  <material name="printed"><color rgba="0.95 0.55 0.10 1"/></material>
+  <material name="dark"><color rgba="0.08 0.08 0.08 1"/></material>
+  <material name="motor"><color rgba="0.85 0.75 0.15 1"/></material>
+  <material name="board"><color rgba="0.75 0.05 0.05 1"/></material>
+  <material name="white"><color rgba="0.92 0.92 0.92 1"/></material>
+  <material name="metal"><color rgba="0.65 0.65 0.70 1"/></material>
+
+  <!-- ===== helpers (all lengths in mm, masses in g) ===== -->
+  <xacro:macro name="box" params="x y z lx ly lz color">
+    <xacro:shape x="${x}" y="${y}" z="${z}" color="${color}"><box size="${lx*mm} ${ly*mm} ${lz*mm}"/></xacro:shape>
+  </xacro:macro>
+  <xacro:macro name="cyl" params="x y z r h color rpy:='0 0 0'">
+    <xacro:shape x="${x}" y="${y}" z="${z}" rpy="${rpy}" color="${color}"><cylinder radius="${r*mm}" length="${h*mm}"/></xacro:shape>
+  </xacro:macro>
+  <!-- same shape for looks and for collisions -->
+  <xacro:macro name="shape" params="x y z color rpy:='0 0 0' *geom">
+    <visual>
+      <origin xyz="${x*mm} ${y*mm} ${z*mm}" rpy="${rpy}"/><geometry><xacro:insert_block name="geom"/></geometry><material name="${color}"/>
+    </visual>
+    <collision>
+      <origin xyz="${x*mm} ${y*mm} ${z*mm}" rpy="${rpy}"/><geometry><xacro:insert_block name="geom"/></geometry>
+    </collision>
+  </xacro:macro>
+  <xacro:macro name="box_inertia" params="m lx ly lz x:=0 y:=0 z:=0">
+    <inertial>
+      <origin xyz="${x*mm} ${y*mm} ${z*mm}"/>
+      <mass value="${m*g}"/>
+      <inertia ixx="${m*g*(ly*ly+lz*lz)*mm*mm/12}" iyy="${m*g*(lx*lx+lz*lz)*mm*mm/12}" izz="${m*g*(lx*lx+ly*ly)*mm*mm/12}" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+  </xacro:macro>
+  <xacro:macro name="fixed" params="child x y z rpy:='0 0 0'">
+    <joint name="${child}_joint" type="fixed">
+      <parent link="base_link"/><child link="${child}"/>
+      <origin xyz="${x*mm} ${y*mm} ${z*mm}" rpy="${rpy}"/>
+    </joint>
+  </xacro:macro>
+
+  <!-- ===== chassis ===== -->
+  <link name="base_footprint"/>
+  <joint name="base_link_joint" type="fixed">
+    <parent link="base_footprint"/><child link="base_link"/><origin xyz="0 0 0"/>
+  </joint>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="${F.com_x.v*mm} 0 ${F.com_z.v*mm}"/>
+      <mass value="${F.mass.v*g}"/>
+      <inertia ixx="${F.mass.v*g*F.ixx_per_mass.v*mm*mm}" iyy="${F.mass.v*g*F.iyy_per_mass.v*mm*mm}" izz="${F.mass.v*g*F.izz_per_mass.v*mm*mm}" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <xacro:property name="rail_z" value="${(F.z_bottom.v+F.z_top.v)/2}"/>
+    <xacro:property name="rail_h" value="${F.z_top.v-F.z_bottom.v}"/>
+    <xacro:property name="side_y" value="${(F.width.v-F.rail.v)/2}"/>
+    <xacro:property name="rear_x" value="${F.x_rear.v+F.rail.v/2}"/>
+    <xacro:property name="side_x1" value="${p.caster.x.v-8}"/>
+    <!-- rear rail, front rail, two side rails -->
+    <xacro:box x="${rear_x}" y="0" z="${rail_z}" lx="${F.rail.v}" ly="${F.width.v}" lz="${rail_h}" color="chassis"/>
+    <xacro:box x="${F.front_rail_x.v}" y="0" z="${rail_z}" lx="${F.rail.v}" ly="${F.width.v-2*F.rail.v}" lz="${rail_h}" color="chassis"/>
+    <xacro:macro name="frame_side" params="s">
+      <xacro:box x="${(F.x_rear.v+F.rail.v+side_x1)/2}" y="${s*side_y}" z="${rail_z}" lx="${side_x1-F.x_rear.v-F.rail.v}" ly="${F.rail.v}" lz="${rail_h}" color="chassis"/>
+      <!-- thin wall inside the motor, and caster cage (hollow in reality) -->
+      <xacro:box x="20" y="${s*34}" z="27" lx="108" ly="2" lz="20" color="chassis"/>
+      <xacro:cyl x="${p.caster.x.v}" y="${s*p.caster.y.v}" z="20" r="${p.caster.cage_radius.v}" h="16" color="chassis"/>
+    </xacro:macro>
+    <xacro:frame_side s="1"/>
+    <xacro:frame_side s="-1"/>
+  </link>
+
+  <!-- ===== parts fixed to the chassis ===== -->
+  <xacro:macro name="part" params="name q color">
+    <link name="${name}">
+      <xacro:box_inertia m="${q.mass.v}" lx="${q.length.v}" ly="${q.width.v}" lz="${q.height.v}"/>
+      <xacro:box x="0" y="0" z="0" lx="${q.length.v}" ly="${q.width.v}" lz="${q.height.v}" color="${color}"/>
+    </link>
+  </xacro:macro>
+  <xacro:part name="battery" q="${p.battery}" color="dark"/>
+  <xacro:fixed child="battery" x="${p.battery.x.v}" y="0" z="${p.battery.z.v}"/>
+  <xacro:part name="controller" q="${p.controller}" color="board"/>
+  <xacro:fixed child="controller" x="${p.controller.x.v}" y="0" z="${p.controller.z.v}"/>
+
+  <link name="imu_link"/>
+  <xacro:fixed child="imu_link" x="${p.imu.x.v}" y="${p.imu.y.v}" z="${p.imu.z.v}"/>
+
+  <link name="ultrasonic_link">   <!-- frame origin: middle of the front face, x = beam -->
+    <xacro:box_inertia m="${p.ultrasonic.mass.v}" lx="15" ly="45" lz="20" x="-8"/>
+    <xacro:box x="-13" y="0" z="0" lx="2" ly="45" lz="20" color="board"/>
+    <xacro:cyl x="-6" y="13" z="0" r="8" h="12" rpy="0 ${pi/2} 0" color="metal"/>
+    <xacro:cyl x="-6" y="-13" z="0" r="8" h="12" rpy="0 ${pi/2} 0" color="metal"/>
+    <xacro:box x="-21" y="0" z="0" lx="14" ly="30" lz="12" color="printed"/>
+  </link>
+  <xacro:fixed child="ultrasonic_link" x="${p.ultrasonic.x_face.v}" y="${p.ultrasonic.y.v}" z="${p.ultrasonic.z.v}"/>
+
+  <link name="line_sensor_board">
+    <xacro:box_inertia m="${p.line_sensor.mass.v}" lx="19" ly="35" lz="4"/>
+    <xacro:box x="0" y="0" z="2" lx="19" ly="35" lz="4" color="board"/>
+  </link>
+  <xacro:fixed child="line_sensor_board" x="${p.line_sensor.x.v}" y="0" z="${p.line_sensor.height.v}"/>
+  <!-- sensor frames: x points down at the floor -->
+  <link name="line_left_link"/>
+  <xacro:fixed child="line_left_link" x="${p.line_sensor.x.v}" y="${p.line_sensor.spacing.v/2}" z="${p.line_sensor.height.v}" rpy="0 ${pi/2} 0"/>
+  <link name="line_right_link"/>
+  <xacro:fixed child="line_right_link" x="${p.line_sensor.x.v}" y="${-p.line_sensor.spacing.v/2}" z="${p.line_sensor.height.v}" rpy="0 ${pi/2} 0"/>
+
+  <!-- ===== wheels, motors, casters ===== -->
+  <xacro:macro name="side_parts" params="side s">
+    <xacro:part name="${side}_motor" q="${p.motor}" color="motor"/>
+    <xacro:fixed child="${side}_motor" x="${p.motor.x.v}" y="${s*p.motor.y.v}" z="${wheel_r}"/>
+
+    <link name="${side}_wheel">
+      <xacro:property name="wm" value="${p.wheel.mass.v*g}"/>
+      <inertial>
+        <origin rpy="${pi/2} 0 0"/>
+        <mass value="${wm}"/>
+        <!-- mass spread between a disc and a rim: 0.75 m r2 about the axle -->
+        <inertia ixx="${wm*(0.375*wheel_r**2 + p.wheel.width.v**2/12)*mm*mm}" iyy="${wm*(0.375*wheel_r**2 + p.wheel.width.v**2/12)*mm*mm}" izz="${wm*0.75*wheel_r**2*mm*mm}" ixy="0" ixz="0" iyz="0"/>
+      </inertial>
+      <visual>
+        <origin rpy="${pi/2} 0 0"/><geometry><cylinder radius="${wheel_r*mm}" length="${p.wheel.width.v*mm}"/></geometry><material name="dark"/>
+      </visual>
+      <!-- The tyre is an O-ring that touches the floor in the middle of the wheel. A full-width
+           cylinder would touch at its outer edge in turns and make the track 9 mm too wide. -->
+      <collision name="${side}_wheel_tyre">
+        <origin rpy="${pi/2} 0 0"/><geometry><cylinder radius="${wheel_r*mm}" length="0.002"/></geometry>
+      </collision>
+      <collision name="${side}_wheel_rim">
+        <origin rpy="${pi/2} 0 0"/><geometry><cylinder radius="${(wheel_r-0.5)*mm}" length="${p.wheel.width.v*mm}"/></geometry>
+      </collision>
+      <visual>   <!-- bar across the hub so that turning is visible -->
+        <origin xyz="0 0 0"/><geometry><box size="${1.5*wheel_r*mm} ${(p.wheel.width.v+0.6)*mm} 0.008"/></geometry><material name="printed"/>
+      </visual>
+    </link>
+    <joint name="${side}_wheel_joint" type="continuous">
+      <parent link="base_link"/><child link="${side}_wheel"/>
+      <origin xyz="0 ${s*p.wheel.track.v/2*mm} ${wheel_r*mm}"/>
+      <axis xyz="0 1 0"/>
+      <limit effort="${p.wheel.max_torque_n_m.v}" velocity="${2*p.wheel.max_speed_m_s.v/(wheel_r*mm)}"/>
+      <dynamics damping="0.0001" friction="0.0"/>
+    </joint>
+
+    <link name="${side}_caster">
+      <xacro:property name="cr" value="${p.caster.diameter.v/2}"/>
+      <inertial>
+        <mass value="${p.caster.mass.v*g}"/>
+        <inertia ixx="${0.4*p.caster.mass.v*g*cr*cr*mm*mm}" iyy="${0.4*p.caster.mass.v*g*cr*cr*mm*mm}" izz="${0.4*p.caster.mass.v*g*cr*cr*mm*mm}" ixy="0" ixz="0" iyz="0"/>
+      </inertial>
+      <xacro:shape x="0" y="0" z="0" color="white"><sphere radius="${cr*mm}"/></xacro:shape>
+    </link>
+    <xacro:fixed child="${side}_caster" x="${p.caster.x.v}" y="${s*p.caster.y.v}" z="${p.caster.diameter.v/2}"/>
+  </xacro:macro>
+  <xacro:side_parts side="left" s="1"/>
+  <xacro:side_parts side="right" s="-1"/>
+
+  <!-- ===== servo and lifting arm ===== -->
+  <link name="servo_link">   <!-- frame origin: servo shaft. Body lies fore and aft, left of the arm -->
+    <xacro:box_inertia m="${p.servo.mass.v}" lx="25" ly="24" lz="24" x="-6" y="17" z="-6"/>
+    <xacro:box x="-5.5" y="17" z="0" lx="23" ly="22" lz="12" color="dark"/>
+    <xacro:cyl x="0" y="4.5" z="0" r="2.5" h="3" rpy="${pi/2} 0 0" color="white"/>
+    <xacro:property name="clip_h" value="${p.servo.pivot_z.v-6-F.z_top.v}"/>
+    <xacro:box x="-6" y="17" z="${-6-clip_h/2}" lx="26" ly="24" lz="${clip_h}" color="printed"/>
+    <xacro:box x="-18" y="17" z="0" lx="2" ly="14" lz="18" color="printed"/>
+    <xacro:box x="7" y="17" z="0" lx="2" ly="14" lz="18" color="printed"/>
+  </link>
+  <xacro:fixed child="servo_link" x="${p.servo.pivot_x.v}" y="${p.servo.pivot_y.v}" z="${p.servo.pivot_z.v}"/>
+
+  <link name="arm_link">   <!-- drawn at angle 0: pointing forward, bar 7-16.5 mm below the shaft -->
+    <xacro:property name="A" value="${p.arm}"/>
+    <xacro:box_inertia m="${A.mass.v}" lx="${A.length.v}" ly="6" lz="9.5" x="42" z="-10.4"/>
+    <xacro:cyl x="0" y="0" z="0" r="4.6" h="${A.thickness.v}" rpy="${pi/2} 0 0" color="printed"/>
+    <xacro:box x="1.7" y="0" z="-6" lx="12.6" ly="${A.thickness.v}" lz="12" color="printed"/>
+    <xacro:box x="22.7" y="0" z="-11.75" lx="54.6" ly="${A.thickness.v}" lz="9.5" color="printed"/>
+    <xacro:box x="${(50+A.notch_start.v)/2}" y="0" z="-11.75" lx="${A.notch_start.v-50}" ly="${A.hook_thickness.v}" lz="9.5" color="printed"/>
+    <xacro:box x="${(A.notch_start.v+A.notch_end.v)/2}" y="0" z="-9.5" lx="${A.notch_end.v-A.notch_start.v}" ly="${A.hook_thickness.v}" lz="5" color="printed"/>
+    <xacro:box x="${(A.notch_end.v+A.length.v)/2}" y="0" z="-11.75" lx="${A.length.v-A.notch_end.v}" ly="${A.hook_thickness.v}" lz="9.5" color="printed"/>
+  </link>
+  <joint name="arm_joint" type="revolute">
+    <parent link="servo_link"/><child link="arm_link"/>
+    <origin xyz="0 0 0"/>
+    <axis xyz="0 -1 0"/>   <!-- positive angle: front, up, then out behind -->
+    <!-- 2 degrees beyond the servo range: Gazebo's controller cannot leave a hard stop once
+         it rests on it. drive_guard keeps commands inside the servo range itself. -->
+    <limit lower="${radians(p.servo.min_angle.v-2)}" upper="${radians(p.servo.max_angle.v+2)}" effort="${p.servo.max_torque_n_m.v}" velocity="${radians(p.servo.max_speed_deg_s.v)}"/>
+    <dynamics damping="0.0005" friction="0.0"/>
+  </joint>
+  <link name="hook_link"/>   <!-- middle of the hook notch, where the basket handle rests -->
+  <joint name="hook_link_joint" type="fixed">
+    <parent link="arm_link"/><child link="hook_link"/>
+    <origin xyz="${(p.arm.notch_start.v+p.arm.notch_end.v)/2*mm} 0 ${-12*mm}"/>
+  </joint>
+
+  <xacro:if value="$(arg gazebo)">
+    <xacro:include filename="$(find robox_description)/urdf/robox.gazebo.xacro"/>
+  </xacro:if>
+</robot>

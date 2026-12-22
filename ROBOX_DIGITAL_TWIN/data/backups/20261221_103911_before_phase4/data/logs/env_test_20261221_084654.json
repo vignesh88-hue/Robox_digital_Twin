@@ -1,0 +1,72 @@
+{
+  "time": "2026-12-21T08:46:54",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "opengl_renderer": "unknown (glxinfo unavailable)",
+  "required_tests_passed": false,
+  "tests": [
+    {
+      "id": "ENV-01",
+      "name": "ROS 2 and Gazebo installed",
+      "required": true,
+      "result": "NOT RUN",
+      "detail": "ROS 2 Jazzy is not installed",
+      "seconds": 0.0
+    },
+    {
+      "id": "ENV-02",
+      "name": "ROS 2 publisher/subscriber",
+      "required": true,
+      "result": "NOT RUN",
+      "detail": "ROS 2 Jazzy is not installed",
+      "seconds": 0.0
+    },
+    {
+      "id": "ENV-03",
+      "name": "Gazebo physics server",
+      "required": true,
+      "result": "NOT RUN",
+      "detail": "ROS 2 Jazzy is not installed",
+      "seconds": 0.0
+    },
+    {
+      "id": "ENV-04",
+      "name": "Gazebo window",
+      "required": true,
+      "result": "NOT RUN",
+      "detail": "ROS 2 Jazzy is not installed",
+      "seconds": 0.0
+    },
+    {
+      "id": "ENV-05",
+      "name": "RViz2 window",
+      "required": true,
+      "result": "NOT RUN",
+      "detail": "ROS 2 Jazzy is not installed",
+      "seconds": 0.0
+    },
+    {
+      "id": "ENV-06",
+      "name": "Gazebo to ROS 2 communication",
+      "required": true,
+      "result": "NOT RUN",
+      "detail": "ROS 2 Jazzy is not installed",
+      "seconds": 0.0
+    },
+    {
+      "id": "ENV-07",
+      "name": "Differential-drive example robot",
+      "required": true,
+      "result": "NOT RUN",
+      "detail": "ROS 2 Jazzy is not installed",
+      "seconds": 0.0
+    },
+    {
+      "id": "ENV-08",
+      "name": "Rendered range sensor (extra)",
+      "required": false,
+      "result": "NOT RUN",
+      "detail": "ROS 2 Jazzy is not installed",
+      "seconds": 0.0
+    }
+  ]
+}

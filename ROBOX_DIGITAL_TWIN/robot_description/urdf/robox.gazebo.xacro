@@ -1,0 +1,93 @@
+<?xml version="1.0"?>
+<!-- Gazebo-only settings: friction, motors, sensors, arm servo. -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- The nested collision block is needed: Gazebo ignores slip1/slip2 written directly under <gazebo>. -->
+  <xacro:macro name="surface" params="link mu slip:=0">
+    <gazebo reference="${link}"><mu1>${mu}</mu1><mu2>${mu}</mu2><collision><surface><friction><ode><mu>${mu}</mu><mu2>${mu}</mu2><slip1>${slip}</slip1><slip2>${slip}</slip2></ode></friction></surface></collision></gazebo>
+  </xacro:macro>
+  <xacro:surface link="left_wheel" mu="${p.wheel.friction_left.v}" slip="${p.wheel.slip_left.v}"/>
+  <xacro:surface link="right_wheel" mu="${p.wheel.friction_right.v}"/>
+  <!-- Balls are modelled as fixed, slippery spheres. Keep them as separate links so
+       that Gazebo does not merge them and mix up their friction with the chassis.
+       The slip lets them creep sideways under a small force; without it their friction
+       holds the robot straight and hides the difference between the two motors. -->
+  <xacro:surface link="left_caster" mu="${p.caster.friction.v}" slip="${p.caster.slip.v}"/>
+  <xacro:surface link="right_caster" mu="${p.caster.friction.v}" slip="${p.caster.slip.v}"/>
+  <xacro:macro name="keep" params="joint">
+    <gazebo reference="${joint}"><preserveFixedJoint>true</preserveFixedJoint></gazebo>
+  </xacro:macro>
+  <xacro:keep joint="left_caster_joint"/>
+  <xacro:keep joint="right_caster_joint"/>
+
+  <gazebo>
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher">
+      <topic>/robox/joint_states</topic>
+      <joint_name>left_wheel_joint</joint_name>
+      <joint_name>right_wheel_joint</joint_name>
+      <joint_name>arm_joint</joint_name>
+    </plugin>
+  </gazebo>
+
+  <xacro:if value="${real_motors}">
+    <!-- Motors, encoders, IMU, line sensors, servo and battery: robox_simulation/adapters/gazebo_plugin.py -->
+    <gazebo>
+      <plugin filename="gz-sim-python-system-loader-system" name="gz::sim::systems::PythonSystemLoader">
+        <module_name>robox_simulation.adapters.gazebo_plugin</module_name>
+        <seed>$(arg seed)</seed>
+      </plugin>
+    </gazebo>
+    <!-- Ultrasonic: a fan of rays tells where surfaces are; sensors/ultrasonic.py turns that into an echo -->
+    <gazebo reference="ultrasonic_link">
+      <sensor name="ultrasonic_rays" type="gpu_lidar">
+        <topic>/robox/ultrasonic_rays</topic>
+        <gz_frame_id>ultrasonic_link</gz_frame_id>
+        <update_rate>${sensors.ultrasonic.rate_hz.v}</update_rate>
+        <always_on>true</always_on>
+        <visualize>false</visualize>
+        <lidar>
+          <scan>
+            <horizontal><samples>61</samples><min_angle>${-radians(20)}</min_angle><max_angle>${radians(20)}</max_angle></horizontal>
+            <vertical><samples>21</samples><min_angle>${-radians(10)}</min_angle><max_angle>${radians(10)}</max_angle></vertical>
+          </scan>
+          <range><min>0.005</min><max>4.5</max><resolution>0.001</resolution></range>
+        </lidar>
+      </sensor>
+    </gazebo>
+  </xacro:if>
+
+  <xacro:unless value="${real_motors}">
+    <gazebo>
+      <plugin filename="gz-sim-diff-drive-system" name="gz::sim::systems::DiffDrive">
+        <left_joint>left_wheel_joint</left_joint>
+        <right_joint>right_wheel_joint</right_joint>
+        <wheel_separation>${p.wheel.track.v*mm}</wheel_separation>
+        <wheel_radius>${wheel_r*mm}</wheel_radius>
+        <!-- cmd_vel_guarded comes from drive_guard, which stops the robot when commands stop -->
+        <topic>/robox/cmd_vel_guarded</topic>
+        <odom_topic>/robox/wheel_odom</odom_topic>
+        <tf_topic>/robox/tf</tf_topic>
+        <frame_id>odom</frame_id>
+        <child_frame_id>base_footprint</child_frame_id>
+        <odom_publish_frequency>50</odom_publish_frequency>
+        <max_linear_velocity>${p.wheel.max_speed_m_s.v}</max_linear_velocity>
+        <min_linear_velocity>${-p.wheel.max_speed_m_s.v}</min_linear_velocity>
+        <max_linear_acceleration>${p.wheel.max_accel_m_s2.v}</max_linear_acceleration>
+        <min_linear_acceleration>${-p.wheel.max_accel_m_s2.v}</min_linear_acceleration>
+        <max_angular_velocity>${2*p.wheel.max_speed_m_s.v/(p.wheel.track.v*mm)}</max_angular_velocity>
+        <min_angular_velocity>${-2*p.wheel.max_speed_m_s.v/(p.wheel.track.v*mm)}</min_angular_velocity>
+        <max_angular_acceleration>${2*p.wheel.max_accel_m_s2.v/(p.wheel.track.v*mm)}</max_angular_acceleration>
+        <min_angular_acceleration>${-2*p.wheel.max_accel_m_s2.v/(p.wheel.track.v*mm)}</min_angular_acceleration>
+      </plugin>
+      <!-- like a hobby servo: goes to the commanded angle at limited speed -->
+      <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+        <joint_name>arm_joint</joint_name>
+        <topic>/robox/arm_angle_guarded</topic>
+        <use_velocity_commands>true</use_velocity_commands>
+        <p_gain>15</p_gain>
+        <cmd_max>${radians(p.servo.max_speed_deg_s.v)}</cmd_max>
+        <cmd_min>${-radians(p.servo.max_speed_deg_s.v)}</cmd_min>
+        <initial_position>0</initial_position>
+      </plugin>
+    </gazebo>
+  </xacro:unless>
+</robot>

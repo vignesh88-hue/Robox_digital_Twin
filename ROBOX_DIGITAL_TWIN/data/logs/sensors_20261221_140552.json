@@ -1,0 +1,38 @@
+[
+ {
+  "id": "SRV-01",
+  "name": "The five named positions are reached",
+  "status": "PASS",
+  "detail": "pickup 160\u2192158.7, lift 135\u2192136.8, carry 120\u2192121.7, release 165\u2192163.7, stowed 0\u21921.2 deg"
+ },
+ {
+  "id": "SRV-02",
+  "name": "The servo needs time to move",
+  "status": "PASS",
+  "detail": "0 to 170 deg in 0.34 s"
+ },
+ {
+  "id": "SRV-03",
+  "name": "The arm stops at the end of its range",
+  "status": "PASS",
+  "detail": "asked 200, reached 178.8 deg"
+ },
+ {
+  "id": "SRV-04",
+  "name": "An impossible angle is refused",
+  "status": "PASS",
+  "detail": "300 deg refused"
+ },
+ {
+  "id": "SRV-05",
+  "name": "Released servo: the arm stays about where it is (gear friction, an estimate)",
+  "status": "PASS",
+  "detail": "91.5 deg, 1 s after release 91.5 deg"
+ },
+ {
+  "id": "SRV-06",
+  "name": "It works again after a release",
+  "status": "PASS",
+  "detail": "1.2 deg"
+ }
+]

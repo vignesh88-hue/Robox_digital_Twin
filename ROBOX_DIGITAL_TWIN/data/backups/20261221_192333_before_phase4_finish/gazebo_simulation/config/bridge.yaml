@@ -1,0 +1,18 @@
+# ROS 2 topics connected to Gazebo topics
+- {ros_topic_name: /clock,              gz_topic_name: /clock,                 ros_type_name: rosgraph_msgs/msg/Clock,     gz_type_name: gz.msgs.Clock,    direction: GZ_TO_ROS}
+- {ros_topic_name: /cmd_vel_guarded,    gz_topic_name: /robox/cmd_vel_guarded, ros_type_name: geometry_msgs/msg/Twist,     gz_type_name: gz.msgs.Twist,    direction: ROS_TO_GZ}
+- {ros_topic_name: /arm_angle_guarded,  gz_topic_name: /robox/arm_angle_guarded, ros_type_name: std_msgs/msg/Float64,        gz_type_name: gz.msgs.Double,   direction: ROS_TO_GZ}
+- {ros_topic_name: /wheel_odom,         gz_topic_name: /robox/wheel_odom,      ros_type_name: nav_msgs/msg/Odometry,       gz_type_name: gz.msgs.Odometry, direction: GZ_TO_ROS}
+- {ros_topic_name: /joint_states,       gz_topic_name: /robox/joint_states,    ros_type_name: sensor_msgs/msg/JointState,  gz_type_name: gz.msgs.Model,    direction: GZ_TO_ROS}
+- {ros_topic_name: /tf,                 gz_topic_name: /robox/tf,              ros_type_name: tf2_msgs/msg/TFMessage,      gz_type_name: gz.msgs.Pose_V,   direction: GZ_TO_ROS}
+# simulated motors and sensors (drive:=motors)
+- {ros_topic_name: /motor_effort,       gz_topic_name: /robox/hal/motors,         ros_type_name: ros_gz_interfaces/msg/Float32Array,   gz_type_name: gz.msgs.Float_V,       direction: ROS_TO_GZ}
+- {ros_topic_name: /button,             gz_topic_name: /robox/button,             ros_type_name: std_msgs/msg/Bool,                    gz_type_name: gz.msgs.Boolean,       direction: ROS_TO_GZ}
+- {ros_topic_name: /led,                gz_topic_name: /robox/led,                ros_type_name: std_msgs/msg/Bool,                    gz_type_name: gz.msgs.Boolean,       direction: GZ_TO_ROS}
+- {ros_topic_name: /encoder_left,       gz_topic_name: /robox/encoder_left,       ros_type_name: std_msgs/msg/Int32,                   gz_type_name: gz.msgs.Int32,         direction: GZ_TO_ROS}
+- {ros_topic_name: /encoder_right,      gz_topic_name: /robox/encoder_right,      ros_type_name: std_msgs/msg/Int32,                   gz_type_name: gz.msgs.Int32,         direction: GZ_TO_ROS}
+- {ros_topic_name: /line_left,          gz_topic_name: /robox/line_left,          ros_type_name: std_msgs/msg/Float32,                 gz_type_name: gz.msgs.Float,         direction: GZ_TO_ROS}
+- {ros_topic_name: /line_right,         gz_topic_name: /robox/line_right,         ros_type_name: std_msgs/msg/Float32,                 gz_type_name: gz.msgs.Float,         direction: GZ_TO_ROS}
+- {ros_topic_name: /ultrasonic_cm,      gz_topic_name: /robox/ultrasonic_cm,      ros_type_name: std_msgs/msg/Float32,                 gz_type_name: gz.msgs.Float,         direction: GZ_TO_ROS}
+- {ros_topic_name: /imu,                gz_topic_name: /robox/imu,                ros_type_name: sensor_msgs/msg/Imu,                  gz_type_name: gz.msgs.IMU,           direction: GZ_TO_ROS}
+- {ros_topic_name: /battery,            gz_topic_name: /robox/battery,            ros_type_name: sensor_msgs/msg/BatteryState,         gz_type_name: gz.msgs.BatteryState,  direction: GZ_TO_ROS}

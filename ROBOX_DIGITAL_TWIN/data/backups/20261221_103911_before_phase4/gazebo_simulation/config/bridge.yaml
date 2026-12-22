@@ -1,0 +1,7 @@
+# ROS 2 topics connected to Gazebo topics
+- {ros_topic_name: /clock,              gz_topic_name: /clock,                 ros_type_name: rosgraph_msgs/msg/Clock,     gz_type_name: gz.msgs.Clock,    direction: GZ_TO_ROS}
+- {ros_topic_name: /cmd_vel_guarded,    gz_topic_name: /robox/cmd_vel_guarded, ros_type_name: geometry_msgs/msg/Twist,     gz_type_name: gz.msgs.Twist,    direction: ROS_TO_GZ}
+- {ros_topic_name: /arm_angle_guarded,  gz_topic_name: /robox/arm_angle_guarded, ros_type_name: std_msgs/msg/Float64,        gz_type_name: gz.msgs.Double,   direction: ROS_TO_GZ}
+- {ros_topic_name: /wheel_odom,         gz_topic_name: /robox/wheel_odom,      ros_type_name: nav_msgs/msg/Odometry,       gz_type_name: gz.msgs.Odometry, direction: GZ_TO_ROS}
+- {ros_topic_name: /joint_states,       gz_topic_name: /robox/joint_states,    ros_type_name: sensor_msgs/msg/JointState,  gz_type_name: gz.msgs.Model,    direction: GZ_TO_ROS}
+- {ros_topic_name: /tf,                 gz_topic_name: /robox/tf,              ros_type_name: tf2_msgs/msg/TFMessage,      gz_type_name: gz.msgs.Pose_V,   direction: GZ_TO_ROS}

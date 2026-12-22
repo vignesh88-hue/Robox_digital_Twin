@@ -1,0 +1,86 @@
+[
+ {
+  "program": "full",
+  "level": 3,
+  "seed": 603,
+  "robot": "BASKET=1",
+  "part": "W",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": true,
+  "said": "finish",
+  "cells": "22/22",
+  "gaps": "2/2",
+  "touched_wall": false,
+  "hits": [],
+  "pushed_obstacle": false,
+  "seconds": 296.9,
+  "pace": 0.98,
+  "basket": "delivered fully (-3, -5 mm from the middle)",
+  "roadblock_mm": null,
+  "entries": 13,
+  "shortest": 13,
+  "skid": 25.7,
+  "used": "line_sensor.white=0.8473 line_sensor.noise=0.003 line_sensor.floor_uneven=0.007 line_sensor.glare_share=0.05 line_sensor.glare_loss=0.3 motor.gain_right=0.9887 battery.used=0.3418 imu.gyro_drift_dps=0.02 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1",
+  "world": "level3_603"
+ },
+ {
+  "program": "full",
+  "level": 3,
+  "seed": 604,
+  "robot": "BASKET=1",
+  "part": "W",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "lost",
+  "cells": "9/24",
+  "gaps": "1/2",
+  "touched_wall": true,
+  "hits": [
+   [
+    53.6,
+    "wall_3",
+    1.425,
+    -0.008,
+    3
+   ],
+   [
+    54.1,
+    "wall_3",
+    1.42,
+    -0.008,
+    7
+   ],
+   [
+    54.4,
+    "wall_3",
+    1.419,
+    -0.008,
+    9
+   ],
+   [
+    55.1,
+    "wall_3",
+    1.418,
+    -0.009,
+    -9
+   ],
+   [
+    55.4,
+    "wall_3",
+    1.418,
+    -0.009,
+    -10
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 351.9,
+  "pace": 0.97,
+  "basket": "picked up, still on the arm, FELL OVER",
+  "roadblock_mm": null,
+  "entries": 18,
+  "shortest": 17,
+  "skid": 51.5,
+  "used": "line_sensor.white=0.8291 line_sensor.noise=0.003 line_sensor.floor_uneven=0.007 line_sensor.glare_share=0.05 line_sensor.glare_loss=0.3 motor.gain_right=0.9713 battery.used=0.3303 imu.gyro_drift_dps=0.02 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1",
+  "world": "level3_604"
+ }
+]

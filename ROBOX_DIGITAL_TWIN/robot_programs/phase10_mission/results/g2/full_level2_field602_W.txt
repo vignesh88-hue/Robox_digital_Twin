@@ -1,0 +1,45 @@
+STATE POWER_ON                                                                                       | cell 3 0: ahead -61 left 700 angle 0.0 t 3.5
+WiFi: No module named 'network'                                                                      | cell 3 0: ahead -61 left 700 angle 0.0 t 3.5
+Bluetooth: No module named 'bluetooth'                                                               | cell 3 0: ahead -61 left 700 angle 0.0 t 3.5
+READY, battery 6.0 V, free memory 0. Press the user button.                                          | cell 3 0: ahead -61 left 700 angle 0.0 t 3.5
+STATE WAIT_FOR_START                                                                                 | cell 3 0: ahead -61 left 700 angle 0.0 t 3.5
+run-code: the program waits for the user button; pressing it now                                     | cell 3 0: ahead -61 left 700 angle 0.0 t 3.5
+   0.0 s  STATE SELF_TEST                                                                            | cell 3 0: ahead -60 left 700 angle 0.2 t 6.0
+   3.9 s  floor 0.867 0.863, tape 0.942 0.939                                                        | cell 3 0: ahead -62 left 695 angle 0.2 t 9.8
+   3.9 s  STATE LINE_FOLLOWING                                                                       | cell 3 0: ahead -62 left 695 angle 0.2 t 9.8
+referee: start of gap 1 reached after 8.2 s                                                          | cell 3 0: ahead 152 left 698 angle -3.0 t 11.6
+   7.1 s  STATE GAP_DETECTION                                                                        | cell 2 0: ahead -34 left 695 angle -9.5 t 13.1
+  21.3 s  gap, obstacle 129 mm ahead, going right                                                    | cell 2 0: ahead -672 left -23 angle 1.5 t 27.3
+  21.3 s  STATE GAP_NAVIGATION                                                                       | cell 2 0: ahead -672 left -23 angle 1.5 t 27.3
+referee: end of gap 1 reached after 33.5 s                                                           | pick: ahead 172 left 386 angle -44.7 t 36.9
+  33.2 s  on the line again                                                                          | pick: ahead -218 left 337 angle 2.4 t 39.2
+  33.2 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -218 left 337 angle 2.4 t 39.2
+  35.0 s  STATE GAP_DETECTION                                                                        | pick: ahead -18 left 346 angle -5.9 t 41.0
+  41.5 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -341 left -21 angle 33.8 t 47.5
+  41.5 s  corner right                                                                               | pick: ahead -341 left -21 angle 33.8 t 47.5
+referee: pick branch reached after 45.4 s                                                            | pick: ahead -200 left -5 angle 2.0 t 48.8 basket -212 348 z -0 up 1.00
+  43.8 s  STATE PICKUP_STATION                                                                       | pick: ahead -33 left -2 angle 3.1 t 49.8 basket -51 350 z -0 up 1.00
+  43.8 s  branch? side 1, -2 from the grid, sideways -3.2                                            | pick: ahead -33 left -2 angle 3.1 t 49.8 basket -51 350 z -0 up 1.00
+   probe 43 1 -> 38 | s 2007 p 1.1 turned 3.0 | s 2000 x 1435 y -316 th -90.6 h -92.0                | pick: ahead -39 left -2 angle 1.3 t 52.4 basket -47 351 z -0 up 1.00
+  52.8 s  station: 252 deep, stop bar 245, direction -0.5, 0.0 beside the line                       | pick: ahead -245 left -9 angle 0.7 t 58.8 basket 105 10 z -0 up 1.00
+  52.8 s  STATE BASKET_PICKUP                                                                        | pick: ahead -245 left -9 angle 0.7 t 58.8 basket 105 10 z -0 up 1.00
+  59.7 s  STATE BASKET_CARRYING                                                                      | pick: ahead 11 left -8 angle -1.4 t 65.7 basket 124 -11 z 37 up 0.80
+referee: maze entrance branch reached after 63.6 s                                                   | pick: ahead 153 left -3 angle 3.1 t 67.0 basket 124 -10 z 37 up 0.80
+  67.7 s  STATE ROADBLOCK_DETECTION                                                                  | cell 0 2: ahead 90 left 347 angle -1.0 t 73.7 basket 122 -18 z 37 up 0.80
+  67.7 s  STATE ROADBLOCK_CONFIRMATION                                                               | cell 0 2: ahead 90 left 347 angle -1.0 t 73.7 basket 122 -18 z 37 up 0.80
+  70.1 s  roadblock; branches [-703]                                                                 | cell 0 2: ahead 15 left 368 angle -5.3 t 76.1 basket 118 -26 z 37 up 0.80
+  71.6 s  STATE RETURN_TO_MAZE                                                                       | cell 0 2: ahead 16 left 368 angle -5.4 t 77.6 basket 126 -2 z 37 up 0.80
+   probe -568 -1 -> None | s 2959 p 25.0 turned 5.9 | s 2334 x 1440 y -648 th -88.1 h -87.6          | entrance: ahead -27 left 93 angle -12.4 t 87.4 basket 121 -22 z 37 up 0.80
+   probe 57 1 -> None | s 2334 p -1.7 turned -0.5 | s 2341 x 1437 y -656 th -87.2 h -87.6            | entrance: ahead -18 left 88 angle -13.3 t 89.5 basket 124 -12 z 37 up 0.80
+   probe 24 -1 -> None | s 2341 p -3.6 turned 0.4 | s 2308 x 1436 y -623 th -87.7 h -87.6            | entrance: ahead -48 left 95 angle -15.5 t 92.1 basket 122 -20 z 37 up 0.80
+   probe 108 -1 -> None | s 2308 p -3.7 turned -0.1 | s 2360 x 1441 y -673 th -88.2 h -87.6          | entrance: ahead 4 left 83 angle -18.3 t 95.1 basket 121 -21 z 37 up 0.80
+   probe 4 1 -> None | s 2360 p -1.5 turned -0.6 | s 2315 x 1439 y -629 th -87.7 h -87.6             | entrance: ahead -36 left 95 angle -19.8 t 97.7 basket 125 -10 z 36 up 0.80
+   probe 102 1 -> None | s 2315 p -1.8 turned -0.1 | s 2366 x 1442 y -681 th -86.3 h -87.6           | entrance: ahead 16 left 79 angle -20.3 t 100.4 basket 128 13 z 39 up 0.78
+  94.4 s  no branch here (24)                                                                        | entrance: ahead 16 left 79 angle -20.3 t 100.4 basket 128 13 z 39 up 0.78
+  94.9 s  once more, slowly                                                                          | entrance: ahead -40 left 106 angle -25.4 t 100.9 basket 119 -26 z 37 up 0.79
+  95.8 s  STATE ERROR_RECOVERY                                                                       | entrance: ahead -7 left 90 angle -33.0 t 101.8 basket 123 -14 z 37 up 0.80
+  95.8 s  maze entrance not found                                                                    | entrance: ahead -7 left 90 angle -33.0 t 101.8 basket 123 -14 z 37 up 0.80
+  95.9 s  result: lost in the maze; left wheel lost 16.3 % by skidding; 13 ms per round              | 
+READY, battery 6.0 V, free memory 0. Press the user button.                                          | 
+STATE WAIT_FOR_START                                                                                 | 
+                                                                                                     | 

@@ -1,0 +1,26 @@
+WiFi: No module named 'network'
+Bluetooth: No module named 'bluetooth'
+READY, battery 5.7 V, free memory 0. Press the user button.
+run-code: the program waits for the user button; pressing it now
+   3.8 s  floor 0.804 0.802, tape 0.945 0.942
+  11.0 s  roadblock
+  16.1 s  no branch here
+  20.6 s  no branch here
+  25.1 s  no branch here
+  29.3 s  no branch here
+  33.2 s  no branch here
+  37.1 s  no branch here
+  41.0 s  maze branch to the left
+  43.2 s  in the maze
+  50.2 s  cell 1 0
+  58.0 s  cell 2 0
+  65.4 s  cell 3 0
+  73.1 s  cell 4 0
+  77.2 s  no way left: forgetting the map
+  85.7 s  cell 3 0
+  88.6 s  cell 2 0
+  91.3 s  cell 1 0
+  94.5 s  cell 0 0
+ 109.3 s  cell 0 1
+ 130.1 s  cell 0 0
+ 141.0 s  cell 1 0

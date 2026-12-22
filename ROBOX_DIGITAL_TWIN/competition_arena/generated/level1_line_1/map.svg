@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1650 -1760 3300 3410" width="900" height="930"><rect x="-1650" y="-1760" width="3300" height="3410" fill="white"/><text x="-1600" y="-1650" font-size="80" font-family="sans-serif">Level 1 practice line, field 1</text>
+<rect x="-1400.0" y="-9.5" width="2800.0" height="19.0" fill="rgb(10,10,10)" transform="translate(0.0 -0.0) rotate(-0.0)"/>
+<rect x="-50.0" y="-50.0" width="100.0" height="100.0" fill="rgb(10,10,10)" transform="translate(1400.0 -0.0) rotate(-0.0)"/>
+<rect x="-1595.0" y="-10.0" width="3190.0" height="20.0" fill="rgb(191,199,209)" stroke="black" stroke-width="3" transform="translate(1585.0 -0.0) rotate(-90.0)"/>
+<rect x="-1595.0" y="-10.0" width="3190.0" height="20.0" fill="rgb(191,199,209)" stroke="black" stroke-width="3" transform="translate(0.0 -1585.0) rotate(-180.0)"/>
+<rect x="-1595.0" y="-10.0" width="3190.0" height="20.0" fill="rgb(191,199,209)" stroke="black" stroke-width="3" transform="translate(-1585.0 -0.0) rotate(90.0)"/>
+<rect x="-1595.0" y="-10.0" width="3190.0" height="20.0" fill="rgb(191,199,209)" stroke="black" stroke-width="3" transform="translate(0.0 1585.0) rotate(-0.0)"/>
+<path d="M145 0 L-47 95 L-47 -95 Z" fill="royalblue" transform="translate(-1460 -0) rotate(-0)"/>
+</svg>

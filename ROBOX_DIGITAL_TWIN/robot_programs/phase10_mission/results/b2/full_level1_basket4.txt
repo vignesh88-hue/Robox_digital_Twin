@@ -1,0 +1,25 @@
+WiFi: No module named 'network'                                                                      | pick: ahead -1111 left -0 angle 0.0 t 3.7
+Bluetooth: No module named 'bluetooth'                                                               | pick: ahead -1111 left -0 angle 0.0 t 3.7
+READY, battery 6.2 V, free memory 0. Press the user button.                                          | pick: ahead -1111 left -0 angle 0.0 t 3.7
+run-code: the program waits for the user button; pressing it now                                     | pick: ahead -1111 left -0 angle 0.0 t 3.7
+   0.0 s  STATE SELF_TEST                                                                            | pick: ahead -1111 left -0 angle 0.0 t 6.2
+   3.8 s  floor 0.866 0.863, tape 0.940 0.937                                                        | pick: ahead -1112 left -6 angle 0.3 t 10.0
+   3.8 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -1112 left -6 angle 0.3 t 10.0
+   6.2 s  STATE PICKUP_STATION                                                                       | pick: ahead -783 left -2 angle 3.3 t 12.5
+  25.7 s  station: 270 deep, stop bar None, direction 2.3, 0.5 beside the line                       | pick: ahead -245 left -655 angle 2.8 t 31.9
+  25.7 s  stop bar not seen, but the tape ended                                                      | pick: ahead -245 left -655 angle 2.8 t 31.9
+  25.7 s  STATE BASKET_PICKUP                                                                        | pick: ahead -245 left -655 angle 2.8 t 31.9
+  32.4 s  STATE BASKET_CARRYING                                                                      | pick: ahead -637 left -28 angle -3.5 t 38.6
+  33.0 s  STATE GAP_DETECTION                                                                        | pick: ahead -602 left -32 angle -12.3 t 39.2
+  39.1 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -591 left -37 angle 16.9 t 45.3
+  39.1 s  corner left                                                                                | pick: ahead -591 left -37 angle 16.9 t 45.3
+  39.8 s  STATE GAP_DETECTION                                                                        | pick: ahead 3 left 559 angle -17.9 t 46.0
+  53.4 s  gap, obstacle 1439 mm ahead, going left                                                    | pick: ahead 528 left -14 angle -7.2 t 59.6
+  53.4 s  STATE GAP_NAVIGATION                                                                       | pick: ahead 528 left -14 angle -7.2 t 59.6
+  73.0 s  STATE ERROR_RECOVERY                                                                       | pick: ahead -282 left 1383 angle 36.7 t 79.3
+  97.2 s  gap, obstacle 1440 mm ahead, going left                                                    | pick: ahead 463 left -13 angle -8.4 t 103.4
+  97.2 s  STATE GAP_NAVIGATION                                                                       | pick: ahead 463 left -13 angle -8.4 t 103.4
+ 116.8 s  STATE ERROR_RECOVERY                                                                       | pick: ahead -210 left 1382 angle 37.2 t 123.0
+ 116.9 s  result: lost; left wheel lost 15.4 % by skidding; 13 ms per round                          | 
+READY, battery 6.2 V, free memory 0. Press the user button.                                          | 
+                                                                                                     | 

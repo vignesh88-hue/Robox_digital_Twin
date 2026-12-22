@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.20)
+project(robox_gazebo NONE)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY worlds models config launch DESTINATION share/${PROJECT_NAME})
+install(PROGRAMS scripts/drive_guard.py DESTINATION lib/${PROJECT_NAME})
+ament_package()

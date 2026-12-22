@@ -1,0 +1,74 @@
+{
+  "robot": "ROBOX 2026 - SparkFun XRP Controller (Beta) RP2040",
+  "firmware": "SPARKFUN_XRP_CONTROLLER_BETA-20260406-v1.28.0.uf2",
+  "xrplib_version": "26.10.1",
+  "geometry": {
+    "wheel_diameter_mm": 73.99,
+    "wheel_separation_mm": 149.98,
+    "robot_mass_g": null,
+    "ir_height_mm": null,
+    "ir_spacing_mm": null,
+    "ir_forward_offset_mm": null
+  },
+  "encoders": {
+    "left_flip_dir": true,
+    "right_flip_dir": false,
+    "counts_per_rev_newest": 736.11,
+    "counts_per_rev_history": [585.0, 580.5, 762.61, 736.11]
+  },
+  "motors": {
+    "battery_v_at_cal": 6.41,
+    "left_deadband": 0.1,
+    "right_deadband": 0.12
+  },
+  "imu": {
+    "chip": "LSM6DSO",
+    "gyro_z_bias_raw": -187.426,
+    "yaw_drift_5s_deg": -0.373,
+    "turn_right_sign": -1,
+    "gyro_z_scale": 0.9851
+  },
+  "ir": {
+    "left_white": 0.868,
+    "left_black": 0.938,
+    "right_white": 0.861,
+    "right_black": 0.937,
+    "left_threshold": 0.903,
+    "right_threshold": 0.899,
+    "black_is_higher": true
+  },
+  "ultrasonic": {
+    "offset_mm": -6.9,
+    "test_true_mm": 120.0,
+    "test_measured_avg_mm": 126.9,
+    "max_valid_mm": 2500.0
+  },
+  "servo": {
+    "pin_config": "SERVO_1 (GPIO16)",
+    "pin_note": "User also tested SERVO_2 (GPIO17) in Thonny screenshot",
+    "stow_deg": 90,
+    "pickup_deg": 45,
+    "carry_deg": 30,
+    "release_deg": 90
+  },
+  "line_follower_v2": {
+    "kp": 0.3,
+    "ki": 0.0,
+    "kd": 0.008,
+    "d_alpha": 0.35,
+    "ir_alpha": 0.5,
+    "out_lim": 0.4,
+    "base": 0.28,
+    "base_curve": 0.18,
+    "black_on": 0.6,
+    "black_off": 0.35,
+    "side_e": 0.35,
+    "side_mem_mm": 60.0,
+    "white_confirm": 3,
+    "pivot": 0.3,
+    "pivot_max_deg": 110,
+    "sweep_max_deg": 220,
+    "reacq_slow_ms": 200,
+    "loop_ms": 20
+  }
+}

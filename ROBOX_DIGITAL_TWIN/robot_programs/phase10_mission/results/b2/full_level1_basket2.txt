@@ -1,0 +1,24 @@
+WiFi: No module named 'network'                                                                      | pick: ahead -1111 left -0 angle 0.0 t 3.5
+Bluetooth: No module named 'bluetooth'                                                               | pick: ahead -1111 left -0 angle 0.0 t 3.5
+READY, battery 6.2 V, free memory 0. Press the user button.                                          | pick: ahead -1111 left -0 angle 0.0 t 3.5
+run-code: the program waits for the user button; pressing it now                                     | pick: ahead -1111 left -0 angle 0.0 t 3.5
+   0.0 s  STATE SELF_TEST                                                                            | pick: ahead -1111 left -0 angle 0.0 t 6.0
+   3.8 s  floor 0.866 0.863, tape 0.941 0.937                                                        | pick: ahead -1112 left -6 angle 0.9 t 9.9
+   3.8 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -1112 left -6 angle 0.9 t 9.9
+   6.8 s  STATE PICKUP_STATION                                                                       | pick: ahead -713 left -2 angle -0.5 t 12.8
+  20.7 s  no branch here (29)                                                                        | pick: ahead -725 left -14 angle -1.7 t 26.8
+  20.7 s  no station here                                                                            | pick: ahead -725 left -14 angle -1.7 t 26.8
+  20.7 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -725 left -14 angle -1.7 t 26.8
+  23.0 s  STATE PICKUP_STATION                                                                       | pick: ahead -431 left -2 angle -1.7 t 29.1
+  44.7 s  station: 269 deep, stop bar None, direction 2.2, 0.7 beside the line                       | pick: ahead -243 left -351 angle 2.3 t 50.8
+  44.7 s  stop bar not seen, but the tape ended                                                      | pick: ahead -243 left -351 angle 2.3 t 50.8
+  44.7 s  STATE BASKET_PICKUP                                                                        | pick: ahead -243 left -351 angle 2.3 t 50.8
+  51.5 s  STATE BASKET_CARRYING                                                                      | pick: ahead -334 left -30 angle -3.5 t 57.5
+  52.0 s  STATE GAP_DETECTION                                                                        | pick: ahead -298 left -34 angle -12.4 t 58.1
+  58.2 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -288 left -41 angle 18.6 t 64.2
+  58.2 s  corner left                                                                                | pick: ahead -288 left -41 angle 18.6 t 64.2
+  58.9 s  STATE GAP_DETECTION                                                                        | pick: ahead -0 left 258 angle -18.2 t 64.9
+  72.1 s  STATE LINE_FOLLOWING                                                                       | pick: ahead 227 left -11 angle -7.0 t 78.2
+  72.1 s  corner left                                                                                | pick: ahead 227 left -11 angle -7.0 t 78.2
+  74.9 s  STATE DROP_STATION                                                                         | pick: ahead 581 left -2 angle -1.1 t 81.0
+                                                                                                     | 

@@ -1,0 +1,74 @@
+ok   L2  600 finish             195.1 s cells  7/ 7 +40 delivered 2 5 
+ok   L2  601 finish             173.6 s cells  5/ 5 +40 delivered 0 3 {'maze_maze_y0_0@3': 41, 'maze_maze_y0_0@4': 50, 'maze_maze_y0_0@5': 37, 'wall_wall_0@5': 16, 'wall_wall_0@6': 16}
+ok   L2  602 finish             198.8 s cells  9/ 9 +40 delivered 2 1 {'wall_wall_3@5': 15, 'wall_wall_3@6': 9}
+ok   L2  603 finish             173.7 s cells  5/ 5 +40 delivered 2 1 {'wall_wall_0@5': 13, 'wall_wall_0@6': 10}
+ok   L2  604 finish             217.7 s cells  9/ 9 +40 delivered 1 6 
+ok   L2  605 finish             217.1 s cells  7/ 7 +40 delivered 2 5 {'wall_wall_0@5': 8}
+ok   L2  606 finish             218.3 s cells  7/ 7 +40 delivered 2 0 
+ok   L2  607 finish             187.8 s cells  9/ 9 +40 picked up 
+ok   L2  608 finish             213.0 s cells  9/ 9 +40 delivered 2 1 {'maze_maze_y0_0@2': 6, 'maze_maze_y0_0@3': 46, 'maze_maze_y0_0@4': 50, 'maze_maze_y0_0@5': 32, 'wall_wall_0@5': 15, 'wall_wall_0@6': 15}
+ok   L2  609 finish             198.6 s cells  9/ 9 +40 delivered 2 0 {'wall_wall_0@3': 40, 'wall_wall_0@4': 50, 'wall_wall_0@5': 36, 'wall_wall_3@5': 10, 'wall_wall_3@6': 8}
+ok   L2  610 finish             182.8 s cells  7/ 7 +40 delivered 0 4 {'wall_wall_3@5': 12, 'wall_wall_3@6': 13}
+ok   L2  611 finish             183.6 s cells  5/ 5 +40 delivered 0 5 
+ok   L2  612 finish             209.1 s cells  9/ 9 +40 delivered 1 2 
+ok   L2  613 finish             211.5 s cells  9/ 9 +40 delivered 2 0 
+ok   L2  614 finish             189.9 s cells  9/ 9 +40 delivered 2 -1 {'wall_wall_3@5': 10, 'wall_wall_3@6': 15}
+ok   L2  615 finish             204.4 s cells  7/ 7 +40 delivered 1 2 {'wall_wall_2@3': 42, 'wall_wall_2@4': 50, 'wall_wall_2@5': 34}
+ok   L2  616 finish             181.3 s cells  5/ 5 +40 delivered 2 4 
+ok   L2  617 finish             196.6 s cells  5/ 5 +40 delivered 2 2 {'wall_wall_2@3': 43, 'wall_wall_2@4': 50, 'wall_wall_2@5': 33}
+ok   L2  618 finish             191.7 s cells  7/ 7 +40 delivered -0 5 {'wall_wall_0@3': 40, 'wall_wall_0@4': 50, 'wall_wall_0@5': 36, 'wall_wall_3@5': 13, 'wall_wall_3@6': 12}
+ok   L2  619 finish             175.4 s cells  7/ 7 +40 delivered 0 -3 {'maze_maze_y0_0@2': 16, 'wall_wall_0@3': 42, 'wall_wall_0@4': 50, 'wall_wall_0@5': 39}
+ok   L2  620 finish             204.0 s cells  9/ 9 +40 delivered 2 1 {'maze_maze_y0_0@2': 7, 'maze_maze_y0_0@3': 44, 'maze_maze_y0_0@4': 50, 'maze_maze_y0_0@5': 36, 'wall_wall_0@5': 15, 'wall_wall_0@6': 13}
+ok   L2  621 finish             175.5 s cells  5/ 5 +40 delivered 2 5 {'wall_wall_0@3': 43, 'wall_wall_0@4': 50, 'wall_wall_0@5': 34, 'wall_wall_3@5': 12, 'wall_wall_3@6': 13}
+ok   L2  622 finish             184.5 s cells  7/ 7 +40 delivered 2 0 {'wall_wall_0@5': 15, 'wall_wall_0@6': 15}
+ok   L2  623 finish             224.7 s cells  7/ 7 +40 delivered 1 -1 {'maze_maze_y0_0@30': 1}
+ok   L3  600 finish             250.0 s cells 17/17 +40 delivered 1 5 {'maze_maze_x4_1@151': 2, 'maze_maze_y3_1@176': 8}
+ok   L3  601 finish             275.3 s cells 17/17 +40 delivered 0 2 {'maze_maze_x3_1@148': 12, 'maze_maze_x3_1@149': 1}
+ok   L3  602 finish             244.3 s cells 15/15 +40 delivered 0 4 
+ok   L3  603 finish             223.7 s cells 13/13 +40 delivered 1 2 {'maze_maze_y0_0@3': 41, 'maze_maze_y0_0@4': 50, 'maze_maze_y0_0@5': 34, 'wall_wall_0@5': 13, 'wall_wall_0@6': 10}
+ok   L3  604 finish             251.6 s cells 17/17 +40 delivered 2 0 {'wall_wall_0@3': 46, 'wall_wall_0@4': 50, 'wall_wall_0@5': 29}
+ok   L3  605 finish             228.1 s cells 15/15 +40 delivered 2 8 {'wall_wall_0@3': 38, 'wall_wall_0@4': 50, 'wall_wall_0@5': 37, 'maze_maze_y5_0@152': 23, 'maze_maze_y5_0@153': 6}
+ok   L3  606 finish             226.9 s cells 13/13 +40 delivered 0 6 {'wall_wall_2@3': 39, 'wall_wall_2@4': 50, 'wall_wall_2@5': 37}
+ok   L3  607 finish             249.6 s cells 13/13 +40 delivered 2 3 {'wall_wall_0@3': 42, 'wall_wall_0@4': 50, 'wall_wall_0@5': 32}
+ok   L3  608 finish             279.1 s cells 15/15 +40 delivered 2 6 {'wall_wall_2@5': 15, 'wall_wall_2@6': 15}
+ok   L3  609 finish             262.2 s cells 15/15 +40 delivered 1 2 {'wall_wall_3@3': 40, 'wall_wall_3@4': 50, 'wall_wall_3@5': 36, 'wall_wall_2@5': 10, 'wall_wall_2@6': 8}
+ok   L3  610 finish             273.7 s cells 15/15 +40 delivered 0 5 {'wall_wall_2@5': 12, 'wall_wall_2@6': 13}
+ok   L3  611 finish             251.7 s cells 17/17 +40 delivered 0 3 {'wall_wall_3@3': 44, 'wall_wall_3@4': 50, 'wall_wall_3@5': 32, 'wall_wall_0@5': 17, 'wall_wall_0@6': 12}
+ok   L3  612 finish             245.4 s cells 13/13 +40 delivered 1 0 {'maze_maze_y0_0@2': 12, 'wall_wall_0@3': 43, 'maze_maze_y0_0@3': 6, 'wall_wall_0@4': 50, 'wall_wall_0@5': 33}
+ok   L3  613 finish             256.8 s cells 17/15 +40 delivered 1 5 
+ok   L3  614 finish             227.5 s cells 13/13 +40 delivered 1 2 {'maze_maze_y0_0@2': 14, 'wall_wall_0@3': 41, 'maze_maze_y0_0@3': 2, 'wall_wall_0@4': 50, 'wall_wall_0@5': 34}
+ok   L3  615 finish             319.6 s cells 17/17 +40 picked up {'wall_wall_2@5': 18, 'wall_wall_2@6': 18}
+ok   L3  616 finish             255.2 s cells 13/13 +40 delivered -0 -2 {'wall_wall_2@3': 45, 'wall_wall_2@4': 50, 'wall_wall_2@5': 31}
+ok   L3  617 finish             248.6 s cells 15/15 +40 delivered 1 5 {'wall_wall_2@5': 13, 'wall_wall_2@6': 11}
+ok   L3  618 finish             294.2 s cells 17/17 +40 delivered 2 -0 
+ok   L3  619 finish             274.6 s cells 15/15 +40 delivered 2 7 {'wall_wall_3@5': 19, 'wall_wall_3@6': 18, 'maze_maze_x4_1@179': 12, 'maze_maze_x4_1@180': 11, 'maze_maze_y4_1@196': 32, 'maze_maze_y4_1@197': 16, 'maze_maze_y4_1@198': 6, 'maze_maze_y4_1@199': 15, 'maze_maze_y4_1@200': 50, 'maze_maze_y4_1@201': 19}
+ok   L3  620 finish             215.8 s cells 11/11 +40 delivered 1 0 {'wall_wall_3@3': 42, 'wall_wall_3@4': 50, 'wall_wall_3@5': 35, 'wall_wall_0@5': 15, 'wall_wall_0@6': 14, 'maze_maze_y1_0@137': 11}
+ok   L3  621 finish             239.3 s cells 13/13 +40 delivered 2 0 {'wall_wall_3@5': 12, 'wall_wall_3@6': 13, 'maze_maze_y4_1@171': 9, 'maze_maze_y4_1@172': 20}
+ok   L3  622 finish             258.1 s cells 15/15 +40 delivered 1 7 
+ok   L3  623 finish             288.0 s cells 19/17 +40 delivered 1 1 
+ok   L4  600 finish             286.4 s cells 11/11 +40 delivered 1 2 {'wall_wall_3@3': 42, 'wall_wall_3@4': 50, 'wall_wall_3@5': 33, 'wall_wall_0@5': 12, 'wall_wall_0@6': 7}
+ok   L4  601 finish             322.7 s cells 15/15 +40 delivered 1 -0 {'maze_maze_y0_0@3': 41, 'maze_maze_y0_0@4': 50, 'maze_maze_y0_0@5': 37, 'wall_wall_0@5': 16, 'wall_wall_0@6': 16, 'maze_maze_y0_0@168': 2}
+ok   L4  602 finish             276.8 s cells 13/13 +40 delivered 2 1 {'wall_wall_0@5': 15, 'wall_wall_0@6': 9, 'maze_maze_y3_0@205': 46, 'maze_maze_y3_0@206': 12}
+ok   L4  603 finish             291.6 s cells 17/15 +40 delivered 1 3 {'wall_wall_3@3': 40, 'wall_wall_3@4': 50, 'wall_wall_3@5': 33, 'maze_maze_x3_1@159': 4, 'maze_maze_x3_1@160': 19}
+ok   L4  604 finish             330.7 s cells 19/17 +40 delivered 2 5 {'wall_wall_2@3': 46, 'wall_wall_2@4': 50, 'wall_wall_2@5': 29, 'maze_maze_x0_1@105': 4, 'maze_maze_x0_1@106': 3, 'maze_maze_y5_0@185': 9}
+ok   L4  605 finish             282.2 s cells 13/13 +40 delivered -0 3 {'wall_wall_2@5': 8}
+ok   L4  606 finish             293.8 s cells 17/17 +40 delivered 0 -3 {'wall_wall_3@3': 39, 'wall_wall_3@4': 50, 'wall_wall_3@5': 37}
+ok   L4  607 finish             375.6 s cells 21/21 +40 delivered 1 -3 
+ok   L4  608 finish             338.7 s cells 17/15 +40 delivered -0 -3 {'wall_wall_2@5': 15, 'wall_wall_2@6': 15}
+ok   L4  609 finish             320.2 s cells 17/15 +40 delivered 1 0 {'wall_wall_3@3': 40, 'wall_wall_3@4': 50, 'wall_wall_3@5': 36, 'wall_wall_2@5': 10, 'wall_wall_2@6': 8}
+ok   L4  610 finish             322.3 s cells 17/15 +40 delivered -0 4 
+ok   L4  611 finish             308.7 s cells 15/15 +40 delivered 0 1 {'wall_wall_2@5': 17, 'wall_wall_2@6': 12, 'maze_maze_x1_4@113': 13, 'maze_maze_x1_4@114': 20}
+ok   L4  612 finish             291.5 s cells 11/11 +40 delivered 1 0 
+ok   L4  613 finish             291.9 s cells 13/13 +40 delivered 1 -2 {'wall_wall_3@5': 16, 'wall_wall_3@6': 12}
+ok   L4  614 finish             315.4 s cells 15/15 +40 delivered 2 -2 
+ok   L4  615 finish             290.0 s cells 11/11 +40 delivered 1 2 {'wall_wall_2@5': 18, 'wall_wall_2@6': 18}
+ok   L4  616 finish             301.4 s cells 13/13 +40 picked up 
+ok   L4  617 finish             289.0 s cells 15/15 +40 delivered 2 3 {'wall_wall_2@3': 43, 'wall_wall_2@4': 50, 'wall_wall_2@5': 33, 'maze_maze_x2_1@82': 3, 'maze_maze_x1_4@127': 20, 'maze_maze_x1_4@128': 12}
+ok   L4  618 finish             298.0 s cells 11/11 +40 delivered 2 0 {'wall_wall_3@3': 40, 'wall_wall_3@4': 50, 'wall_wall_3@5': 36, 'wall_wall_2@5': 13, 'wall_wall_2@6': 12}
+ok   L4  619 finish             266.7 s cells 11/11 +40 delivered 2 5 
+ok   L4  620 finish             318.6 s cells 15/11  delivered 0 1 {'wall_wall_3@3': 42, 'wall_wall_3@4': 50, 'wall_wall_3@5': 35, 'maze_maze_x2_3@102': 38, 'maze_maze_y4_2@108': 2}
+ok   L4  621 finish             330.9 s cells 21/17  picked up {'maze_maze_y4_0@276': 9}
+ok   L4  622 finish             300.3 s cells 13/13 +40 delivered 1 0 {'wall_wall_2@5': 15, 'wall_wall_2@6': 15, 'maze_maze_x2_1@136': 9, 'maze_maze_x2_1@141': 17, 'maze_maze_x2_1@142': 31}
+ok   L4  623 finish             307.8 s cells 15/15 +40 delivered 2 4 
+basket: Counter({'delivered': 68, 'picked up': 4})
+72 of 72 through, 52 touched something, 70 with at most 2 cells extra, 253 s on average

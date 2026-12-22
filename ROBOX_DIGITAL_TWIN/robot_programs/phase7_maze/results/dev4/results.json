@@ -1,0 +1,258 @@
+[
+ {
+  "program": "maze",
+  "level": 2,
+  "seed": 21,
+  "part": "M",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "gave up",
+  "cells": "5/6",
+  "gaps": "0/0",
+  "touched_wall": true,
+  "hits": [
+   [
+    67.0,
+    "maze_y5_0",
+    -0.552,
+    0.748,
+    129
+   ],
+   [
+    67.3,
+    "maze_y5_0",
+    -0.548,
+    0.74,
+    128
+   ],
+   [
+    67.7,
+    "maze_y5_0",
+    -0.548,
+    0.739,
+    127
+   ],
+   [
+    68.0,
+    "maze_y5_0",
+    -0.548,
+    0.738,
+    127
+   ],
+   [
+    68.4,
+    "maze_y5_0",
+    -0.549,
+    0.737,
+    126
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 102.7,
+  "roadblock_mm": null,
+  "entries": 7,
+  "shortest": 7,
+  "skid": null,
+  "used": "line_sensor.noise=0.002 line_sensor.floor_uneven=0.003 motor.gain_right=0.98 battery.used=0.05 wheel.diameter=58.79 wheel.track=149.98",
+  "world": "level2_21"
+ },
+ {
+  "program": "maze",
+  "level": 2,
+  "seed": 22,
+  "part": "M",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": true,
+  "said": "through",
+  "cells": "6/6",
+  "gaps": "0/0",
+  "touched_wall": false,
+  "hits": [],
+  "pushed_obstacle": false,
+  "seconds": 89.2,
+  "roadblock_mm": null,
+  "entries": 9,
+  "shortest": 9,
+  "skid": null,
+  "used": "line_sensor.noise=0.002 line_sensor.floor_uneven=0.003 motor.gain_right=0.98 battery.used=0.05 wheel.diameter=58.79 wheel.track=149.98",
+  "world": "level2_22"
+ },
+ {
+  "program": "maze",
+  "level": 3,
+  "seed": 21,
+  "part": "M",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "gave up",
+  "cells": "3/6",
+  "gaps": "0/0",
+  "touched_wall": true,
+  "hits": [
+   [
+    87.1,
+    "maze_x5_0",
+    1.096,
+    -0.406,
+    76
+   ],
+   [
+    87.5,
+    "maze_x5_0",
+    1.094,
+    -0.413,
+    75
+   ],
+   [
+    87.9,
+    "maze_x5_0",
+    1.093,
+    -0.414,
+    74
+   ],
+   [
+    88.3,
+    "maze_x5_0",
+    1.094,
+    -0.413,
+    75
+   ],
+   [
+    88.7,
+    "maze_x5_0",
+    1.094,
+    -0.412,
+    75
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 288.5,
+  "roadblock_mm": null,
+  "entries": 20,
+  "shortest": 17,
+  "skid": null,
+  "used": "line_sensor.white=0.7866 line_sensor.noise=0.003 line_sensor.floor_uneven=0.007 line_sensor.glare_share=0.05 line_sensor.glare_loss=0.3 motor.gain_right=0.9402 battery.used=0.2056 imu.gyro_drift_dps=0.02 wheel.diameter=58.79 wheel.track=149.98",
+  "world": "level3_21"
+ },
+ {
+  "program": "maze",
+  "level": 3,
+  "seed": 22,
+  "part": "M",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "through",
+  "cells": "6/6",
+  "gaps": "0/0",
+  "touched_wall": true,
+  "hits": [
+   [
+    34.9,
+    "maze_y1_0",
+    -0.004,
+    0.335,
+    -32
+   ],
+   [
+    35.3,
+    "maze_y1_0",
+    -0.007,
+    0.338,
+    -37
+   ],
+   [
+    42.4,
+    "maze_y1_0",
+    0.333,
+    0.324,
+    -26
+   ],
+   [
+    42.7,
+    "maze_y1_0",
+    0.332,
+    0.325,
+    -27
+   ],
+   [
+    43.1,
+    "maze_y1_0",
+    0.332,
+    0.325,
+    -27
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 162.0,
+  "roadblock_mm": null,
+  "entries": 17,
+  "shortest": 17,
+  "skid": null,
+  "used": "line_sensor.white=0.8003 line_sensor.noise=0.003 line_sensor.floor_uneven=0.007 line_sensor.glare_share=0.05 line_sensor.glare_loss=0.3 motor.gain_right=0.9779 battery.used=0.1781 imu.gyro_drift_dps=0.02 wheel.diameter=58.79 wheel.track=149.98",
+  "world": "level3_22"
+ },
+ {
+  "program": "maze",
+  "level": 4,
+  "seed": 21,
+  "part": "M",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "lost",
+  "cells": "1/6",
+  "gaps": "0/0",
+  "touched_wall": false,
+  "hits": [],
+  "pushed_obstacle": false,
+  "seconds": 19.4,
+  "roadblock_mm": null,
+  "entries": 0,
+  "shortest": 13,
+  "skid": 22.2,
+  "used": "line_sensor.white=0.8767 line_sensor.black=0.9238 line_sensor.noise=0.004 line_sensor.floor_uneven=0.01 line_sensor.glare_share=0.12 line_sensor.glare_loss=0.45 wheel.friction_left=0.3816 wheel.slip_left=0.9471 wheel.friction_right=0.7 motor.gain_right=0.9164 motor.ripple=0.05 battery.used=0.4086 imu.gyro_drift_dps=0.03 ultrasonic.dropout=0.04 ultrasonic.false_echo=0.01 ultrasonic.noise_cm=0.4 wheel.diameter=58.79 wheel.track=149.98",
+  "world": "level4_21"
+ },
+ {
+  "program": "maze",
+  "level": 4,
+  "seed": 22,
+  "part": "M",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "gave up",
+  "cells": "2/6",
+  "gaps": "0/0",
+  "touched_wall": true,
+  "hits": [
+   [
+    24.1,
+    "maze_x0_1",
+    -0.34,
+    0.755,
+    -54
+   ],
+   [
+    24.5,
+    "maze_x0_1",
+    -0.342,
+    0.757,
+    -47
+   ],
+   [
+    27.2,
+    "maze_x0_1",
+    -0.347,
+    0.772,
+    -45
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 51.2,
+  "roadblock_mm": null,
+  "entries": 0,
+  "shortest": 11,
+  "skid": null,
+  "used": "line_sensor.white=0.8678 line_sensor.black=0.9314 line_sensor.noise=0.004 line_sensor.floor_uneven=0.01 line_sensor.glare_share=0.12 line_sensor.glare_loss=0.45 wheel.friction_left=0.2973 wheel.slip_left=1.1815 wheel.friction_right=0.7 motor.gain_right=1.0229 motor.ripple=0.05 battery.used=0.5403 imu.gyro_drift_dps=0.03 ultrasonic.dropout=0.04 ultrasonic.false_echo=0.01 ultrasonic.noise_cm=0.4 wheel.diameter=58.79 wheel.track=149.98",
+  "world": "level4_22"
+ }
+]

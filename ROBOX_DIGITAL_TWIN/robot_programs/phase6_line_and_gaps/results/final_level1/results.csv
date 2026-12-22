@@ -1,0 +1,5 @@
+program,level,field,part,ok,said,cells,gaps,seconds,touched_wall,pushed_obstacle,roadblock_mm,skid,used
+robot,1,line 21,,True,finish,8/8,0/0,28.8,False,False,,7.4,line_sensor.noise=0.001 motor.gain_right=1.0 battery.used=0.0 wheel.diameter=58.79 wheel.track=149.98
+robot,1,corner 21,,True,finish,19/19,0/0,102.1,False,False,,14.1,line_sensor.noise=0.001 motor.gain_right=1.0 battery.used=0.0 wheel.diameter=58.79 wheel.track=149.98
+robot,1,junction 21,,True,finish,8/8,0/0,28.8,False,False,,7.3,line_sensor.noise=0.001 motor.gain_right=1.0 battery.used=0.0 wheel.diameter=58.79 wheel.track=149.98
+robot,1,gap 21,,True,finish,8/8,1/1,47.4,False,False,,12.0,line_sensor.noise=0.001 motor.gain_right=1.0 battery.used=0.0 wheel.diameter=58.79 wheel.track=149.98

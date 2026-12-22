@@ -1,0 +1,80 @@
+{
+  "time": "2026-12-21T09:00:50",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "opengl_renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+  "required_tests_passed": true,
+  "tests": [
+    {
+      "id": "ENV-01",
+      "name": "ROS 2 and Gazebo installed",
+      "required": true,
+      "logs": "/tmp/robox_env_lxunof1t",
+      "detail": "259 ROS packages found; Gazebo Sim 8.15.0 (Harmonic)",
+      "result": "PASS",
+      "seconds": 1.4
+    },
+    {
+      "id": "ENV-02",
+      "name": "ROS 2 publisher/subscriber",
+      "required": true,
+      "logs": "/tmp/robox_env_9g99tpj5",
+      "detail": "Python node received 3 messages from C++ node",
+      "result": "PASS",
+      "seconds": 5.3
+    },
+    {
+      "id": "ENV-03",
+      "name": "Gazebo physics server",
+      "required": true,
+      "logs": "/tmp/robox_env_aklty27f",
+      "detail": "2000 physics steps completed, exit code 0, 5.1 s including startup",
+      "result": "PASS",
+      "seconds": 5.1
+    },
+    {
+      "id": "ENV-04",
+      "name": "Gazebo window",
+      "required": true,
+      "logs": "/tmp/robox_env_alwsdhv5",
+      "detail": "window process started, offered GUI services and stayed up (picture must be checked by eye)",
+      "result": "PASS",
+      "seconds": 7.7
+    },
+    {
+      "id": "ENV-05",
+      "name": "RViz2 window",
+      "required": true,
+      "logs": "/tmp/robox_env_4xws_62p",
+      "detail": "started and stayed up; OpenGL 4.5 (GLSL 4.5)",
+      "result": "PASS",
+      "seconds": 4.5
+    },
+    {
+      "id": "ENV-06",
+      "name": "Gazebo to ROS 2 communication",
+      "required": true,
+      "logs": "/tmp/robox_env_holdezi9",
+      "detail": "simulation clock read from ROS 2 advanced from 0.00 s to 1.79 s",
+      "result": "PASS",
+      "seconds": 5.2
+    },
+    {
+      "id": "ENV-07",
+      "name": "Differential-drive example robot",
+      "required": true,
+      "logs": "/tmp/robox_env_ze59pkfi",
+      "detail": "stationary at rest, then drove 3.15 m forward on a ROS 2 command",
+      "result": "PASS",
+      "seconds": 14.7
+    },
+    {
+      "id": "ENV-08",
+      "name": "Rendered range sensor (extra)",
+      "required": false,
+      "logs": "/tmp/robox_env_djidqfx8",
+      "detail": "rendered range sensor returned 7453 finite distances (the simulated ultrasonic will rely on this)",
+      "result": "PASS",
+      "seconds": 5.3
+    }
+  ]
+}

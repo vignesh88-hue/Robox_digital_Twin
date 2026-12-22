@@ -1,0 +1,122 @@
+[
+ {
+  "program": "full",
+  "level": 3,
+  "seed": 604,
+  "robot": "BASKET=1",
+  "part": "W",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "finish",
+  "cells": "24/24",
+  "gaps": "2/2",
+  "touched_wall": true,
+  "hits": [
+   [
+    53.5,
+    "wall_3",
+    1.423,
+    -0.009,
+    5
+   ],
+   [
+    53.8,
+    "wall_3",
+    1.419,
+    -0.01,
+    8
+   ],
+   [
+    54.5,
+    "wall_3",
+    1.419,
+    -0.01,
+    -9
+   ],
+   [
+    54.9,
+    "wall_3",
+    1.417,
+    -0.01,
+    -10
+   ],
+   [
+    55.3,
+    "wall_3",
+    1.417,
+    -0.01,
+    -10
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 424.8,
+  "pace": 0.99,
+  "basket": "picked up, still on the arm, FELL OVER",
+  "roadblock_mm": null,
+  "entries": 21,
+  "shortest": 17,
+  "skid": 40.2,
+  "used": "line_sensor.white=0.8291 line_sensor.noise=0.003 line_sensor.floor_uneven=0.007 line_sensor.glare_share=0.05 line_sensor.glare_loss=0.3 motor.gain_right=0.9713 battery.used=0.3303 imu.gyro_drift_dps=0.02 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1",
+  "world": "level3_604"
+ },
+ {
+  "program": "full",
+  "level": 3,
+  "seed": 605,
+  "robot": "BASKET=1",
+  "part": "W",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "finish",
+  "cells": "22/22",
+  "gaps": "2/2",
+  "touched_wall": true,
+  "hits": [
+   [
+    115.7,
+    "maze_y1_0",
+    0.683,
+    0.009,
+    -120
+   ],
+   [
+    116.1,
+    "maze_y1_0",
+    0.683,
+    0.009,
+    -124
+   ],
+   [
+    116.5,
+    "maze_y1_0",
+    0.684,
+    0.01,
+    -124
+   ],
+   [
+    116.9,
+    "maze_y1_0",
+    0.684,
+    0.011,
+    -124
+   ],
+   [
+    117.3,
+    "maze_y1_0",
+    0.684,
+    0.011,
+    -124
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 287.2,
+  "pace": 0.97,
+  "basket": "delivered fully (-2, 12 mm from the middle)",
+  "roadblock_mm": null,
+  "entries": 15,
+  "shortest": 15,
+  "skid": 20.2,
+  "used": "line_sensor.white=0.8123 line_sensor.noise=0.003 line_sensor.floor_uneven=0.007 line_sensor.glare_share=0.05 line_sensor.glare_loss=0.3 motor.gain_right=0.9575 battery.used=0.3474 imu.gyro_drift_dps=0.02 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1",
+  "world": "level3_605"
+ }
+]

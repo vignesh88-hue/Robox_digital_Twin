@@ -1,0 +1,19 @@
+WiFi: No module named 'network'
+Bluetooth: No module named 'bluetooth'
+READY, battery 6.0 V, free memory 0. Press the user button.
+run-code: the program waits for the user button; pressing it now
+   3.8 s  floor 0.866 0.863, tape 0.941 0.938
+  11.4 s  roadblock
+  16.2 s  no branch here
+  21.2 s  no branch here
+  25.9 s  no branch here
+  30.4 s  no branch here
+  35.0 s  no branch here
+  38.5 s  no branch here
+  42.3 s  no branch here
+  46.8 s  no branch here
+  51.8 s  no branch here
+  56.9 s  no branch here
+  58.7 s  maze entrance not found
+  58.8 s  result: lost in the maze; left wheel lost 22.9 % by skidding; 13 ms per round
+READY, battery 6.0 V, free memory 0. Press the user button.

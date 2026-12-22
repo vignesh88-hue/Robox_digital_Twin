@@ -1,0 +1,23 @@
+WiFi: No module named 'network'
+Bluetooth: No module named 'bluetooth'
+READY, battery 5.3 V, free memory 0. Press the user button.
+run-code: the program waits for the user button; pressing it now
+   4.4 s  floor 0.878 0.874, tape 0.929 0.927
+   9.8 s  roadblock; branches []
+  15.2 s  maze branch to the left
+  18.1 s  in the maze
+  29.9 s  cell 1 0
+  41.0 s  cell 2 0
+  47.0 s  cell 2 1
+  49.5 s  cell 2 2
+  55.7 s  cell 1 2
+  68.3 s  cell 1 1
+  75.0 s  cell 0 1
+  81.9 s  cell 0 2
+  85.6 s  cell 0 3
+  91.7 s  cell 1 3
+  98.2 s  cell 1 4
+ 106.4 s  cell 0 4
+ 106.4 s  maze solved: 13 cells, 88 s
+ 112.2 s  corner left
+ 112.2 s  on the line behind the maze

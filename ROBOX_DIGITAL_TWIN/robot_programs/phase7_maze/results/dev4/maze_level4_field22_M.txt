@@ -1,0 +1,8 @@
+WiFi: No module named 'network'                                                                      | entrance: ahead -300 left -0 angle 0.0 t 3.5
+Bluetooth: No module named 'bluetooth'                                                               | entrance: ahead -300 left -0 angle 0.0 t 3.5
+READY, battery 5.1 V, free memory 0. Press the user button.                                          | entrance: ahead -300 left -0 angle 0.0 t 3.5
+run-code: the program waits for the user button; pressing it now                                     | entrance: ahead -300 left -0 angle 0.0 t 3.5
+   4.4 s  floor 0.864 0.861, tape 0.903 0.929                                                        | entrance: ahead -303 left -12 angle 4.6 t 10.4
+  11.9 s  roadblock; branches [-405, -99, -9]                                                        | cell 0 1: ahead -2 left -336 angle -1.5 t 17.9
+  29.7 s  no branch here (21)                                                                        | entrance: ahead 320 left -13 angle 0.1 t 35.7
+                                                                                                     | 

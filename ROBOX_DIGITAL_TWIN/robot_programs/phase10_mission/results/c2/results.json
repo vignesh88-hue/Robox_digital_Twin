@@ -1,0 +1,26 @@
+[
+ {
+  "program": "full",
+  "level": 2,
+  "seed": 602,
+  "robot": "BASKET=1",
+  "part": "W",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "finish",
+  "cells": "19/19",
+  "gaps": "2/2",
+  "touched_wall": false,
+  "hits": [],
+  "pushed_obstacle": false,
+  "seconds": 257.1,
+  "pace": 0.7,
+  "basket": "pushed 14 mm",
+  "roadblock_mm": null,
+  "entries": 9,
+  "shortest": 9,
+  "skid": 16.8,
+  "used": "line_sensor.noise=0.002 line_sensor.floor_uneven=0.003 motor.gain_right=0.98 battery.used=0.05 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1",
+  "world": "level2_602"
+ }
+]

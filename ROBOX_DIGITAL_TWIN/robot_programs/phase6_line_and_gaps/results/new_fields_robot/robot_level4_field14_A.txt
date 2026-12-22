@@ -1,0 +1,17 @@
+WiFi: No module named 'network'
+Bluetooth: No module named 'bluetooth'
+READY, battery 5.2 V. Press the user button.
+run-code: the program waits for the user button; pressing it now
+   3.7 s  floor 0.876 0.872, tape 0.938 0.936
+  13.5 s  corner right
+  22.6 s  corner right
+referee: start of gap 1 reached after 28.8 s
+  41.0 s  gap, obstacle 248 mm ahead, going right
+  53.3 s  on the line again
+  66.9 s  corner right
+  68.8 s  the line goes on here
+  81.7 s  corner left
+  92.7 s  corner left
+  99.7 s  corner right
+ 109.9 s  corner left
+ 116.7 s  corner right

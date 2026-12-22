@@ -1,0 +1,206 @@
+[
+ {
+  "id": "MOT-99",
+  "name": "Rest of the 'motors' checks",
+  "status": "NOT RUN",
+  "detail": "SimulationStopped: the simulation stopped or is paused"
+ },
+ {
+  "id": "BAT-99",
+  "name": "Rest of the 'low-battery' checks",
+  "status": "NOT RUN",
+  "detail": "SimulationStopped: the simulation stopped or is paused"
+ },
+ {
+  "id": "IMU-99",
+  "name": "Rest of the 'imu' checks",
+  "status": "NOT RUN",
+  "detail": "SimulationStopped: the simulation stopped or is paused"
+ },
+ {
+  "id": "SON-99",
+  "name": "Rest of the 'ultrasonic' checks",
+  "status": "NOT RUN",
+  "detail": "SimulationStopped: the simulation stopped or is paused"
+ },
+ {
+  "id": "LIN-01",
+  "name": "White floor",
+  "status": "PASS",
+  "detail": "left 0.10, right 0.08: white, white"
+ },
+ {
+  "id": "LIN-02",
+  "name": "Line under the left sensor",
+  "status": "PASS",
+  "detail": "left 0.84, right 0.07: black, white"
+ },
+ {
+  "id": "LIN-03",
+  "name": "Line under the right sensor",
+  "status": "PASS",
+  "detail": "left 0.12, right 0.84: white, black"
+ },
+ {
+  "id": "LIN-04",
+  "name": "Robot centred: line between the sensors",
+  "status": "PASS",
+  "detail": "left 0.18, right 0.16: white, white"
+ },
+ {
+  "id": "LIN-05",
+  "name": "T-junction, branch to the left",
+  "status": "PASS",
+  "detail": "left 0.86, right 0.15: black, white"
+ },
+ {
+  "id": "LIN-06",
+  "name": "Stop bar",
+  "status": "PASS",
+  "detail": "left 0.86, right 0.84: black, black"
+ },
+ {
+  "id": "LIN-07",
+  "name": "Double bar, first bar",
+  "status": "PASS",
+  "detail": "left 0.85, right 0.83: black, black"
+ },
+ {
+  "id": "LIN-08",
+  "name": "Double bar, white gap",
+  "status": "PASS",
+  "detail": "left 0.19, right 0.17: white, white"
+ },
+ {
+  "id": "LIN-09",
+  "name": "Double bar, second bar",
+  "status": "PASS",
+  "detail": "left 0.85, right 0.83: black, black"
+ },
+ {
+  "id": "LIN-10",
+  "name": "90 deg corner to the left",
+  "status": "PASS",
+  "detail": "left 0.86, right 0.15: black, white"
+ },
+ {
+  "id": "LIN-11",
+  "name": "After the end of the line",
+  "status": "PASS",
+  "detail": "left 0.12, right 0.07: white, white"
+ },
+ {
+  "id": "LIN-12",
+  "name": "Finish marker",
+  "status": "PASS",
+  "detail": "left 0.85, right 0.83: black, black"
+ },
+ {
+  "id": "LIN-13",
+  "name": "Sideways over the line: dark for about the tape width, grey at its edges",
+  "status": "PASS",
+  "detail": "left sensor dark from -18 to -3 mm; 1 half-dark readings"
+ },
+ {
+  "id": "LIN-14",
+  "name": "Readings flicker a little (noise)",
+  "status": "PASS",
+  "detail": "spread 0.0083"
+ },
+ {
+  "id": "LIN-15",
+  "name": "Driving over them at 20 cm/s: one stop bar, then two close bars",
+  "status": "PASS",
+  "detail": "both sensors black at x = -50.9, -3.6, 1.5 cm (tape: -51.0, -3.4, 1.5)"
+ },
+ {
+  "id": "SRV-01",
+  "name": "The five named positions are reached",
+  "status": "PASS",
+  "detail": "pickup 160\u2192158.7, lift 135\u2192136.8, carry 120\u2192121.7, release 165\u2192163.7, stowed 0\u21921.2 deg"
+ },
+ {
+  "id": "SRV-02",
+  "name": "The servo needs time to move",
+  "status": "PASS",
+  "detail": "0 to 170 deg in 0.34 s"
+ },
+ {
+  "id": "SRV-03",
+  "name": "The arm stops at the end of its range",
+  "status": "PASS",
+  "detail": "asked 200, reached 178.8 deg"
+ },
+ {
+  "id": "SRV-04",
+  "name": "An impossible angle is refused",
+  "status": "PASS",
+  "detail": "300 deg refused"
+ },
+ {
+  "id": "SRV-05",
+  "name": "Released servo: the arm stays about where it is (gear friction, an estimate)",
+  "status": "PASS",
+  "detail": "91.5 deg, 1 s after release 91.5 deg"
+ },
+ {
+  "id": "SRV-06",
+  "name": "It works again after a release",
+  "status": "PASS",
+  "detail": "1.2 deg"
+ },
+ {
+  "id": "BRD-01",
+  "name": "The LED switches on and off",
+  "status": "PASS",
+  "detail": "messages: [True, False]"
+ },
+ {
+  "id": "ROS-01",
+  "name": "All sensor topics carry data",
+  "status": "PASS",
+  "detail": "9 topics"
+ },
+ {
+  "id": "ROS-02",
+  "name": "The IMU topic runs at a useful rate",
+  "status": "PASS",
+  "detail": "208 messages per simulated second"
+ },
+ {
+  "id": "BRD-02",
+  "name": "The user button can be pressed and let go from ROS",
+  "status": "PASS",
+  "detail": "before False, press seen True, release seen True"
+ },
+ {
+  "id": "ROS-03",
+  "name": "/cmd_vel 0.20 m/s drives through the realistic motors",
+  "status": "FAIL",
+  "detail": "0.043 m/s"
+ },
+ {
+  "id": "ROS-04",
+  "name": "The robot stops when commands stop coming",
+  "status": "PASS",
+  "detail": "0.00 cm/s"
+ },
+ {
+  "id": "ROS-05",
+  "name": "/cmd_vel 1.0 rad/s turns to the left at that rate",
+  "status": "FAIL",
+  "detail": "0.361 rad/s"
+ },
+ {
+  "id": "ROS-06",
+  "name": "/motor_effort drives the motors directly",
+  "status": "FAIL",
+  "detail": "moved 0 cm in 1 s at 0.4"
+ },
+ {
+  "id": "RST-99",
+  "name": "Rest of the 'reset' checks",
+  "status": "NOT RUN",
+  "detail": "TimeoutError: the simulator did not answer in time"
+ }
+]

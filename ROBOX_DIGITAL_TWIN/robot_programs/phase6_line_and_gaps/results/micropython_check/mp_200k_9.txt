@@ -1,0 +1,20 @@
+WiFi: no module named 'network'
+Bluetooth: no module named 'bluetooth'
+READY, battery 6.0 V, free memory 119200. Press the user button.
+memory in use before the run: 84384 bytes
+   2.5 s  floor 0.865 0.865, tape 0.935 0.935
+  11.1 s  corner left
+stopped with the button
+READY, battery 6.0 V, free memory 118624. Press the user button.
+memory in use before the run: 84896 bytes
+   2.5 s  floor 0.865 0.865, tape 0.935 0.935
+  11.1 s  corner left
+  23.4 s  gap, obstacle 199 mm ahead, going left
+  34.3 s  on the line again
+  40.6 s  result: blocked; left wheel lost 0.4 % by skidding; 11 ms per round
+results ['stopped', 'blocked'], robot front 148 mm from the roadblock, LED on for 2000 ms, wireless parts loaded: none, motors off: True
+MICROPYTHON CHECK PASSED
+
+real	0m1.557s
+user	0m1.233s
+sys	0m0.008s

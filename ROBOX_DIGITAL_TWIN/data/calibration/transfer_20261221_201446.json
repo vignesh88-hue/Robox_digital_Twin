@@ -1,0 +1,193 @@
+{
+ "rows": [
+  [
+   "wheel: mm per wheel turn",
+   null,
+   188.49555921538757,
+   184.7,
+   null,
+   "",
+   "NOT MEASURED"
+  ],
+  [
+   "gyro: true turn / gyro reading",
+   0.9851138353765324,
+   1.0,
+   0.9851,
+   0.9851,
+   "-0.0149",
+   "DIFFERS: simulate with the real value; the simulation adds a random 1.5 % on top; the robot program uses GYRO_SCALE"
+  ],
+  [
+   "wheel track, ruler",
+   149.98,
+   155.0,
+   149.98,
+   149.98,
+   "-5.02 mm",
+   "DIFFERS: simulate with the real value"
+  ],
+  [
+   "gyro drift at rest",
+   0.075,
+   0.02,
+   null,
+   null,
+   "+0.055 deg/s",
+   "the program learns the drift while standing; above 0.3 deg/s it does not trust it"
+  ],
+  [
+   "sonar: reads too far by",
+   6.900000000000006,
+   6.8999999999999995,
+   6.9,
+   6.9,
+   "+6.22e-15 mm",
+   "matches; 1 distances, spread 0.0 mm"
+  ],
+  [
+   "line sensor on the floor",
+   0.8645,
+   0.8645,
+   null,
+   null,
+   "+0",
+   "matches"
+  ],
+  [
+   "line sensor on the tape",
+   0.9375,
+   0.9375,
+   null,
+   null,
+   "+0",
+   "matches; the program learns floor and tape at the start; contrast 0.073"
+  ],
+  [
+   "motor dead band left",
+   0.1,
+   0.12,
+   0.1,
+   0.1,
+   "-0.02",
+   "matches"
+  ],
+  [
+   "motor dead band right",
+   0.12,
+   0.125,
+   0.12,
+   0.12,
+   "-0.005",
+   "matches"
+  ],
+  [
+   "ruler: sensor_ahead_mm",
+   null,
+   70.5,
+   70.0,
+   null,
+   "",
+   "NOT MEASURED"
+  ],
+  [
+   "ruler: sensors_apart_mm",
+   null,
+   22.0,
+   22.0,
+   null,
+   "",
+   "NOT MEASURED"
+  ],
+  [
+   "ruler: sonar_ahead_mm",
+   null,
+   114.5,
+   115.0,
+   null,
+   "",
+   "NOT MEASURED"
+  ],
+  [
+   "ruler: corner_mm",
+   null,
+   174.04462071549352,
+   174.0,
+   null,
+   "",
+   "NOT MEASURED"
+  ],
+  [
+   "ruler: hook_behind_mm",
+   null,
+   null,
+   106.5,
+   null,
+   "",
+   "NOT MEASURED"
+  ],
+  [
+   "servo angle stow (arm_test.py)",
+   null,
+   null,
+   120.0,
+   null,
+   "",
+   "NOT MEASURED; the simulated arm uses its own model angles"
+  ],
+  [
+   "servo angle pick (arm_test.py)",
+   null,
+   null,
+   165.0,
+   null,
+   "",
+   "NOT MEASURED; the simulated arm uses its own model angles"
+  ],
+  [
+   "servo angle carry (arm_test.py)",
+   null,
+   null,
+   120.0,
+   null,
+   "",
+   "NOT MEASURED; the simulated arm uses its own model angles"
+  ],
+  [
+   "servo angle release (arm_test.py)",
+   null,
+   null,
+   165.0,
+   null,
+   "",
+   "NOT MEASURED; the simulated arm uses its own model angles"
+  ],
+  [
+   "battery at the start",
+   6.41,
+   6.3,
+   null,
+   null,
+   "+0.11 V",
+   "below 5.5 V everything is slower: charge"
+  ]
+ ],
+ "robot": {
+  "GYRO_SCALE": 0.9851,
+  "WHEEL_TRACK": 149.98,
+  "SONAR_OFFSET": 6.9,
+  "DEADBAND_L": 0.1,
+  "DEADBAND_R": 0.12
+ },
+ "gazebo": {
+  "wheel.track": 149.98,
+  "ultrasonic.offset_cm": 0.69,
+  "line_sensor.white": 0.8645,
+  "line_sensor.black": 0.9375,
+  "motor.friction_effort": 0.11
+ },
+ "fast": {
+  "yaw": 1.0151,
+  "track": 149.98
+ }
+}

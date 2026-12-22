@@ -1,0 +1,48 @@
+WiFi: No module named 'network'                                                                      | pick: ahead -1111 left -0 angle 0.0 t 3.7
+Bluetooth: No module named 'bluetooth'                                                               | pick: ahead -1111 left -0 angle 0.0 t 3.7
+READY, battery 6.2 V, free memory 0. Press the user button.                                          | pick: ahead -1111 left -0 angle 0.0 t 3.7
+run-code: the program waits for the user button; pressing it now                                     | pick: ahead -1111 left -0 angle 0.0 t 3.7
+   0.0 s  STATE SELF_TEST                                                                            | pick: ahead -1110 left 0 angle 0.1 t 6.2
+   3.8 s  floor 0.866 0.863, tape 0.941 0.937                                                        | pick: ahead -1112 left -6 angle 0.4 t 9.9
+   3.8 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -1112 left -6 angle 0.4 t 9.9
+   6.2 s  STATE PICKUP_STATION                                                                       | pick: ahead -788 left -2 angle 3.4 t 12.4
+   probe 88 1 -> None | s 321 p 2.1 turned 3.4 | s 358 x 359 y -3 th 1.8 h 0.2                       | pick: ahead -751 left -4 angle 1.1 t 14.5
+   probe 51 -1 -> None | s 358 p -2.1 turned 1.6 | s 354 x 354 y -6 th -1.3 h 0.2                    | pick: ahead -756 left -6 angle -1.7 t 16.3
+   probe 7 1 -> None | s 354 p -8.4 turned -1.5 | s 310 x 311 y -7 th 1.2 h 0.2                      | pick: ahead -796 left -8 angle 0.3 t 18.6
+   probe 51 -1 -> None | s 310 p -7.3 turned 1.0 | s 306 x 306 y -10 th -1.4 h 0.2                   | pick: ahead -802 left -11 angle -1.9 t 20.4
+   probe 77 1 -> None | s 306 p -13.4 turned -1.6 | s 332 x 333 y -12 th 1.7 h 0.2                   | pick: ahead -774 left -13 angle 0.9 t 22.6
+   probe 103 1 -> None | s 332 p -12.2 turned 1.5 | s 384 x 386 y -14 th 1.7 h 0.2                   | pick: ahead -721 left -16 angle 0.9 t 25.1
+   probe -1 -1 -> None | s 384 p -14.4 turned 1.5 | s 328 x 328 y -16 th -1.3 h 0.2                  | pick: ahead -777 left -18 angle -1.6 t 27.6
+   probe 107 -1 -> None | s 328 p -20.2 turned -1.5 | s 379 x 378 y -19 th -1.2 h 0.2                | pick: ahead -727 left -20 angle -1.6 t 30.1
+  24.0 s  no branch here (29)                                                                        | pick: ahead -727 left -20 angle -1.6 t 30.1
+  24.0 s  no station here                                                                            | pick: ahead -727 left -20 angle -1.6 t 30.1
+  24.0 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -727 left -20 angle -1.6 t 30.1
+referee: pick branch reached after 30.4 s                                                            | pick: ahead -199 left -2 angle -0.3 t 33.9
+  28.8 s  STATE PICKUP_STATION                                                                       | pick: ahead -21 left -0 angle -3.2 t 35.0
+   probe 27 -1 -> None | s 1084 p -1.8 turned -3.1 | s 1056 x 1052 y 8 th -1.0 h 0.7                 | pick: ahead -49 left -2 angle -1.9 t 37.4
+   probe 55 1 -> 42 | s 1056 p -1.8 turned -1.6 | s 1060 x 1058 y 6 th 2.3 h 0.7                     | pick: ahead -43 left -4 angle 1.1 t 39.2
+  39.4 s  station: 257 deep, stop bar 249, direction 1.2, 0.1 beside the line                        | pick: ahead -246 left -7 angle 2.1 t 45.5
+  39.4 s  STATE BASKET_PICKUP                                                                        | pick: ahead -246 left -7 angle 2.1 t 45.5
+  46.7 s  STATE BASKET_CARRYING                                                                      | pick: ahead 12 left -14 angle -2.3 t 52.9
+  51.1 s  STATE DROP_STATION                                                                         | drop: ahead -408 left -1 angle -1.6 t 57.3
+   probe 57 -1 -> None | s 1746 p -1.0 turned -1.6 | s 1748 x 1742 y 48 th 2.1 h 2.7                 | drop: ahead -408 left -4 angle -0.2 t 59.6
+   probe 56 1 -> None | s 1748 p -2.7 turned -0.5 | s 1754 x 1750 y 46 th 2.3 h 2.7                  | drop: ahead -400 left -6 angle -0.2 t 61.3
+   probe 23 -1 -> None | s 1754 p -5.2 turned -0.4 | s 1721 x 1715 y 42 th 2.0 h 2.7                 | drop: ahead -434 left -9 angle -0.1 t 63.6
+   probe 108 -1 -> None | s 1721 p -8.4 turned -0.7 | s 1773 x 1766 y 41 th 1.7 h 2.7                | drop: ahead -384 left -12 angle -0.8 t 66.1
+   probe 4 1 -> None | s 1773 p -11.2 turned -1.0 | s 1728 x 1722 y 37 th 2.9 h 2.7                  | drop: ahead -427 left -14 angle 0.5 t 68.6
+   probe 101 1 -> None | s 1728 p -12.3 turned 0.2 | s 1781 x 1776 y 37 th 2.6 h 2.7                 | drop: ahead -372 left -17 angle 0.2 t 71.1
+  64.9 s  no branch here (22)                                                                        | drop: ahead -372 left -17 angle 0.2 t 71.1
+  64.9 s  no station here                                                                            | drop: ahead -372 left -17 angle 0.2 t 71.1
+  64.9 s  STATE BASKET_CARRYING                                                                      | drop: ahead -372 left -17 angle 0.2 t 71.1
+referee: drop branch reached after 69.1 s                                                            | drop: ahead -194 left -3 angle 2.9 t 72.7
+  67.2 s  STATE DROP_STATION                                                                         | drop: ahead -88 left -2 angle -2.8 t 73.3
+   probe 91 -1 -> None | s 2064 p -2.8 turned -2.8 | s 2098 x 2090 y 60 th 1.8 h 2.3                 | drop: ahead -57 left -7 angle -0.4 t 75.4
+   probe 57 1 -> 49 | s 2098 p -5.0 turned -0.5 | s 2105 x 2099 y 58 th 2.2 h 2.3                    | drop: ahead -49 left -10 angle 0.1 t 77.4
+  78.6 s  station: 259 deep, stop bar 250, direction 0.9, 0.3 beside the line                        | drop: ahead -248 left -12 angle 3.2 t 84.8
+  78.6 s  STATE BASKET_DELIVERY                                                                      | drop: ahead -248 left -12 angle 3.2 t 84.8
+  85.9 s  STATE LINE_FOLLOWING                                                                       | drop: ahead 18 left -13 angle -0.8 t 92.1
+referee: finish reached after 92.0 s                                                                 | drop: ahead 507 left -2 angle -3.1 t 95.6
+  90.7 s  result: finish; left wheel lost 19.4 % by skidding; 13 ms per round                        | 
+  90.7 s  STATE MISSION_COMPLETE                                                                     | 
+READY, battery 6.2 V, free memory 0. Press the user button.                                          | 
+                                                                                                     | 

@@ -1,0 +1,52 @@
+WiFi: No module named 'network'                                                                      | pick: ahead -1111 left -0 angle 0.0 t 3.7
+Bluetooth: No module named 'bluetooth'                                                               | pick: ahead -1111 left -0 angle 0.0 t 3.7
+READY, battery 6.2 V, free memory 0. Press the user button.                                          | pick: ahead -1111 left -0 angle 0.0 t 3.7
+run-code: the program waits for the user button; pressing it now                                     | pick: ahead -1111 left -0 angle 0.0 t 3.7
+   0.0 s  STATE SELF_TEST                                                                            | pick: ahead -1111 left -0 angle 0.0 t 6.2
+   3.8 s  floor 0.866 0.863, tape 0.940 0.937                                                        | pick: ahead -1112 left -6 angle 0.5 t 10.0
+   3.8 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -1112 left -6 angle 0.5 t 10.0
+   6.6 s  STATE PICKUP_STATION                                                                       | pick: ahead -727 left -2 angle 3.3 t 12.8
+   6.6 s  branch? side 1, 13 from the grid, sideways -3.7                                            | pick: ahead -727 left -2 angle 3.3 t 12.8
+   probe 28 1 -> None | s 381 p 1.1 turned 3.3 | s 359 x 360 y 0 th 1.6 h 0.2                        | pick: ahead -747 left -1 angle 1.0 t 15.6
+   probe 50 -1 -> None | s 359 p 0.2 turned 1.4 | s 353 x 353 y -3 th -1.1 h 0.2                     | pick: ahead -754 left -4 angle -1.6 t 17.3
+   probe 30 1 -> None | s 353 p -5.7 turned -1.3 | s 333 x 334 y -4 th 1.7 h 0.2                     | pick: ahead -772 left -5 angle 1.0 t 19.8
+   probe 102 1 -> None | s 333 p -4.1 turned 1.5 | s 384 x 386 y 1 th 1.7 h 0.2                      | pick: ahead -719 left -1 angle 0.8 t 22.6
+   probe -1 -1 -> None | s 384 p 0.3 turned 1.5 | s 328 x 329 y 1 th -1.4 h 0.2                      | pick: ahead -775 left -1 angle -1.8 t 25.3
+   probe 107 -1 -> None | s 328 p -3.2 turned -1.5 | s 380 x 379 y 1 th -1.3 h 0.2                   | pick: ahead -724 left -0 angle -1.6 t 27.9
+  21.7 s  no branch here (29)                                                                        | pick: ahead -724 left -0 angle -1.6 t 27.9
+  21.7 s  no station here                                                                            | pick: ahead -724 left -0 angle -1.6 t 27.9
+  21.7 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -724 left -0 angle -1.6 t 27.9
+  24.6 s  STATE PICKUP_STATION                                                                       | pick: ahead -347 left -2 angle -1.6 t 30.7
+  24.6 s  branch? side -1, 37 from the grid, sideways 3.4                                            | pick: ahead -347 left -2 angle -1.6 t 30.7
+   probe 4 -1 -> None | s 756 p -1.5 turned -1.6 | s 704 x 702 y 3 th -1.0 h 0.5                     | pick: ahead -398 left -2 angle -1.4 t 33.4
+   probe 55 1 -> None | s 704 p -1.9 turned -1.6 | s 709 x 708 y 1 th 2.0 h 0.5                      | pick: ahead -391 left -4 angle 1.1 t 35.1
+   probe 87 -1 -> None | s 709 p -0.7 turned 1.4 | s 741 x 738 y 2 th -1.0 h 0.5                     | pick: ahead -361 left -4 angle -1.7 t 37.7
+   probe 55 1 -> None | s 741 p -3.8 turned -1.6 | s 745 x 744 y -0 th 2.0 h 0.5                     | pick: ahead -355 left -6 angle 0.8 t 39.4
+   probe -12 -1 -> None | s 745 p -2.4 turned 1.5 | s 678 x 676 y 2 th -1.0 h 0.5                    | pick: ahead -420 left -3 angle -1.9 t 42.3
+   probe 107 -1 -> None | s 678 p -2.8 turned -1.5 | s 731 x 727 y 3 th -1.0 h 0.5                   | pick: ahead -369 left -4 angle -2.3 t 44.8
+   probe 3 1 -> None | s 731 p -2.5 turned -1.5 | s 683 x 680 y 3 th 1.7 h 0.5                       | pick: ahead -413 left -3 angle -0.1 t 47.2
+   probe 103 1 -> None | s 683 p 0.8 turned 1.2 | s 735 x 734 y 3 th 1.7 h 0.5                       | pick: ahead -359 left -4 angle -0.5 t 49.7
+  43.5 s  no branch here (24)                                                                        | pick: ahead -359 left -4 angle -0.5 t 49.7
+  43.5 s  no station here                                                                            | pick: ahead -359 left -4 angle -0.5 t 49.7
+  43.5 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -359 left -4 angle -0.5 t 49.7
+referee: pick branch reached after 47.6 s                                                            | pick: ahead -196 left -3 angle 2.7 t 51.2 basket -179 -356 z -0 up 1.00
+  46.0 s  STATE PICKUP_STATION                                                                       | pick: ahead -37 left -3 angle 4.1 t 52.1 basket -12 -349 z -0 up 1.00
+  46.0 s  branch? side -1, -13 from the grid, sideways -7.9                                          | pick: ahead -37 left -3 angle 4.1 t 52.1 basket -12 -349 z -0 up 1.00
+   probe 54 -1 -> None | s 1056 p 2.2 turned 4.6 | s 1054 x 1052 y 16 th 0.8 h 2.4                   | pick: ahead -38 left -5 angle -2.1 t 54.1 basket -51 -343 z -0 up 1.00
+   probe 56 1 -> None | s 1054 p -6.7 turned -1.6 | s 1058 x 1057 y 14 th 3.8 h 2.4                  | pick: ahead -32 left -7 angle 0.1 t 55.8 basket -32 -343 z -0 up 1.00
+   probe 26 -1 -> 60 | s 1058 p -5.6 turned 1.4 | s 1029 x 1026 y 12 th 1.0 h 2.4                    | pick: ahead -61 left -7 angle -2.9 t 58.4 basket -78 -339 z -0 up 1.00
+  58.9 s  station: 246 deep, stop bar 240, direction 2.3, 5.1 beside the line                        | pick: ahead -244 left 8 angle -1.8 t 65.1 basket 119 -10 z -0 up 1.00
+  58.9 s  STATE BASKET_PICKUP                                                                        | pick: ahead -244 left 8 angle -1.8 t 65.1 basket 119 -10 z -0 up 1.00
+  65.3 s  STATE BASKET_CARRYING                                                                      | pick: ahead 32 left -3 angle -0.8 t 71.5 basket 28 -361 z -0 up 1.00
+referee: drop branch reached after 73.5 s                                                            | drop: ahead -197 left -2 angle -1.6 t 77.1
+  71.7 s  STATE DROP_STATION                                                                         | drop: ahead -65 left -1 angle -1.8 t 77.9
+  71.7 s  branch? side -1, -27 from the grid, sideways 2.4                                           | drop: ahead -65 left -1 angle -1.8 t 77.9
+   probe 69 -1 -> 54 | s 2064 p -0.3 turned -1.4 | s 2077 x 2077 y 89 th 2.9 h 4.6                   | drop: ahead -56 left -5 angle -1.8 t 80.1
+  80.3 s  station: 252 deep, stop bar 243, direction 3.1, 3.2 beside the line                        | drop: ahead -247 left 3 angle 0.7 t 86.5
+  80.3 s  STATE BASKET_DELIVERY                                                                      | drop: ahead -247 left 3 angle 0.7 t 86.5
+  87.4 s  STATE LINE_FOLLOWING                                                                       | drop: ahead 25 left 2 angle 0.6 t 93.6
+referee: finish reached after 93.5 s                                                                 | drop: ahead 503 left -2 angle 2.5 t 97.0
+  92.2 s  result: finish; left wheel lost 18.1 % by skidding; 13 ms per round                        | 
+  92.2 s  STATE MISSION_COMPLETE                                                                     | 
+READY, battery 6.2 V, free memory 0. Press the user button.                                          | 
+                                                                                                     | 

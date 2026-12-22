@@ -1,0 +1,62 @@
+[
+ {
+  "id": "MOT-01",
+  "name": "Small efforts do not move the robot (dead band)",
+  "status": "PASS",
+  "detail": "0.05: 0.1 cm/s, 0.10: 0.4 cm/s, 0.25: 7.9 cm/s, 0.50: 28.5 cm/s, 0.75: 51.8 cm/s, 1.00: 72.2 cm/s"
+ },
+ {
+  "id": "MOT-02",
+  "name": "More effort gives more speed",
+  "status": "PASS",
+  "detail": "0.05: 0.1 cm/s, 0.10: 0.4 cm/s, 0.25: 7.9 cm/s, 0.50: 28.5 cm/s, 0.75: 51.8 cm/s, 1.00: 72.2 cm/s"
+ },
+ {
+  "id": "MOT-03",
+  "name": "Full speed is below the motor's free speed",
+  "status": "PASS",
+  "detail": "72.2 cm/s; the free wheel would do 75.4 cm/s"
+ },
+ {
+  "id": "BAT-01",
+  "name": "Battery voltage drops when the motors start",
+  "status": "FAIL",
+  "detail": "6.24 V at rest, 6.05 V at speed, 6.05 V while starting"
+ },
+ {
+  "id": "MOT-04",
+  "name": "Speed builds up gradually",
+  "status": "PASS",
+  "detail": "63 % of 73 cm/s after about 0.15 s; first 0.05 s: 12 cm/s"
+ },
+ {
+  "id": "MOT-05",
+  "name": "Stopping from full speed takes some distance, then it stands still",
+  "status": "PASS",
+  "detail": "rolled on 6.8 cm"
+ },
+ {
+  "id": "MOT-06",
+  "name": "Equal efforts do not drive straight (right motor is set 4 % weaker)",
+  "status": "PASS",
+  "detail": "turned -1.4 deg in 51 cm (minus = to the right)"
+ },
+ {
+  "id": "ENC-01",
+  "name": "straight(100 cm): encoders and true distance agree",
+  "status": "FAIL",
+  "detail": "true 100.3 cm, encoders 430.0 cm, turned -0.0 deg"
+ },
+ {
+  "id": "MOT-07",
+  "name": "Speed control holds 60 rpm on both wheels",
+  "status": "PASS",
+  "detail": "left 57.4 \u00b1 6.6, right 56.2 \u00b1 7.3 rpm"
+ },
+ {
+  "id": "ENC-02",
+  "name": "Against a wall the wheels slip: encoders count, the robot stays",
+  "status": "PASS",
+  "detail": "wheels rolled 49.0 cm, robot moved 0.00 cm, battery 5.57 V"
+ }
+]

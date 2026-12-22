@@ -1,0 +1,144 @@
+STATE POWER_ON                                                                                       | entrance: ahead -300 left -0 angle 0.0 t 3.5
+WiFi: No module named 'network'                                                                      | entrance: ahead -300 left -0 angle 0.0 t 3.5
+Bluetooth: No module named 'bluetooth'                                                               | entrance: ahead -300 left -0 angle 0.0 t 3.5
+READY, battery 4.9 V, free memory 0. Press the user button.                                          | entrance: ahead -300 left -0 angle 0.0 t 3.5
+STATE WAIT_FOR_START                                                                                 | entrance: ahead -300 left -0 angle 0.0 t 3.5
+run-code: the program waits for the user button; pressing it now                                     | entrance: ahead -300 left -0 angle 0.0 t 3.5
+   0.0 s  STATE SELF_TEST                                                                            | entrance: ahead -300 left -0 angle 0.0 t 6.0
+   rest: creep 0.01 th -32.8                                                                         | entrance: ahead -306 left -4 angle -32.1 t 9.3
+   4.0 s  floor 0.878 0.875, tape 0.935 0.932                                                        | entrance: ahead -302 left -9 angle 1.5 t 10.0
+   4.0 s  STATE LINE_FOLLOWING                                                                       | entrance: ahead -302 left -9 angle 1.5 t 10.0
+  12.1 s  STATE ROADBLOCK_DETECTION                                                                  | cell 0 2: ahead 109 left -352 angle -1.0 t 18.2
+  12.1 s  STATE ROADBLOCK_CONFIRMATION                                                               | cell 0 2: ahead 109 left -352 angle -1.0 t 18.2
+  14.5 s  roadblock; branches []                                                                     | cell 0 2: ahead 32 left -336 angle -1.4 t 20.5
+  16.0 s  STATE RETURN_TO_MAZE                                                                       | cell 0 2: ahead 32 left -336 angle -1.4 t 22.0
+  22.5 s  once more, slowly                                                                          | entrance: ahead -295 left 13 angle 0.5 t 28.5
+  30.4 s  STATE ROADBLOCK_DETECTION                                                                  | cell 0 2: ahead 100 left -352 angle 1.4 t 36.4
+  30.4 s  STATE ROADBLOCK_CONFIRMATION                                                               | cell 0 2: ahead 100 left -352 angle 1.4 t 36.4
+  32.6 s  roadblock; branches [-926]                                                                 | cell 0 2: ahead 28 left -339 angle -1.9 t 38.6
+   probe -547 -1 -> None | s 640 p 0.8 turned -3.8 | s 36 x 37 y 23 th -0.9 h 0.1                    | entrance: ahead -235 left 43 angle -3.9 t 53.7
+   probe 57 1 -> None | s 36 p -4.6 turned -1.0 | s 41 x 43 y 21 th 1.4 h 0.1                        | entrance: ahead -229 left 41 angle -2.6 t 56.1
+   probe 25 -1 -> 53 | s 41 p -3.2 turned 1.3 | s 9 x 9 y 21 th -0.6 h 0.1                           | entrance: ahead -261 left 42 angle -5.3 t 58.7
+   rest: creep 0.12 th -2.3                                                                          | entrance: ahead -204 left 38 angle -7.3 t 60.1
+  55.3 s  maze branch to the right                                                                   | entrance: ahead -35 left -210 angle -2.7 t 61.3
+  55.9 s  STATE MAZE_ENTRANCE                                                                        | entrance: ahead 0 left -214 angle -12.5 t 61.9
+   travel (0,)None: ahead -13 left 1 angle -1.7                                                      | entrance: ahead 187 left -223 angle -5.5 t 63.7
+  57.7 s  in the maze                                                                                | entrance: ahead 187 left -223 angle -5.5 t 63.7
+  57.7 s  STATE MAZE_MAPPING                                                                         | entrance: ahead 187 left -223 angle -5.5 t 63.7
+   look ()1: ahead -14 left 1 angle -1.3                                                             | entrance: ahead 187 left -223 angle -5.1 t 64.1
+   quarter (1,)None: ahead -28 left 29 angle -1.0                                                    | entrance: ahead -248 left -172 angle -7.2 t 67.4
+   look ()1: ahead -29 left 29 angle 0.0                                                             | entrance: ahead -249 left -172 angle -6.1 t 67.8
+   travel (1,)None: ahead -12 left 2 angle -1.7                                                      | pick: ahead -237 left 110 angle -8.3 t 70.6
+  64.6 s  cell 0 1                                                                                   | pick: ahead -237 left 110 angle -8.3 t 70.6
+   rest: creep 0.23 th -0.9                                                                          | pick: ahead -237 left 110 angle -7.9 t 71.1
+   look ()1: ahead -13 left 2 angle -1.0                                                             | pick: ahead -237 left 110 angle -7.9 t 71.5
+   travel (1,)None: ahead -14 left 4 angle -1.6                                                      | pick: ahead 109 left 69 angle -8.5 t 74.2 basket 46 -431 z -0 up 1.00
+  68.2 s  cell 0 2                                                                                   | pick: ahead 109 left 69 angle -8.5 t 74.2 basket 46 -431 z -0 up 1.00
+   look ()1: ahead -15 left 4 angle -0.7                                                             | pick: ahead 109 left 69 angle -7.5 t 74.6 basket 53 -430 z -0 up 1.00
+   travel (1,)None: ahead -14 left 3 angle -1.8                                                      | pick: ahead 458 left 24 angle -9.0 t 77.4
+  71.4 s  cell 0 3                                                                                   | pick: ahead 458 left 24 angle -9.0 t 77.4
+   rest: creep 0.26 th -1.3                                                                          | pick: ahead 457 left 24 angle -8.7 t 77.9
+   look ()2: ahead -40 left 3 angle -4.1                                                             | pick: ahead 457 left 24 angle -8.7 t 78.3
+   quarter (2,)None: ahead -28 left 50 angle -0.3                                                    | pick: ahead -4 left -446 angle -6.8 t 81.6
+   look ()1: ahead -29 left 50 angle 0.3                                                             | pick: ahead -5 left -446 angle -6.5 t 82.0
+   quarter (1,)None: ahead -42 left -26 angle 0.8                                                    | pick: ahead 453 left -4 angle -4.7 t 83.3
+   quarter (0,)None: ahead -8 left -33 angle 0.8                                                     | pick: ahead -29 left 465 angle -3.6 t 87.7
+   rest: creep 0.33 th -86.9                                                                         | pick: ahead -28 left 465 angle -4.0 t 88.1
+   look ()1: ahead -7 left -33 angle 0.4                                                             | pick: ahead -28 left 465 angle -3.4 t 88.6
+   travel (0,)None: ahead -14 left 2 angle -1.8                                                      | pick: ahead 317 left 473 angle -6.4 t 91.2
+  85.2 s  cell 1 3                                                                                   | pick: ahead 317 left 473 angle -6.4 t 91.2
+   look ()2: ahead -40 left 2 angle -0.0                                                             | pick: ahead 317 left 473 angle -6.1 t 91.6
+   quarter (1,)None: ahead -25 left 52 angle -1.1                                                    | pick: ahead 449 left -304 angle -8.7 t 94.8
+   rest: creep 0.34 th 1.2                                                                           | pick: ahead 448 left -304 angle -7.9 t 95.5
+   look ()2: ahead -52 left 52 angle -1.1                                                            | pick: ahead 448 left -304 angle -7.9 t 95.9
+   quarter (0,)None: ahead -45 left -49 angle 1.6                                                    | pick: ahead 310 left 448 angle -4.0 t 97.2
+   quarter (3,)None: ahead -8 left -32 angle 0.5                                                     | pick: ahead -504 left 329 angle -3.8 t 102.7
+   rest: creep 0.34 th -177.6                                                                        | pick: ahead -504 left 329 angle -4.1 t 103.2
+   look ()1: ahead -7 left -32 angle 0.2                                                             | pick: ahead -503 left 329 angle -3.9 t 103.6
+   travel (3,)None: ahead -54 left 0 angle 0.8                                                       | pick: ahead -195 left 338 angle -4.5 t 105.6 basket -194 28 z -0 up 1.00
+  99.5 s  cell 1 2                                                                                   | pick: ahead -195 left 338 angle -4.5 t 105.6 basket -194 28 z -0 up 1.00
+   look ()2: ahead -49 left 0 angle -3.2                                                             | pick: ahead -191 left 337 angle -7.9 t 106.8 basket -188 38 z -0 up 1.00
+   quarter (0,)None: ahead -25 left 86 angle -1.2                                                    | pick: ahead 317 left 228 angle -8.2 t 113.5 basket -66 -227 z -0 up 1.00
+   rest: creep 0.44 th -88.1                                                                         | pick: ahead 316 left 228 angle -7.7 t 114.1 basket -65 -228 z -0 up 1.00
+   look ()2: ahead -37 left 86 angle -1.2                                                            | pick: ahead 317 left 228 angle -7.6 t 114.5 basket -64 -228 z -0 up 1.00
+   quarter (1,)None: ahead 77 left 31 angle -1.0                                                     | pick: ahead 219 left -323 angle -9.7 t 115.8 basket 218 -64 z -0 up 1.00
+   quarter (2,)None: ahead -22 left 6 angle -1.1                                                     | pick: ahead -360 left -138 angle -12.9 t 121.9 basket 25 169 z -0 up 1.00
+   rest: creep 0.56 th 93.0                                                                          | pick: ahead -361 left -138 angle -12.1 t 122.5 basket 22 169 z -0 up 1.00
+   look ()1: ahead -23 left 6 angle -0.1                                                             | pick: ahead -361 left -138 angle -11.9 t 122.9 basket 21 169 z -0 up 1.00
+   travel (2,)None: ahead -14 left 4 angle -1.8                                                      | pick: ahead -11 left -215 angle -13.9 t 125.7 basket 386 159 z -0 up 1.00
+ 119.7 s  cell 0 2                                                                                   | pick: ahead -11 left -215 angle -13.9 t 125.7 basket 386 159 z -0 up 1.00
+   look ()1: ahead -15 left 4 angle -1.5                                                             | pick: ahead -11 left -215 angle -13.7 t 126.1 basket 384 161 z -0 up 1.00
+   quarter (3,)None: ahead -4 left 13 angle -1.3                                                     | pick: ahead -221 left 9 angle -15.8 t 127.6 basket -152 394 z -0 up 1.00
+referee: pick branch reached after 124.4 s                                                           | pick: ahead -193 left 2 angle -14.4 t 127.9 basket -133 390 z -0 up 1.00
+   travel (3,)None: ahead -14 left 4 angle -1.5                                                      | pick: ahead 105 left -84 angle -15.5 t 130.3 basket 185 395 z -0 up 1.00
+ 124.2 s  cell 0 1                                                                                   | pick: ahead 105 left -84 angle -15.5 t 130.3 basket 185 395 z -0 up 1.00
+   rest: creep 0.55 th 182.5                                                                         | pick: ahead 105 left -84 angle -14.9 t 130.9 basket 180 397 z -0 up 1.00
+   quarter (0,)None: ahead -27 left 21 angle -1.2                                                    | pick: ahead -111 left -94 angle -17.2 t 134.1
+   look ()1: ahead -28 left 21 angle -0.4                                                            | pick: ahead -112 left -93 angle -16.7 t 134.5
+   travel (0,)None: ahead -14 left 2 angle -1.6                                                      | pick: ahead 232 left -215 angle -17.8 t 137.2 basket -53 208 z -0 up 1.00
+ 131.2 s  cell 1 1                                                                                   | pick: ahead 232 left -215 angle -17.8 t 137.2 basket -53 208 z -0 up 1.00
+   rest: creep 0.62 th 272.6                                                                         | pick: ahead 232 left -214 angle -17.1 t 137.9 basket -56 208 z -0 up 1.00
+   look ()2: ahead -15 left 2 angle -0.5                                                             | pick: ahead 232 left -214 angle -17.1 t 139.1 basket -56 208 z -0 up 1.00
+   quarter (3,)None: ahead -8 left -35 angle 1.5                                                     | pick: ahead 201 left 213 angle -13.0 t 141.1 basket 194 92 z -0 up 1.00
+   look ()1: ahead -7 left -35 angle 1.1                                                             | pick: ahead 201 left 213 angle -13.4 t 141.5 basket 195 91 z -0 up 1.00
+   travel (3,)None: ahead -13 left 2 angle -1.9                                                      | entrance: ahead 194 left 511 angle -16.6 t 143.8
+ 137.8 s  cell 1 0                                                                                   | entrance: ahead 194 left 511 angle -16.6 t 143.8
+   look ()2: ahead -10 left 2 angle -4.2                                                             | entrance: ahead 197 left 510 angle -18.7 t 145.0
+   quarter (0,)None: ahead -26 left 32 angle -1.0                                                    | entrance: ahead 491 left -171 angle -17.7 t 148.4
+   rest: creep 0.63 th 272.9                                                                         | entrance: ahead 490 left -171 angle -17.1 t 149.0
+   look ()1: ahead -27 left 32 angle -0.2                                                            | entrance: ahead 490 left -171 angle -17.0 t 149.4
+   travel (0,)None: ahead -137 left 6 angle 0.7                                                      | pick: ahead 361 left -616 angle -16.2 t 151.0
+ 145.0 s  cell 2 0                                                                                   | pick: ahead 361 left -616 angle -16.2 t 151.0
+   look ()2: ahead -137 left 6 angle 1.1                                                             | pick: ahead 360 left -616 angle -15.9 t 152.3
+   quarter (1,)None: ahead -21 left 152 angle -0.9                                                   | pick: ahead -636 left -332 angle -20.5 t 161.9
+   rest: creep 0.73 th 363.0                                                                         | pick: ahead -636 left -332 angle -20.1 t 162.4
+   look ()1: ahead -22 left 152 angle -0.1                                                           | pick: ahead -636 left -332 angle -20.0 t 162.8
+   travel (1,)None: ahead -40 left 175 angle 16.1                                                    | pick: ahead -314 left -422 angle -3.4 t 172.8 basket -276 92 z -0 up 1.00
+ 166.8 s  cell 2 1                                                                                   | pick: ahead -314 left -422 angle -3.4 t 172.8 basket -276 92 z -0 up 1.00
+   rest: creep 0.65 th 379.2                                                                         | pick: ahead -314 left -422 angle -3.4 t 173.2 basket -276 92 z -0 up 1.00
+   look ()1: ahead -40 left 175 angle 16.0                                                           | pick: ahead -314 left -422 angle -3.4 t 173.6 basket -276 92 z -0 up 1.00
+   travel (1,)None: ahead -41 left 289 angle 17.7                                                    | pick: ahead 54 left -429 angle -0.4 t 183.6 basket -198 84 z -0 up 1.00
+ 177.5 s  cell 2 2                                                                                   | pick: ahead 54 left -429 angle -0.4 t 183.6 basket -198 84 z -0 up 1.00
+   rest: creep 0.56 th 380.8                                                                         | pick: ahead 54 left -429 angle -0.4 t 183.9 basket -198 84 z -0 up 1.00
+   look ()1: ahead -41 left 289 angle 17.6                                                           | pick: ahead 54 left -429 angle -0.4 t 184.3 basket -198 84 z -0 up 1.00
+   travel (1,)None: ahead -43 left 401 angle 18.8                                                    | pick: ahead 424 left -429 angle -0.2 t 194.4 basket -199 83 z -0 up 1.00
+ 188.3 s  cell 2 3                                                                                   | pick: ahead 424 left -429 angle -0.2 t 194.4 basket -199 83 z -0 up 1.00
+   rest: creep 0.58 th 381.9                                                                         | pick: ahead 424 left -429 angle -0.2 t 194.7 basket -199 83 z -0 up 1.00
+   look ()2: ahead -73 left 401 angle 14.8                                                           | pick: ahead 423 left -429 angle -0.2 t 195.2 basket -199 83 z -0 up 1.00
+   quarter (0,)None: ahead -394 left -97 angle 104.7                                                 | pick: ahead 409 left -429 angle -0.2 t 199.1 basket -213 83 z -0 up 1.00
+   look ()2: ahead -394 left -97 angle 104.8                                                         | pick: ahead 409 left -429 angle -0.2 t 200.3 basket -213 83 z -0 up 1.00
+   quarter (3,)None: ahead 122 left -388 angle -165.2                                                | pick: ahead 395 left -429 angle -0.3 t 204.3 basket -227 84 z -0 up 1.00
+   rest: creep 0.58 th 382.0                                                                         | pick: ahead 395 left -429 angle -0.3 t 204.7 basket -227 84 z -0 up 1.00
+   travel (3,)None: ahead -15 left -582 angle 1.7                                                    | pick: ahead -243 left 175 angle -15.2 t 208.7 basket 343 -200 z -0 up 1.00
+ 202.7 s  cell 2 2                                                                                   | pick: ahead -243 left 175 angle -15.2 t 208.7 basket 343 -200 z -0 up 1.00
+   quarter (0,)None: ahead -589 left 13 angle -1.5                                                   | pick: ahead 168 left 242 angle -19.4 t 210.1 basket 218 331 z -0 up 1.00
+   look ()1: ahead -590 left 13 angle -0.9                                                           | pick: ahead 168 left 242 angle -18.7 t 210.5 basket 214 334 z -0 up 1.00
+   travel (0,)None: ahead -697 left 18 angle 11.9                                                    | pick: ahead 371 left 171 angle -6.4 t 220.5
+ 214.5 s  cell 3 2                                                                                   | pick: ahead 371 left 171 angle -6.4 t 220.5
+   rest: creep 0.52 th 649.0                                                                         | pick: ahead 371 left 171 angle -6.4 t 220.8
+   look ()2: ahead -696 left 18 angle 11.7                                                           | pick: ahead 371 left 171 angle -6.7 t 222.1
+   quarter (1,)None: ahead -7 left 731 angle -1.4                                                    | pick: ahead 158 left -296 angle -20.8 t 235.6
+   rest: creep 0.51 th 726.4                                                                         | pick: ahead 158 left -296 angle -20.1 t 236.1
+   look ()1: ahead -8 left 731 angle -0.7                                                            | pick: ahead 158 left -296 angle -20.1 t 236.5
+   travel (1,)None: ahead -35 left 716 angle 13.1                                                    | pick: ahead 459 left -416 angle -6.4 t 246.5 basket -129 360 z -0 up 1.00
+ 240.5 s  cell 3 3                                                                                   | pick: ahead 459 left -416 angle -6.4 t 246.5 basket -129 360 z -0 up 1.00
+   rest: creep 0.50 th 740.2                                                                         | pick: ahead 459 left -416 angle -6.4 t 246.8 basket -129 360 z -0 up 1.00
+   look ()2: ahead -40 left 716 angle 12.5                                                           | pick: ahead 459 left -416 angle -6.4 t 247.2 basket -129 360 z -0 up 1.00
+   quarter (0,)None: ahead -710 left -70 angle 100.1                                                 | pick: ahead 438 left -411 angle -8.4 t 251.3 basket -138 363 z -0 up 1.00
+   look ()2: ahead -710 left -70 angle 99.9                                                          | pick: ahead 438 left -411 angle -8.4 t 252.5 basket -138 363 z -0 up 1.00
+   quarter (3,)None: ahead 98 left -705 angle -173.0                                                 | pick: ahead 420 left -407 angle -10.8 t 256.4 basket -141 367 z -0 up 1.00
+   rest: creep 0.40 th 734.6                                                                         | pick: ahead 420 left -407 angle -10.8 t 256.8 basket -141 367 z -0 up 1.00
+   travel (3,)None: ahead -17 left -858 angle 1.8                                                    | pick: ahead -237 left 180 angle -18.2 t 260.8 basket 337 -224 z -0 up 1.00
+ 254.7 s  cell 3 2                                                                                   | pick: ahead -237 left 180 angle -18.2 t 260.8 basket 337 -224 z -0 up 1.00
+   look ()1: ahead -17 left -858 angle 1.7                                                           | pick: ahead -236 left 179 angle -17.9 t 261.2 basket 339 -222 z -0 up 1.00
+   travel (3,)None: ahead -15 left -763 angle 1.8                                                    | pick: ahead 126 left 146 angle -18.9 t 264.0
+ 258.0 s  cell 3 1                                                                                   | pick: ahead 126 left 146 angle -18.9 t 264.0
+   rest: creep 0.46 th 909.3                                                                         | pick: ahead 127 left 146 angle -19.0 t 264.5
+   look ()1: ahead -16 left -763 angle 1.6                                                           | pick: ahead 127 left 146 angle -18.5 t 264.9
+   quarter (0,)None: ahead -772 left 12 angle -1.6                                                   | pick: ahead 138 left -128 angle -23.1 t 266.3
+   look ()1: ahead -772 left 12 angle -1.0                                                           | pick: ahead 139 left -128 angle -22.2 t 266.8
+   travel (0,)None: ahead -845 left 18 angle 15.2                                                    | pick: ahead 370 left -227 angle -7.2 t 276.7
+ 270.7 s  cell 4 1                                                                                   | pick: ahead 370 left -227 angle -7.2 t 276.7
+   rest: creep 0.48 th 1012.9                                                                        | pick: ahead 370 left -227 angle -7.2 t 277.1
+   look ()2: ahead -845 left 18 angle 15.2                                                           | pick: ahead 370 left -227 angle -7.4 t 278.3
+                                                                                                     | 

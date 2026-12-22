@@ -1,0 +1,10 @@
+WiFi: No module named 'network'                                                                      | entrance: ahead -300 left -0 angle 0.0 t 3.5
+Bluetooth: No module named 'bluetooth'                                                               | entrance: ahead -300 left -0 angle 0.0 t 3.6
+READY, battery 5.3 V, free memory 0. Press the user button.                                          | entrance: ahead -300 left -0 angle 0.0 t 3.6
+run-code: the program waits for the user button; pressing it now                                     | entrance: ahead -300 left -0 angle 0.0 t 3.6
+   4.4 s  floor 0.877 0.874, tape 0.928 0.928                                                        | entrance: ahead -302 left -7 angle 1.0 t 10.4
+   9.7 s  roadblock; branches []                                                                     | entrance: ahead -48 left 7 angle -2.0 t 15.7
+  12.8 s  maze entrance not found                                                                    | entrance: ahead -298 left 22 angle -0.7 t 18.9
+  12.9 s  result: lost in the maze; left wheel lost 22.2 % by skidding; 15 ms per round              | 
+READY, battery 5.3 V, free memory 0. Press the user button.                                          | 
+                                                                                                     | 

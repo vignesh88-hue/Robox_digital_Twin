@@ -1,0 +1,109 @@
+STATE POWER_ON                                                                                       | entrance: ahead -300 left -0 angle 0.0 t 3.4
+WiFi: No module named 'network'                                                                      | entrance: ahead -300 left -0 angle 0.0 t 3.4
+Bluetooth: No module named 'bluetooth'                                                               | entrance: ahead -300 left -0 angle 0.0 t 3.4
+READY, battery 4.9 V, free memory 0. Press the user button.                                          | entrance: ahead -300 left -0 angle 0.0 t 3.4
+STATE WAIT_FOR_START                                                                                 | entrance: ahead -300 left -0 angle 0.0 t 3.4
+run-code: the program waits for the user button; pressing it now                                     | entrance: ahead -300 left -0 angle 0.0 t 3.4
+   0.0 s  STATE SELF_TEST                                                                            | entrance: ahead -300 left -0 angle 0.0 t 5.9
+   rest: creep -0.03 th -32.8                                                                        | entrance: ahead -303 left -5 angle -32.1 t 9.3
+   4.1 s  floor 0.869 0.866, tape 0.927 0.925                                                        | entrance: ahead -303 left -9 angle 3.6 t 10.1
+   4.1 s  STATE LINE_FOLLOWING                                                                       | entrance: ahead -303 left -9 angle 3.6 t 10.1
+   7.3 s  STATE ROADBLOCK_DETECTION                                                                  | entrance: ahead 65 left -2 angle -1.3 t 13.3
+   7.3 s  STATE ROADBLOCK_CONFIRMATION                                                               | entrance: ahead 65 left -2 angle -1.3 t 13.3
+   9.6 s  roadblock; branches []                                                                     | entrance: ahead -10 left 15 angle -2.0 t 15.6
+  11.1 s  STATE RETURN_TO_MAZE                                                                       | entrance: ahead -10 left 15 angle -2.0 t 17.1
+  12.9 s  once more, slowly                                                                          | entrance: ahead -295 left 10 angle 0.1 t 18.9
+  16.1 s  STATE ROADBLOCK_DETECTION                                                                  | entrance: ahead 57 left -2 angle 1.6 t 22.0
+  16.1 s  STATE ROADBLOCK_CONFIRMATION                                                               | entrance: ahead 57 left -2 angle 1.6 t 22.0
+  18.3 s  roadblock; branches [20]                                                                   | entrance: ahead -12 left 11 angle -1.8 t 24.3
+   probe 20 -1 -> 46 | s 278 p 10.3 turned -1.7 | s 240 x 241 y 7 th 0.4 h 1.7                       | entrance: ahead -52 left 5 angle -1.5 t 28.7
+   rest: creep 0.03 th 0.3                                                                           | entrance: ahead -4 left 7 angle -1.7 t 30.3
+  25.8 s  maze branch to the right                                                                   | entrance: ahead -3 left -7 angle 2.3 t 31.7
+  27.3 s  STATE MAZE_ENTRANCE                                                                        | entrance: ahead 149 left -4 angle -3.5 t 33.2
+   travel (0,)None: ahead -13 left -3 angle -0.5                                                     | cell 0 0: ahead -11 left 3 angle 0.5 t 34.6
+  28.6 s  in the maze                                                                                | cell 0 0: ahead -11 left 3 angle 0.5 t 34.6
+  28.6 s  STATE MAZE_MAPPING                                                                         | cell 0 0: ahead -11 left 3 angle 0.5 t 34.6
+   look ()2: ahead -9 left -3 angle -2.8                                                             | cell 0 0: ahead -9 left 3 angle -1.4 t 35.0
+   quarter (1,)None: ahead -24 left 32 angle -1.2                                                    | cell 0 0: ahead -16 left 30 angle -1.8 t 37.3
+   look ()1: ahead -25 left 32 angle -0.3                                                            | cell 0 0: ahead -17 left 30 angle -1.1 t 37.7
+   travel (1,)None: ahead -15 left 3 angle -1.5                                                      | cell 0 1: ahead -6 left -4 angle -2.7 t 40.5
+  34.6 s  cell 0 1                                                                                   | cell 0 1: ahead -6 left -4 angle -2.7 t 40.5
+   rest: creep 0.09 th 1.5                                                                           | cell 0 1: ahead -8 left -4 angle -1.4 t 41.2
+   look ()1: ahead -16 left 3 angle -0.1                                                             | cell 0 1: ahead -7 left -4 angle -1.1 t 41.6
+   travel (1,)None: ahead -14 left 1 angle -1.7                                                      | cell 0 2: ahead -5 left -15 angle -3.1 t 44.4
+  38.4 s  cell 0 2                                                                                   | cell 0 2: ahead -5 left -15 angle -3.1 t 44.4
+   look ()2: ahead -10 left 12 angle -0.0                                                            | cell 0 2: ahead -6 left -15 angle -2.5 t 44.8
+   quarter (0,)None: ahead -6 left -19 angle 0.3                                                     | cell 0 2: ahead 19 left -16 angle -0.5 t 46.7
+   look ()1: ahead -5 left -19 angle -0.3                                                            | cell 0 2: ahead 20 left -16 angle -0.9 t 47.1
+   travel (0,)None: ahead -25 left 3 angle -1.6                                                      | cell 1 2: ahead 3 left -0 angle -3.1 t 49.2
+  43.2 s  cell 1 2                                                                                   | cell 1 2: ahead 3 left -0 angle -3.1 t 49.2
+   rest: creep 0.16 th -96.5                                                                         | cell 1 2: ahead 10 left -1 angle -8.3 t 50.0
+   look ()2: ahead 6 left -8 angle -8.9                                                              | cell 1 2: ahead 10 left -1 angle -8.3 t 50.4
+   quarter (1,)None: ahead -21 left 25 angle -1.6                                                    | cell 1 2: ahead -12 left 19 angle -3.4 t 52.9
+   look ()2: ahead -15 left 25 angle -0.8                                                            | cell 1 2: ahead -13 left 19 angle -3.3 t 53.3
+   quarter (0,)None: ahead -19 left -12 angle 0.8                                                    | cell 1 2: ahead -15 left -11 angle 0.2 t 54.6
+   quarter (3,)None: ahead -4 left -32 angle 0.3                                                     | cell 1 2: ahead -6 left -27 angle 1.3 t 58.6
+   rest: creep 0.23 th -177.9                                                                        | cell 1 2: ahead -6 left -27 angle 1.0 t 59.1
+   look ()1: ahead -4 left -32 angle 0.0                                                             | cell 1 2: ahead -5 left -27 angle 1.6 t 59.5
+   travel (3,)None: ahead -11 left -1 angle -1.6                                                     | cell 1 1: ahead -12 left 8 angle -1.6 t 61.7
+  55.8 s  cell 1 1                                                                                   | cell 1 1: ahead -12 left 8 angle -1.6 t 61.7
+   look ()1: ahead -7 left -1 angle -4.8                                                             | cell 1 1: ahead -8 left 8 angle -3.7 t 62.2
+   quarter (0,)None: ahead -26 left 37 angle -0.8                                                    | cell 1 1: ahead -15 left 36 angle -2.3 t 64.4
+   look ()1: ahead -27 left 37 angle 0.1                                                             | cell 1 1: ahead -15 left 36 angle -1.7 t 64.8
+   travel (0,)None: ahead -14 left 5 angle -1.6                                                      | cell 2 1: ahead -3 left -8 angle -3.5 t 67.7
+  61.7 s  cell 2 1                                                                                   | cell 2 1: ahead -3 left -8 angle -3.5 t 67.7
+   rest: creep 0.31 th -88.6                                                                         | cell 2 1: ahead -4 left -8 angle -2.9 t 68.3
+   look ()2: ahead -3 left 11 angle 0.2                                                              | cell 2 1: ahead -4 left -8 angle -2.9 t 68.7
+   quarter (1,)None: ahead -23 left 30 angle -0.9                                                    | cell 2 1: ahead -39 left 31 angle -5.2 t 73.1
+   look ()1: ahead -24 left 30 angle -0.0                                                            | cell 2 1: ahead -40 left 31 angle -4.6 t 73.5
+   travel (1,)None: ahead -14 left 4 angle -1.6                                                      | cell 2 2: ahead -33 left -24 angle -6.2 t 76.3
+  70.3 s  cell 2 2                                                                                   | cell 2 2: ahead -33 left -24 angle -6.2 t 76.3
+   rest: creep 0.36 th 0.8                                                                           | cell 2 2: ahead -34 left -24 angle -5.2 t 76.9
+   look ()2: ahead -37 left -5 angle -1.9                                                            | cell 2 2: ahead -33 left -24 angle -4.7 t 77.4
+   quarter (0,)None: ahead -6 left -45 angle 0.7                                                     | cell 2 2: ahead 12 left -43 angle -1.8 t 80.9
+   look ()1: ahead -5 left -45 angle 0.2                                                             | cell 2 2: ahead 13 left -43 angle -1.9 t 81.3
+   travel (0,)None: ahead -12 left 3 angle -1.6                                                      | cell 3 2: ahead 7 left -9 angle -3.7 t 84.1
+  78.1 s  cell 3 2                                                                                   | cell 3 2: ahead 7 left -9 angle -3.7 t 84.1
+   rest: creep 0.41 th -88.1                                                                         | cell 3 2: ahead 6 left -9 angle -3.2 t 84.7
+   look ()1: ahead -14 left 3 angle -0.8                                                             | cell 3 2: ahead 6 left -9 angle -3.2 t 85.1
+   quarter (1,)None: ahead -28 left 23 angle -1.3                                                    | cell 3 2: ahead -39 left 3 angle -4.7 t 88.6
+   look ()1: ahead -29 left 23 angle -0.4                                                            | cell 3 2: ahead -39 left 3 angle -3.9 t 89.0
+   travel (1,)None: ahead -13 left -0 angle -1.7                                                     | cell 3 3: ahead -25 left -44 angle -5.3 t 91.8
+  85.8 s  cell 3 3                                                                                   | cell 3 3: ahead -25 left -44 angle -5.3 t 91.8
+   rest: creep 0.44 th 2.0                                                                           | cell 3 3: ahead -26 left -44 angle -4.7 t 92.5
+   look ()2: ahead -23 left -5 angle -1.1                                                            | cell 3 3: ahead -25 left -44 angle -4.3 t 92.9
+   quarter (2,)None: ahead -26 left 40 angle -0.9                                                    | cell 3 3: ahead -63 left 43 angle -5.5 t 95.0
+   look ()1: ahead -27 left 40 angle -0.3                                                            | cell 3 3: ahead -64 left 43 angle -4.8 t 95.4
+   travel (2,)None: ahead -13 left 4 angle -1.7                                                      | cell 2 3: ahead -54 left -22 angle -5.9 t 98.3
+  92.3 s  cell 2 3                                                                                   | cell 2 3: ahead -54 left -22 angle -5.9 t 98.3
+   look ()1: ahead -14 left 4 angle -1.1                                                             | cell 2 3: ahead -55 left -22 angle -5.5 t 98.7
+   travel (2,)None: ahead -15 left 2 angle -1.4                                                      | cell 1 3: ahead -56 left -50 angle -5.9 t 101.4
+  95.5 s  cell 1 3                                                                                   | cell 1 3: ahead -56 left -50 angle -5.9 t 101.4
+   rest: creep 0.48 th 93.1                                                                          | cell 1 3: ahead -58 left -50 angle -4.6 t 102.1
+   look ()1: ahead -16 left 2 angle -0.0                                                             | cell 1 3: ahead -58 left -50 angle -4.6 t 102.5
+   travel (2,)None: ahead -14 left 3 angle -1.7                                                      | cell 0 3: ahead -57 left -77 angle -6.1 t 105.3
+  99.4 s  cell 0 3                                                                                   | cell 0 3: ahead -57 left -77 angle -6.1 t 105.3
+   look ()2: ahead -57 left -46 angle -3.8                                                           | cell 0 3: ahead -57 left -77 angle -5.4 t 106.6
+   quarter (3,)None: ahead -55 left 54 angle -0.7                                                    | cell 0 3: ahead -85 left 55 angle -3.0 t 108.1
+   look ()2: ahead -91 left 54 angle -1.5                                                            | cell 0 3: ahead -86 left 55 angle -2.6 t 108.5
+   quarter (2,)None: ahead -46 left -87 angle 1.6                                                    | cell 0 3: ahead -46 left -82 angle 0.9 t 110.0
+   rest: creep 0.48 th 98.4                                                                          | cell 0 3: ahead -46 left -82 angle 0.4 t 110.5
+   quarter (1,)None: ahead -12 left -188 angle 1.2                                                   | cell 0 3: ahead -21 left -124 angle -1.0 t 128.3
+   rest: creep 0.49 th 7.9                                                                           | cell 0 3: ahead -21 left -124 angle -1.5 t 128.8
+   look ()1: ahead -11 left -188 angle 0.7                                                           | cell 0 3: ahead -20 left -124 angle -1.4 t 129.2
+ 123.2 s  STATE MAZE_SOLVING                                                                         | cell 0 3: ahead -20 left -124 angle -1.4 t 129.2
+   travel (1,)None: ahead -15 left -219 angle -4.4                                                   | cell 0 3: ahead 35 left -167 angle -6.5 t 135.5
+ 129.5 s  cell 0 4                                                                                   | cell 0 3: ahead 35 left -167 angle -6.5 t 135.5
+   rest: creep 0.55 th 3.2                                                                           | cell 0 3: ahead 35 left -167 angle -6.4 t 136.0
+   look ()2: ahead 28 left -219 angle -4.1                                                           | cell 0 3: ahead 35 left -167 angle -6.4 t 136.3
+   quarter (2,)None: ahead -225 left 10 angle -0.7                                                   | cell 0 3: ahead -172 left 1 angle -3.6 t 138.4
+ 132.4 s  STATE MAZE_EXIT                                                                            | cell 0 3: ahead -172 left 1 angle -3.6 t 138.4
+ 132.4 s  maze solved: 13 cells, 103 s, gyro scale 0.9674                                            | cell 0 3: ahead -172 left 1 angle -3.6 t 138.4
+   rest: creep 0.61 th 97.3                                                                          | cell 0 3: ahead -173 left 1 angle -2.9 t 139.0
+ 165.6 s  STATE LINE_FOLLOWING                                                                       | cell 0 3: ahead 116 left 13 angle -30.4 t 171.6
+ 165.6 s  corner right                                                                               | cell 0 3: ahead 116 left 13 angle -30.4 t 171.6
+ 165.6 s  STATE LINE_REACQUISITION                                                                   | cell 0 3: ahead 116 left 13 angle -30.4 t 171.6
+ 165.6 s  on the line behind the maze                                                                | cell 0 3: ahead 116 left 13 angle -30.4 t 171.6
+ 166.1 s  STATE GAP_DETECTION                                                                        | cell 0 3: ahead 144 left -4 angle -32.4 t 172.1
+   rest: creep 0.54 th -21.8                                                                         | cell 0 3: ahead 150 left -8 angle -35.4 t 172.8
+                                                                                                     | 

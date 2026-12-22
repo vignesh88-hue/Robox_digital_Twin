@@ -1,0 +1,52 @@
+WiFi: No module named 'network'                                                                      | pick: ahead -1111 left -0 angle 0.0 t 3.5
+Bluetooth: No module named 'bluetooth'                                                               | pick: ahead -1111 left -0 angle 0.0 t 3.5
+READY, battery 6.2 V, free memory 0. Press the user button.                                          | pick: ahead -1111 left -0 angle 0.0 t 3.5
+run-code: the program waits for the user button; pressing it now                                     | pick: ahead -1111 left -0 angle 0.0 t 3.5
+   0.0 s  STATE SELF_TEST                                                                            | pick: ahead -1110 left 0 angle 0.2 t 6.1
+   3.8 s  floor 0.866 0.863, tape 0.940 0.937                                                        | pick: ahead -1112 left -6 angle 0.3 t 9.8
+   3.8 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -1112 left -6 angle 0.3 t 9.8
+   8.7 s  STATE PICKUP_STATION                                                                       | pick: ahead -392 left -2 angle 0.3 t 14.8
+   8.7 s  branch? side 1, -15 from the grid, sideways -3.4                                           | pick: ahead -392 left -2 angle 0.3 t 14.8
+   probe 40 1 -> None | s 719 p 0.2 turned 0.2 | s 709 x 710 y 4 th 1.7 h 0.4                        | pick: ahead -397 left -1 angle 0.4 t 17.4
+   probe 50 -1 -> None | s 709 p 1.4 turned 1.3 | s 704 x 703 y 0 th -1.0 h 0.4                      | pick: ahead -404 left -5 angle -2.2 t 19.1
+   probe 29 1 -> None | s 704 p -5.1 turned -1.5 | s 682 x 683 y 0 th 1.8 h 0.4                      | pick: ahead -422 left -5 angle 0.2 t 21.8
+   probe 103 1 -> None | s 682 p -2.1 turned 1.4 | s 734 x 736 y 3 th 2.1 h 0.4                      | pick: ahead -368 left -4 angle 0.3 t 24.5
+   probe -1 -1 -> None | s 734 p -0.1 turned 1.7 | s 678 x 679 y 3 th -1.0 h 0.4                     | pick: ahead -424 left -2 angle -2.5 t 27.2
+   probe 107 -1 -> None | s 678 p -2.7 turned -1.5 | s 730 x 729 y 3 th -1.0 h 0.4                   | pick: ahead -373 left -3 angle -2.7 t 29.8
+  23.7 s  no branch here (29)                                                                        | pick: ahead -373 left -3 angle -2.7 t 29.8
+  23.7 s  no station here                                                                            | pick: ahead -373 left -3 angle -2.7 t 29.8
+  23.7 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -373 left -3 angle -2.7 t 29.8
+referee: pick branch reached after 27.9 s                                                            | pick: ahead -195 left -3 angle 3.2 t 31.4 basket -215 341 z -0 up 1.00
+  26.1 s  STATE PICKUP_STATION                                                                       | pick: ahead -77 left -1 angle -1.7 t 32.1 basket -66 353 z -0 up 1.00
+  26.1 s  branch? side -1, -41 from the grid, sideways -6.1                                          | pick: ahead -77 left -1 angle -1.7 t 32.1 basket -66 353 z -0 up 1.00
+   probe 82 -1 -> None | s 1028 p -1.7 turned -1.8 | s 1054 x 1052 y 12 th 0.5 h 1.8                 | pick: ahead -50 left -5 angle -1.4 t 34.1 basket -41 356 z -0 up 1.00
+   probe 55 1 -> 43 | s 1054 p -4.8 turned -1.3 | s 1059 x 1058 y 10 th 3.1 h 1.8                    | pick: ahead -43 left -7 angle 0.6 t 35.8 basket -47 357 z -0 up 1.00
+  36.1 s  station: 260 deep, stop bar 251, direction 0.5, 0.1 beside the line                        | pick: ahead -246 left -6 angle 1.5 t 42.2 basket 104 9 z -0 up 1.00
+  36.1 s  STATE BASKET_PICKUP                                                                        | pick: ahead -246 left -6 angle 1.5 t 42.2 basket 104 9 z -0 up 1.00
+  43.3 s  STATE BASKET_CARRYING                                                                      | pick: ahead 12 left -16 angle -1.8 t 49.4 basket 114 -33 z 37 up 0.79
+  47.6 s  STATE DROP_STATION                                                                         | drop: ahead -429 left -2 angle 3.3 t 53.7 basket 120 -23 z 37 up 0.79
+  47.6 s  branch? side 1, -39 from the grid, sideways -2.7                                           | drop: ahead -429 left -2 angle 3.3 t 53.7 basket 120 -23 z 37 up 0.79
+   probe 79 1 -> None | s 1726 p 1.3 turned 3.4 | s 1755 x 1750 y 64 th 3.6 h 3.4                    | drop: ahead -398 left -3 angle -0.4 t 56.1 basket 125 -9 z 37 up 0.80
+   probe 50 -1 -> None | s 1755 p -3.9 turned 0.2 | s 1748 x 1742 y 60 th 2.8 h 3.4                  | drop: ahead -406 left -7 angle -0.5 t 58.1 basket 120 -24 z 37 up 0.79
+   probe 18 1 -> None | s 1748 p -8.2 turned -0.6 | s 1715 x 1711 y 60 th 4.8 h 3.4                  | drop: ahead -437 left -6 angle 1.0 t 60.8 basket 129 13 z 39 up 0.77
+   probe 51 -1 -> None | s 1715 p -4.8 turned 1.4 | s 1709 x 1703 y 56 th 3.5 h 3.4                  | drop: ahead -445 left -9 angle 0.3 t 62.5 basket 120 -23 z 37 up 0.79
+   probe 70 1 -> None | s 1709 p -9.1 turned 0.0 | s 1730 x 1725 y 56 th 3.4 h 3.4                   | drop: ahead -423 left -11 angle -0.1 t 65.2 basket 124 -14 z 36 up 0.80
+   probe 101 1 -> None | s 1730 p -11.5 turned -0.1 | s 1781 x 1778 y 63 th 3.2 h 3.4                | drop: ahead -370 left -7 angle -0.3 t 68.1 basket 125 -9 z 36 up 0.80
+   probe -3 -1 -> None | s 1781 p -8.2 turned -0.2 | s 1722 x 1717 y 64 th 3.2 h 3.4                 | drop: ahead -430 left -3 angle -0.2 t 71.0 basket 117 -30 z 38 up 0.79
+   probe 109 -1 -> None | s 1722 p -3.3 turned -0.3 | s 1774 x 1767 y 68 th 2.9 h 3.4                | drop: ahead -379 left -2 angle -0.4 t 73.8 basket 122 -18 z 37 up 0.79
+  67.7 s  no branch here (30)                                                                        | drop: ahead -379 left -2 angle -0.4 t 73.8 basket 122 -18 z 37 up 0.79
+  67.7 s  no station here                                                                            | drop: ahead -379 left -2 angle -0.4 t 73.8 basket 122 -18 z 37 up 0.79
+  67.7 s  STATE BASKET_CARRYING                                                                      | drop: ahead -379 left -2 angle -0.4 t 73.8 basket 122 -18 z 37 up 0.79
+referee: drop branch reached after 71.9 s                                                            | drop: ahead -196 left -1 angle 0.9 t 75.4 basket 125 -6 z 36 up 0.80
+  70.5 s  STATE DROP_STATION                                                                         | drop: ahead -1 left -2 angle -2.4 t 76.6 basket 123 -15 z 37 up 0.80
+  70.5 s  branch? side -1, 31 from the grid, sideways -2.9                                           | drop: ahead -1 left -2 angle -2.4 t 76.6 basket 123 -15 z 37 up 0.80
+   probe 10 -1 -> None | s 2146 p -2.8 turned -2.2 | s 2099 x 2090 y 89 th 2.6 h 3.5                 | drop: ahead -54 left -2 angle -0.6 t 79.2 basket 119 -27 z 38 up 0.79
+   probe 56 1 -> 46 | s 2099 p -1.3 turned -1.0 | s 2106 x 2098 y 86 th 4.2 h 3.5                    | drop: ahead -46 left -5 angle 0.5 t 81.1 basket 127 -0 z 37 up 0.79
+  81.4 s  station: 252 deep, stop bar 243, direction 0.2, -0.1 beside the line                       | drop: ahead -247 left -11 angle 2.7 t 87.5 basket 124 -13 z 36 up 0.80
+  81.4 s  STATE BASKET_DELIVERY                                                                      | drop: ahead -247 left -11 angle 2.7 t 87.5 basket 124 -13 z 36 up 0.80
+  88.7 s  STATE LINE_FOLLOWING                                                                       | drop: ahead 24 left -4 angle 0.8 t 94.7 basket 34 354 z -0 up 1.00
+referee: finish reached after 94.7 s                                                                 | drop: ahead 506 left -2 angle 1.5 t 98.2
+  93.4 s  result: finish; left wheel lost 19.2 % by skidding; 13 ms per round                        | 
+  93.4 s  STATE MISSION_COMPLETE                                                                     | 
+READY, battery 6.2 V, free memory 0. Press the user button.                                          | 
+                                                                                                     | 

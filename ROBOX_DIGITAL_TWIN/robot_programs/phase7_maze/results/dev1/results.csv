@@ -1,0 +1,7 @@
+program,level,field,part,ok,said,cells,gaps,seconds,touched_wall,pushed_obstacle,roadblock_mm,skid,used
+maze,2,21,M,False,lost,3/6,0/0,64.1,True,False,,29.6,line_sensor.noise=0.002 line_sensor.floor_uneven=0.003 motor.gain_right=0.98 battery.used=0.05 wheel.diameter=58.79 wheel.track=149.98
+maze,2,22,M,False,lost,3/6,0/0,60.4,True,False,,21.2,line_sensor.noise=0.002 line_sensor.floor_uneven=0.003 motor.gain_right=0.98 battery.used=0.05 wheel.diameter=58.79 wheel.track=149.98
+maze,2,23,M,False,lost,3/6,0/0,65.5,True,False,,22.9,line_sensor.noise=0.002 line_sensor.floor_uneven=0.003 motor.gain_right=0.98 battery.used=0.05 wheel.diameter=58.79 wheel.track=149.98
+maze,3,21,M,False,lost,3/6,0/0,69.4,False,False,,19.1,line_sensor.white=0.7866 line_sensor.noise=0.003 line_sensor.floor_uneven=0.007 line_sensor.glare_share=0.05 line_sensor.glare_loss=0.3 motor.gain_right=0.9402 battery.used=0.2056 imu.gyro_drift_dps=0.02 wheel.diameter=58.79 wheel.track=149.98
+maze,3,22,M,False,gave up,2/6,0/0,204.2,True,False,,,line_sensor.white=0.8003 line_sensor.noise=0.003 line_sensor.floor_uneven=0.007 line_sensor.glare_share=0.05 line_sensor.glare_loss=0.3 motor.gain_right=0.9779 battery.used=0.1781 imu.gyro_drift_dps=0.02 wheel.diameter=58.79 wheel.track=149.98
+maze,3,23,M,False,gave up,3/6,0/0,107.3,True,False,,,line_sensor.white=0.8648 line_sensor.noise=0.003 line_sensor.floor_uneven=0.007 line_sensor.glare_share=0.05 line_sensor.glare_loss=0.3 motor.gain_right=0.965 battery.used=0.2412 imu.gyro_drift_dps=0.02 wheel.diameter=58.79 wheel.track=149.98

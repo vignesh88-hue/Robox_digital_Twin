@@ -1,0 +1,24 @@
+STATE POWER_ON                                                                                       | entrance: ahead -300 left -0 angle 0.0 t 3.5
+WiFi: No module named 'network'                                                                      | entrance: ahead -300 left -0 angle 0.0 t 3.5
+Bluetooth: No module named 'bluetooth'                                                               | entrance: ahead -300 left -0 angle 0.0 t 3.5
+READY, battery 4.9 V, free memory 0. Press the user button.                                          | entrance: ahead -300 left -0 angle 0.0 t 3.5
+STATE WAIT_FOR_START                                                                                 | entrance: ahead -300 left -0 angle 0.0 t 3.5
+run-code: the program waits for the user button; pressing it now                                     | entrance: ahead -300 left -0 angle 0.0 t 3.5
+   0.0 s  STATE SELF_TEST                                                                            | entrance: ahead -300 left 0 angle 0.2 t 6.0
+   rest: creep -0.02 th -32.8                                                                        | entrance: ahead -303 left -5 angle -32.8 t 9.3
+   4.0 s  floor 0.878 0.874, tape 0.934 0.932                                                        | entrance: ahead -303 left -9 angle 3.0 t 10.0
+   4.0 s  STATE LINE_FOLLOWING                                                                       | entrance: ahead -303 left -9 angle 3.0 t 10.0
+  12.0 s  STATE ROADBLOCK_DETECTION                                                                  | cell 0 2: ahead 103 left -352 angle 1.2 t 18.0
+  12.0 s  STATE ROADBLOCK_CONFIRMATION                                                               | cell 0 2: ahead 103 left -352 angle 1.2 t 18.0
+  14.2 s  roadblock; branches []                                                                     | cell 0 2: ahead 28 left -336 angle -2.2 t 20.2
+  15.8 s  STATE RETURN_TO_MAZE                                                                       | cell 0 2: ahead 28 left -336 angle -2.2 t 21.8
+  17.3 s  once more, slowly                                                                          | cell 0 1: ahead 121 left -319 angle -5.1 t 23.3
+  21.0 s  STATE ROADBLOCK_DETECTION                                                                  | cell 0 2: ahead 105 left -352 angle 1.0 t 27.1
+  21.0 s  STATE ROADBLOCK_CONFIRMATION                                                               | cell 0 2: ahead 105 left -352 angle 1.0 t 27.1
+  23.3 s  roadblock; branches []                                                                     | cell 0 2: ahead 26 left -338 angle -1.8 t 29.3
+  29.7 s  STATE ERROR_RECOVERY                                                                       | cell 0 1: ahead 10 left -319 angle -4.4 t 35.7
+  29.7 s  maze entrance not found                                                                    | cell 0 1: ahead 10 left -319 angle -4.4 t 35.7
+  29.8 s  result: lost in the maze; left wheel lost 16.1 % by skidding; 15 ms per round              | 
+READY, battery 4.9 V, free memory 0. Press the user button.                                          | 
+STATE WAIT_FOR_START                                                                                 | 
+                                                                                                     | 

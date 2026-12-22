@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>ROBOX 2026: team guide, full version</title>
+<style>
+@page{size:A4;margin:11mm 14mm}
+body{font:10.5pt/1.38 "Segoe UI",Arial,sans-serif;color:#1a1a1a;margin:0}
+h1{font-size:19pt;margin:0 0 4px}h2{font-size:12pt;margin:11px 0 3px;border-bottom:2px solid #222;padding-bottom:1px}
+p{margin:3px 0}ol,ul{margin:3px 0;padding-left:20px}li{margin:1px 0}
+code{font:9.5pt Consolas,monospace;background:#f0f0f0;padding:0 2px}
+.warn{border:2px solid #b00020;padding:6px 9px;margin:7px 0}
+table{border-collapse:collapse;width:100%;font-size:9pt;margin-top:3px}td,th{border:1px solid #999;padding:2px 5px;text-align:left;vertical-align:top}th{background:#eee}
+.page{page-break-after:always}
+</style></head><body>
+<div class="page">
+<h1>ROBOX 2026: team guide, full version</h1>
+<p><b>What this program does:</b> line, corners, both gaps around the obstacle, the roadblock (its front stops about 150 mm before it, LED 1.5 s),
+back to the maze entrance, maps and solves the 5 x 5 maze with the ultrasonic sensor, leaves it, follows the line to the finish.
+With <code>BASKET = 1</code> it also backs into the pick station, hooks the basket, carries it through the maze and puts it down
+in the drop station.</p>
+<div class="warn"><b>Three versions, in this order of trust on the practice mat:</b><br>
+1. <code>competition_robot_full</code>, <code>BASKET = 1</code>: everything, but the arm angles are not known yet: run <code>arm_test.py</code> first.<br>
+2. the same with <code>BASKET = 0</code> (as delivered): no arm, all the rest.<br>
+3. <code>competition_robot</code> (folder next to this one): line, gaps, roadblock only. Safest fallback.<br>
+Never touch the robot during a run without first calling "Restart" to the judge.</div>
+<h2>1. Copy the program (Thonny, USB cable)</h2>
+<ol><li>Stop the robot's program (red Stop). View &rarr; Files. First download what is on the robot now (keep it).</li>
+<li>Upload to the top folder of the robot: <code>main.py route_follower.py maze.py mission.py settings.py check_robot.py arm_test.py</code>.
+Keep XRPLib and the firmware.</li>
+<li>Unplug, battery on: slow blinking LED = ready.</li></ol>
+<h2>2. Check and measure (practice mat)</h2>
+<ol><li>Fresh batteries, clean tyres (the left wheel skids).</li>
+<li>Run <code>check_robot.py</code> in Thonny: 8 steps. It prints new <code>GYRO_SCALE</code> and <code>MM_PER_COUNT_WHEEL</code>. Put them in <code>settings.py</code>.
+<b>GYRO_SCALE matters most</b>: in the simulation a 4.5 % wrong gyro gave 4 to 10 degrees wrong turns.</li>
+<li><b>Ruler</b>, into <code>settings.py</code>: <code>SENSOR_AHEAD</code> (axle to line sensors), <code>SENSORS_APART</code>,
+<code>SONAR_AHEAD</code> (axle to sonar front), <code>CORNER</code> (axle to the front corner, straight across). The maze turns depend on the last two.</li>
+<li>Basket: run <code>arm_test.py</code>, find stow, pick, carry, release; measure <code>HOOK_BEHIND</code> (axle to hook, arm at pick). Then <code>BASKET = 1</code>.
+To practise without a maze: <code>PRACTICE = 1</code> delivers at the next branch.</li>
+<li>Drive the parts in order: line, corner, gap, pick station, roadblock, maze, drop station, finish. One setting change at a time.</li></ol>
+<h2>3. The run</h2>
+<ol><li>Line sensors over the start of the line, pointing along it. LED blinks slowly.</li>
+<li>On "Go": press the button once, short, step back. 2 s still (gyro), then it drives. It stands still for about half a second at corners, gaps and in the maze: on purpose.</li>
+<li>Restart: call "Restart", press the button to stop the wheels, put the robot at the checkpoint. <b>Short press</b> = start from the beginning.
+<b>Hold 2 s</b> = go on at the last checkpoint: it still knows whether it has the basket, has delivered it and has passed the maze. Was it in the maze: put it in the maze entrance cell, line sensors over the outer bar, facing into the maze; it maps the maze again. Otherwise: on the line at the checkpoint, pointing along the route.</li>
+<li>The robot stops itself after 300 s on the line, 420 s if it is in the maze (the exit is worth more than the time).</li></ol>
+<table><tr><th>LED</th><th>means</th><th>LED</th><th>means</th></tr>
+<tr><td>slow blinking</td><td>ready, waiting for the button</td><td>on 1.5 s, standing</td><td>roadblock confirmed</td></tr>
+<tr><td>fast blinking</td><td>error: Thonny, read <code>error.txt</code></td><td></td><td></td></tr></table>
+</div>
+<h2>Settings to change if something goes wrong (settings.py, then switch off and on)</h2>
+<table><tr><th>What you see</th><th>Setting</th><th>Now</th><th>Change to</th></tr>
+<tr><td>Corners or maze turns too far / not far enough</td><td>GYRO_SCALE</td><td>0.9851</td><td>now x real angle / 90</td></tr>
+<tr><td>Drives too far or too short</td><td>MM_PER_COUNT_WHEEL</td><td>184.7</td><td>now x measured / 500 (check step 7)</td></tr>
+<tr><td>Swings on the line, turns beside a corner</td><td>SENSOR_AHEAD</td><td>70</td><td>ruler value</td></tr>
+<tr><td>Rides beside the tape</td><td>SENSORS_APART</td><td>22</td><td>ruler value</td></tr>
+<tr><td>Unsteady, slips a lot</td><td>SPEED / MAZE_SPEED</td><td>160 / 170</td><td>130 / 140</td></tr>
+<tr><td>The right wheel slips, not the left</td><td>GOOD_WHEEL</td><td>"right"</td><td>"left"</td></tr>
+<tr><td>Motors hum, robot stands</td><td>DEADBAND_L, _R</td><td>0.10, 0.12</td><td>+0.03 each; new batteries first</td></tr>
+<tr><td>"line ended" with tape there / sees tape on dirty floor</td><td>SEEN</td><td>0.30</td><td>0.20 / 0.45</td></tr>
+<tr><td>Stops for a roadblock that is not there / too near to it</td><td>STOP_AT</td><td>115</td><td>100 / 120 (not more)</td></tr>
+<tr><td>Stands too near or too far after the roadblock stop (rule 100-300 mm)</td><td>STAND_OFF</td><td>180</td><td>150 to 220</td></tr>
+<tr><td>Touches the obstacle in a gap</td><td>SIDE_STEP</td><td>200</td><td>220 (not more)</td></tr>
+<tr><td>After many turns it leaves every line at a slant (gyro drifts)</td><td>GRID_SLACK</td><td>6</td><td>10</td></tr>
+<tr><td>Maze: after a wall straight ahead the robot steers sideways into a side wall</td><td>MAZE_SIDE</td><td>1.0</td><td>0 (off)</td></tr>
+<tr><td>Maze: more wall touches the longer it is in the maze, "maze solved: ... gyro scale" far from GYRO_SCALE</td><td>MAZE_SCALE</td><td>0.02</td><td>0 (learning off); first check GYRO_SCALE</td></tr>
+<tr><td>Turns all wrong by the same %, no time for check_robot.py</td><td>SPIN_CHECK</td><td>0</td><td>1 = one full turn at the start, only with 18 cm free all around (sim: touched arena walls)</td></tr>
+<tr><td>Maze: front corner scrapes a wall when turning</td><td>CORNER</td><td>174</td><td>ruler value, +5 if it still scrapes</td></tr>
+<tr><td>Maze: stops too near / too far from walls ahead</td><td>SONAR_AHEAD</td><td>115</td><td>ruler value</td></tr>
+<tr><td>Hook misses the handle (too early / too late)</td><td>HOOK_BEHIND</td><td>106.5</td><td>ruler value; -5 / +5</td></tr>
+<tr><td>Basket drags / falls off while driving</td><td>ARM_CARRY</td><td>120</td><td>arm_test.py</td></tr>
+<tr><td>Basket stuck on the hook after release</td><td>ARM_RELEASE</td><td>165</td><td>arm_test.py</td></tr>
+<tr><td>Arm hangs in front of the sonar</td><td>ARM_STOW</td><td>120</td><td>arm_test.py</td></tr>
+<tr><td>Basket trouble you cannot fix in time</td><td>BASKET</td><td>0 or 1</td><td>0</td></tr>
+<tr><td>Drives over the finish / stops at a branch as finish</td><td>FINISH_AFTER</td><td>35</td><td>28 / 45</td></tr>
+<tr><td>Result line says more than 20 ms per round</td><td>LOOP_MS</td><td>10</td><td>20</td></tr></table>
+<h2>Other trouble</h2>
+<table><tr><td><code>MemoryError</code></td><td>Replace <code>route_follower.py maze.py mission.py</code> on the robot by the <code>.mpy</code> files of the same name from <code>spare/</code> (delete the .py ones). Same program, already translated, needs less memory.</td></tr>
+<tr><td>"maze entrance not found"</td><td>It passed the double bar: check SENSOR_AHEAD and MM_PER_COUNT_WHEEL. Restart with the 2 s press in the maze entrance.</td></tr>
+<tr><td>Nothing works any more</td><td>Upload the original files again, or use <code>competition_robot</code>.</td></tr></table>
+<p style="margin-top:6px">Thonny shows what the robot does: <code>STATE ...</code> lines (22 states, for example <code>STATE MAZE_MAPPING</code>) and lines like <code>cell 2 1</code>, <code>station: 250 deep</code>. The last line before a mistake tells which part went wrong.</p>
+<p><b>Tested only in simulation and in MicroPython on a computer, never on the real robot.</b> In the Gazebo simulation the robot
+often touched a maze wall (-5 each) and some runs failed; see <code>documentation/test_results.md</code>.</p>
+</body></html>

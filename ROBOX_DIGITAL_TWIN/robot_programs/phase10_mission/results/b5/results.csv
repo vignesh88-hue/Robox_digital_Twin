@@ -1,0 +1,4 @@
+program,level,field,part,ok,said,cells,gaps,seconds,touched_wall,pushed_obstacle,roadblock_mm,skid,basket,used
+full,1,basket 4,,False,lost,3/8,0/0,139.8,False,False,,18.1,pushed 504 mm,line_sensor.noise=0.001 motor.gain_right=1.0 battery.used=0.0 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1 PRACTICE=1
+full,1,basket 5,,False,finish,8/8,0/0,93.1,False,False,,18.7,"lost -700, -661 mm from the drop zone",line_sensor.noise=0.001 motor.gain_right=1.0 battery.used=0.0 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1 PRACTICE=1
+full,1,basket 6,,True,finish,8/8,0/0,97.4,False,False,,19.4,"delivered fully (1, 15 mm from the middle)",line_sensor.noise=0.001 motor.gain_right=1.0 battery.used=0.0 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1 PRACTICE=1

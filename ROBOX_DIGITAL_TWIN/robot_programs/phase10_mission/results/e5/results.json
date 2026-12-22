@@ -1,0 +1,326 @@
+[
+ {
+  "program": "full",
+  "level": 3,
+  "seed": 602,
+  "robot": "BASKET=1",
+  "part": "W",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "finish",
+  "cells": "25/25",
+  "gaps": "2/2",
+  "touched_wall": true,
+  "hits": [
+   [
+    102.1,
+    "maze_y2_0",
+    0.33,
+    -0.323,
+    -120
+   ],
+   [
+    102.5,
+    "maze_y2_0",
+    0.331,
+    -0.321,
+    -122
+   ],
+   [
+    102.9,
+    "maze_y2_0",
+    0.332,
+    -0.32,
+    -122
+   ],
+   [
+    103.3,
+    "maze_y2_0",
+    0.332,
+    -0.32,
+    -122
+   ],
+   [
+    103.7,
+    "maze_y2_0",
+    0.332,
+    -0.321,
+    -122
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 321.0,
+  "pace": 1.0,
+  "basket": "delivered fully (-0, -5 mm from the middle), FELL OVER",
+  "roadblock_mm": null,
+  "entries": 15,
+  "shortest": 15,
+  "skid": 23.2,
+  "used": "line_sensor.white=0.8564 line_sensor.noise=0.003 line_sensor.floor_uneven=0.007 line_sensor.glare_share=0.05 line_sensor.glare_loss=0.3 motor.gain_right=0.9474 battery.used=0.1588 imu.gyro_drift_dps=0.02 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1",
+  "world": "level3_602"
+ },
+ {
+  "program": "full",
+  "level": 3,
+  "seed": 603,
+  "robot": "BASKET=1",
+  "part": "W",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "lost",
+  "cells": "8/22",
+  "gaps": "1/2",
+  "touched_wall": true,
+  "hits": [
+   [
+    160.8,
+    "maze_y3_1",
+    0.713,
+    0.007,
+    107
+   ],
+   [
+    161.3,
+    "maze_y3_1",
+    0.715,
+    0.001,
+    120
+   ],
+   [
+    173.9,
+    "maze_y3_1",
+    0.717,
+    0.004,
+    114
+   ],
+   [
+    174.3,
+    "maze_y3_1",
+    0.716,
+    0.003,
+    116
+   ],
+   [
+    174.7,
+    "maze_y3_1",
+    0.716,
+    0.003,
+    118
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 287.5,
+  "pace": 1.0,
+  "basket": "picked up, still on the arm, FELL OVER",
+  "roadblock_mm": null,
+  "entries": 13,
+  "shortest": 13,
+  "skid": 55.6,
+  "used": "line_sensor.white=0.8473 line_sensor.noise=0.003 line_sensor.floor_uneven=0.007 line_sensor.glare_share=0.05 line_sensor.glare_loss=0.3 motor.gain_right=0.9887 battery.used=0.3418 imu.gyro_drift_dps=0.02 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1",
+  "world": "level3_603"
+ },
+ {
+  "program": "full",
+  "level": 3,
+  "seed": 604,
+  "robot": "BASKET=1",
+  "part": "W",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "gave up",
+  "cells": "9/24",
+  "gaps": "1/2",
+  "touched_wall": true,
+  "hits": [
+   [
+    186.6,
+    "maze_x3_3",
+    -0.058,
+    0.439,
+    -173
+   ],
+   [
+    186.8,
+    "maze_x3_3",
+    -0.056,
+    0.439,
+    -173
+   ],
+   [
+    187.2,
+    "maze_x3_3",
+    -0.054,
+    0.439,
+    -173
+   ],
+   [
+    187.6,
+    "maze_x3_3",
+    -0.053,
+    0.439,
+    -173
+   ],
+   [
+    187.7,
+    "maze_x3_3",
+    -0.053,
+    0.439,
+    -173
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 336.2,
+  "pace": 1.0,
+  "basket": "picked up, still on the arm, FELL OVER",
+  "roadblock_mm": null,
+  "entries": 19,
+  "shortest": 17,
+  "skid": null,
+  "used": "line_sensor.white=0.8291 line_sensor.noise=0.003 line_sensor.floor_uneven=0.007 line_sensor.glare_share=0.05 line_sensor.glare_loss=0.3 motor.gain_right=0.9713 battery.used=0.3303 imu.gyro_drift_dps=0.02 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1",
+  "world": "level3_604"
+ },
+ {
+  "program": "full",
+  "level": 4,
+  "seed": 602,
+  "robot": "BASKET=1",
+  "part": "W",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "finish",
+  "cells": "30/30",
+  "gaps": "2/2",
+  "touched_wall": true,
+  "hits": [
+   [
+    275.9,
+    "maze_y3_0",
+    -0.009,
+    -0.661,
+    17
+   ],
+   [
+    276.3,
+    "maze_y3_0",
+    -0.004,
+    -0.661,
+    18
+   ],
+   [
+    276.7,
+    "maze_y3_0",
+    -0.003,
+    -0.661,
+    18
+   ],
+   [
+    277.1,
+    "maze_y3_0",
+    -0.002,
+    -0.661,
+    18
+   ],
+   [
+    277.5,
+    "maze_y3_0",
+    -0.002,
+    -0.662,
+    18
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 404.8,
+  "pace": 1.0,
+  "basket": "picked up, still on the arm, FELL OVER",
+  "roadblock_mm": null,
+  "entries": 13,
+  "shortest": 13,
+  "skid": 39.3,
+  "used": "line_sensor.white=0.872 line_sensor.black=0.9257 line_sensor.noise=0.004 line_sensor.floor_uneven=0.01 line_sensor.glare_share=0.12 line_sensor.glare_loss=0.45 wheel.friction_left=0.304 wheel.slip_left=0.9391 wheel.friction_right=0.7 motor.gain_right=0.9827 motor.ripple=0.05 battery.used=0.6224 imu.gyro_drift_dps=0.03 ultrasonic.dropout=0.04 ultrasonic.false_echo=0.01 ultrasonic.noise_cm=0.4 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1",
+  "world": "level4_602"
+ },
+ {
+  "program": "full",
+  "level": 4,
+  "seed": 603,
+  "robot": "BASKET=1",
+  "part": "W",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "lost",
+  "cells": "11/30",
+  "gaps": "1/2",
+  "touched_wall": true,
+  "hits": [
+   [
+    65.2,
+    "maze_y0_0",
+    -1.044,
+    0.015,
+    51
+   ],
+   [
+    173.8,
+    "wall_2",
+    -1.077,
+    1.425,
+    153
+   ],
+   [
+    176.0,
+    "wall_2",
+    -1.147,
+    1.431,
+    154
+   ],
+   [
+    176.4,
+    "wall_2",
+    -1.147,
+    1.431,
+    154
+   ],
+   [
+    177.9,
+    "wall_2",
+    -1.135,
+    1.431,
+    154
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 312.0,
+  "pace": 1.0,
+  "basket": "picked up, still on the arm",
+  "roadblock_mm": null,
+  "entries": 0,
+  "shortest": 15,
+  "skid": 47.0,
+  "used": "line_sensor.white=0.8741 line_sensor.black=0.9268 line_sensor.noise=0.004 line_sensor.floor_uneven=0.01 line_sensor.glare_share=0.12 line_sensor.glare_loss=0.45 wheel.friction_left=0.2657 wheel.slip_left=0.8289 wheel.friction_right=0.7 motor.gain_right=0.936 motor.ripple=0.05 battery.used=0.541 imu.gyro_drift_dps=0.03 ultrasonic.dropout=0.04 ultrasonic.false_echo=0.01 ultrasonic.noise_cm=0.4 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1",
+  "world": "level4_603"
+ },
+ {
+  "program": "full",
+  "level": 4,
+  "seed": 604,
+  "robot": "BASKET=1",
+  "part": "W",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "lost",
+  "cells": "10/36",
+  "gaps": "0/2",
+  "touched_wall": false,
+  "hits": [],
+  "pushed_obstacle": false,
+  "seconds": 102.9,
+  "pace": 1.0,
+  "basket": "not touched",
+  "roadblock_mm": null,
+  "entries": 0,
+  "shortest": 17,
+  "skid": 28.6,
+  "used": "line_sensor.white=0.8791 line_sensor.black=0.9316 line_sensor.noise=0.004 line_sensor.floor_uneven=0.01 line_sensor.glare_share=0.12 line_sensor.glare_loss=0.45 wheel.friction_left=0.3529 wheel.slip_left=0.8051 wheel.friction_right=0.7 motor.gain_right=1.0049 motor.ripple=0.05 battery.used=0.6118 imu.gyro_drift_dps=0.03 ultrasonic.dropout=0.04 ultrasonic.false_echo=0.01 ultrasonic.noise_cm=0.4 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1",
+  "world": "level4_604"
+ }
+]

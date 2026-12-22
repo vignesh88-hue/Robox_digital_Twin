@@ -1,0 +1,6 @@
+program,level,field,part,ok,said,cells,gaps,seconds,touched_wall,pushed_obstacle,roadblock_mm,skid,basket,used
+full,1,basket 7,,True,finish,8/8,0/0,108.8,False,False,,19.5,"delivered fully (-2, 6 mm from the middle)",line_sensor.noise=0.001 motor.gain_right=1.0 battery.used=0.0 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1 PRACTICE=1
+full,1,basket 8,,False,finish,8/8,0/0,144.1,False,False,,21.3,pushed 14 mm,line_sensor.noise=0.001 motor.gain_right=1.0 battery.used=0.0 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1 PRACTICE=1
+full,1,basket 9,,True,finish,8/8,0/0,111.1,False,False,,19.8,"delivered fully (-1, 18 mm from the middle)",line_sensor.noise=0.001 motor.gain_right=1.0 battery.used=0.0 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1 PRACTICE=1
+full,1,basket 10,,True,finish,8/8,0/0,97.5,False,False,,18.1,"delivered fully (-3, 9 mm from the middle)",line_sensor.noise=0.001 motor.gain_right=1.0 battery.used=0.0 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1 PRACTICE=1
+full,1,basket 11,,True,finish,8/8,0/0,94.9,False,False,,18.7,"delivered fully (-0, 27 mm from the middle)",line_sensor.noise=0.001 motor.gain_right=1.0 battery.used=0.0 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1 PRACTICE=1

@@ -1,0 +1,32 @@
+/home/vignesh_y/robox_mp/mp/mpy-cross/build/mpy-cross
+ok arm_test
+ok check_robot
+ok main
+ok maze
+ok mission
+ok route_follower
+ok settings
+total 128
+drwxr-xr-x  2 vignesh_y vignesh_y  4096 Dec 21 23:11 .
+drwxrwxrwt 13 root      root      73728 Dec 21 23:11 ..
+-rw-r--r--  1 vignesh_y vignesh_y  2127 Dec 21 23:11 arm_test.mpy
+-rw-r--r--  1 vignesh_y vignesh_y  3711 Dec 21 23:11 check_robot.mpy
+-rw-r--r--  1 vignesh_y vignesh_y  1977 Dec 21 23:11 main.mpy
+-rw-r--r--  1 vignesh_y vignesh_y  8449 Dec 21 23:11 maze.mpy
+-rw-r--r--  1 vignesh_y vignesh_y  5714 Dec 21 23:11 mission.mpy
+-rw-r--r--  1 vignesh_y vignesh_y  8662 Dec 21 23:11 route_follower.mpy
+-rw-r--r--  1 vignesh_y vignesh_y   985 Dec 21 23:11 settings.mpy
+== heap 192k
+result finish, memory {'black': [0.9352472, 0.9352472], 'delivered': True, 'forgot': False, 'arm': 120.0, 'scale': 0.9816868, 'side': 1, 'white': [0.86523984, 0.86523984], 'at': 'line', 'picked': True, 'after': -1, 'through': True}
+MICROPYTHON MISSION CHECK PASSED
+
+real	0m21.536s
+== heap 160k
+Traceback (most recent call last):
+  File "/tmp/mpyfull/main.py", line 107, in <module>
+  File "/tmp/mpyfull/main.py", line 76, in main
+MemoryError: memory allocation failed, allocating 640 bytes
+total 32
+-rwxrwxrwx 1 vignesh_y vignesh_y 8449 Dec 21  2026 maze.mpy
+-rwxrwxrwx 1 vignesh_y vignesh_y 5714 Dec 21  2026 mission.mpy
+-rwxrwxrwx 1 vignesh_y vignesh_y 8662 Dec 21  2026 route_follower.mpy

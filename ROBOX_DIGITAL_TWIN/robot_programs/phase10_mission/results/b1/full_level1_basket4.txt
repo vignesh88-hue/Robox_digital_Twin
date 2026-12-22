@@ -1,0 +1,9 @@
+WiFi: No module named 'network'                                                                      | pick: ahead -1111 left -0 angle 0.0 t 3.0
+Bluetooth: No module named 'bluetooth'                                                               | pick: ahead -1111 left -0 angle 0.0 t 3.1
+READY, battery 6.2 V, free memory 0. Press the user button.                                          | pick: ahead -1111 left -0 angle 0.0 t 3.1
+run-code: the program waits for the user button; pressing it now                                     | pick: ahead -1111 left -0 angle 0.0 t 3.1
+   0.0 s  STATE SELF_TEST                                                                            | pick: ahead -1110 left 0 angle 0.1 t 5.5
+   3.8 s  floor 0.866 0.863, tape 0.941 0.937                                                        | pick: ahead -1112 left -7 angle 1.0 t 9.4
+   3.8 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -1112 left -7 angle 1.0 t 9.4
+   5.2 s  STATE PICKUP_STATION                                                                       | pick: ahead -970 left -2 angle -1.4 t 10.7
+                                                                                                     | 

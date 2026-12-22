@@ -1,0 +1,9 @@
+ 251.2 s  STATE FINISH_DETECTION
+ 251.2 s  STATE MISSION_COMPLETE
+memory in use after the run: 128224 bytes, most seen 257920
+result finish, memory {'black': [0.93528352, 0.93528352], 'delivered': True, 'forgot': False, 'arm': 120.0, 'scale': 0.9852994, 'side': 1, 'white': [0.8652762, 0.8652762], 'at': 'line', 'picked': True, 'after': -1, 'through': True}
+MICROPYTHON MISSION CHECK PASSED
+
+real	0m18.088s
+user	0m12.788s
+sys	0m0.041s

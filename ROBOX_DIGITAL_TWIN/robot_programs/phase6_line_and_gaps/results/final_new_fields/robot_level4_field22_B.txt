@@ -1,0 +1,20 @@
+WiFi: No module named 'network'
+Bluetooth: No module named 'bluetooth'
+READY, battery 5.1 V, free memory 0. Press the user button.
+run-code: the program waits for the user button; pressing it now
+   4.3 s  floor 0.865 0.864, tape 0.935 0.932
+  13.8 s  corner right
+  23.7 s  corner right
+  36.0 s  corner left
+  49.2 s  corner left
+  66.9 s  corner left
+  77.7 s  corner left
+  88.0 s  corner right
+ 103.1 s  gap, obstacle 146 mm ahead, going left
+ 115.2 s  on the line again
+ 129.9 s  gap, obstacle 169 mm ahead, going left
+ 142.2 s  on the line again
+ 152.5 s  corner left
+ 163.5 s  corner left
+ 170.5 s  result: finish; left wheel lost 34.3 % by skidding; 12 ms per round
+READY, battery 5.1 V, free memory 0. Press the user button.

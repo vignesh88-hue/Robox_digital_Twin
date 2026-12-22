@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "status": "CALIBRATED",
+  "battery_v_at_cal": 6.41,
+  "ir": {
+    "left_white": 0.868,
+    "left_black": 0.938,
+    "right_white": 0.861,
+    "right_black": 0.937,
+    "left_threshold": 0.903,
+    "right_threshold": 0.899,
+    "black_is_higher": true
+  },
+  "motors": {
+    "left_invert": false,
+    "right_invert": false,
+    "left_deadband": 0.1,
+    "right_deadband": 0.12
+  },
+  "encoders": {
+    "left_flip_dir": true,
+    "right_flip_dir": false,
+    "counts_per_rev": 736.11,
+    "wheel_diameter_mm": 73.99,
+    "wheel_separation_mm": 149.98
+  },
+  "imu": {
+    "gyro_z_bias_dps": -187.426,
+    "gyro_z_scale": 0.9851,
+    "turn_right_sign": -1
+  },
+  "ultrasonic": {
+    "offset_mm": -6.9,
+    "max_valid_mm": 2500.0
+  },
+  "servo": {
+    "pin": "SERVO_1",
+    "min_us": null,
+    "max_us": null,
+    "stow_deg": 90,
+    "pickup_deg": 45,
+    "carry_deg": 30,
+    "release_deg": 90
+  }
+}

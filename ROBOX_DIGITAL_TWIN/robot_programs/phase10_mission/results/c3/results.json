@@ -1,0 +1,62 @@
+[
+ {
+  "program": "full",
+  "level": 2,
+  "seed": 601,
+  "robot": "BASKET=1 ARM_CARRY=150",
+  "part": "W",
+  "settings": "wheel.diameter=58.79 wheel.track=149.98",
+  "ok": false,
+  "said": "finish",
+  "cells": "23/23",
+  "gaps": "2/2",
+  "touched_wall": true,
+  "hits": [
+   [
+    131.6,
+    "maze_x1_0",
+    0.037,
+    0.336,
+    72
+   ],
+   [
+    131.9,
+    "maze_x1_0",
+    0.037,
+    0.335,
+    71
+   ],
+   [
+    132.1,
+    "maze_x1_0",
+    0.036,
+    0.334,
+    70
+   ],
+   [
+    132.4,
+    "maze_x1_0",
+    0.036,
+    0.334,
+    70
+   ],
+   [
+    132.7,
+    "maze_x1_0",
+    0.037,
+    0.334,
+    70
+   ]
+  ],
+  "pushed_obstacle": false,
+  "seconds": 242.5,
+  "pace": 0.7,
+  "basket": "delivered fully (-4, -11 mm from the middle)",
+  "roadblock_mm": null,
+  "entries": 5,
+  "shortest": 5,
+  "skid": 25.5,
+  "used": "line_sensor.noise=0.002 line_sensor.floor_uneven=0.003 motor.gain_right=0.98 battery.used=0.05 wheel.diameter=58.79 wheel.track=149.98 / BASKET=1 ARM_CARRY=150",
+  "world": "level2_601"
+ }
+]

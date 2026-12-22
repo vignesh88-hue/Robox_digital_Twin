@@ -1,0 +1,87 @@
+STATE POWER_ON                                                                                       | cell 4 0: ahead 289 left -0 angle 0.0 t 3.7 basket -60 -350 z -0 up 1.00
+WiFi: No module named 'network'                                                                      | cell 4 0: ahead 289 left -0 angle 0.0 t 3.7 basket -60 -350 z -0 up 1.00
+Bluetooth: No module named 'bluetooth'                                                               | cell 4 0: ahead 289 left -0 angle 0.0 t 3.7 basket -60 -350 z -0 up 1.00
+READY, battery 5.4 V, free memory 0. Press the user button.                                          | cell 4 0: ahead 289 left -0 angle 0.0 t 3.7 basket -60 -350 z -0 up 1.00
+STATE WAIT_FOR_START                                                                                 | cell 4 0: ahead 289 left -0 angle 0.0 t 3.7 basket -60 -350 z -0 up 1.00
+run-code: the program waits for the user button; pressing it now                                     | cell 4 0: ahead 289 left -0 angle 0.0 t 3.7 basket -60 -350 z -0 up 1.00
+   0.0 s  STATE SELF_TEST                                                                            | cell 4 0: ahead 290 left 0 angle 0.2 t 6.2 basket -59 -350 z -0 up 1.00
+   3.8 s  floor 0.850 0.847, tape 0.944 0.941                                                        | cell 4 0: ahead 288 left -6 angle 0.4 t 10.0 basket -60 -345 z -0 up 1.00
+   3.8 s  STATE LINE_FOLLOWING                                                                       | cell 4 0: ahead 288 left -6 angle 0.4 t 10.0 basket -60 -345 z -0 up 1.00
+   6.9 s  STATE PICKUP_STATION                                                                       | pick: ahead -71 left 348 angle -1.0 t 13.1 basket 273 -353 z -0 up 1.00
+   6.9 s  branch? side 1, -28 from the grid, sideways -2.5                                           | pick: ahead -71 left 348 angle -1.0 t 13.1 basket 273 -353 z -0 up 1.00
+   probe 70 1 -> None | s 339 p 4.2 turned -1.0 | s 358 x 359 y -5 th 1.7 h 0.1                      | pick: ahead -50 left 344 angle 1.4 t 15.5
+   probe 50 -1 -> 54 | s 358 p 2.7 turned 1.5 | s 353 x 353 y -8 th -1.3 h 0.1                       | pick: ahead -57 left 341 angle -1.7 t 17.3 basket 283 -350 z -0 up 1.00
+  14.9 s  the line does not go on: a corner                                                          | pick: ahead -7 left 343 angle 0.0 t 21.1
+  15.8 s  STATE LINE_FOLLOWING                                                                       | pick: ahead -341 left -8 angle 21.0 t 21.9
+  15.8 s  corner right                                                                               | pick: ahead -341 left -8 angle 21.0 t 21.9
+referee: pick branch reached after 19.7 s                                                            | pick: ahead -195 left -2 angle -0.8 t 23.3 basket -200 -345 z -0 up 1.00
+  18.1 s  STATE PICKUP_STATION                                                                       | pick: ahead -39 left -3 angle -3.2 t 24.3 basket -58 -345 z -0 up 1.00
+  18.1 s  branch? side -1, -6 from the grid, sideways -2.7                                           | pick: ahead -39 left -3 angle -3.2 t 24.3 basket -58 -345 z -0 up 1.00
+   probe 46 -1 -> 43 | s 711 p -3.3 turned -3.3 | s 702 x 402 y -302 th -92.7 h -91.4                | pick: ahead -47 left -4 angle -0.8 t 26.9 basket -52 -345 z -0 up 1.00
+  27.3 s  station: 249 deep, stop bar 240, direction 3.5, 2.8 beside the line                        | pick: ahead -249 left 2 angle 2.1 t 33.5 basket 101 2 z -0 up 1.00
+  27.3 s  STATE BASKET_PICKUP                                                                        | pick: ahead -249 left 2 angle 2.1 t 33.5 basket 101 2 z -0 up 1.00
+  34.6 s  STATE BASKET_CARRYING                                                                      | pick: ahead 30 left -3 angle 0.0 t 40.8 basket 118 -28 z 37 up 0.79
+referee: start of gap 1 reached after 38.4 s                                                         | pick: ahead 158 left -2 angle -2.2 t 42.1 basket 122 -20 z 37 up 0.79
+  36.8 s  STATE GAP_DETECTION                                                                        | pick: ahead 298 left -2 angle -5.0 t 42.9 basket 116 -31 z 38 up 0.78
+  51.0 s  gap, obstacle 200 mm ahead, going right                                                    | pick: ahead 29 left 304 angle 0.3 t 57.2 basket 127 4 z 35 up 0.79
+  51.0 s  STATE GAP_NAVIGATION                                                                       | pick: ahead 29 left 304 angle 0.3 t 57.2 basket 127 4 z 35 up 0.79
+referee: end of gap 1 reached after 63.2 s                                                           | cell 0 0: ahead -38 left 525 angle 43.2 t 66.8 basket 127 4 z 35 up 0.79
+  62.9 s  on the line again                                                                          | cell 0 0: ahead 138 left 686 angle 0.2 t 69.1 basket 127 4 z 35 up 0.79
+  62.9 s  STATE LINE_FOLLOWING                                                                       | cell 0 0: ahead 138 left 686 angle 0.2 t 69.1 basket 127 4 z 35 up 0.79
+  64.6 s  STATE GAP_DETECTION                                                                        | entrance: ahead -22 left 695 angle -7.1 t 70.8 basket 127 2 z 36 up 0.79
+  71.5 s  STATE LINE_FOLLOWING                                                                       | entrance: ahead -690 left -24 angle 34.5 t 77.7 basket 127 5 z 37 up 0.79
+  71.5 s  corner right                                                                               | entrance: ahead -690 left -24 angle 34.5 t 77.7 basket 127 5 z 37 up 0.79
+referee: maze entrance branch reached after 77.6 s                                                   | entrance: ahead -198 left -1 angle -2.6 t 81.2 basket 118 -27 z 38 up 0.79
+  77.2 s  STATE ROADBLOCK_DETECTION                                                                  | entrance: ahead 57 left -2 angle -0.4 t 83.4 basket 115 -32 z 38 up 0.79
+  77.2 s  STATE ROADBLOCK_CONFIRMATION                                                               | entrance: ahead 57 left -2 angle -0.4 t 83.4 basket 115 -32 z 38 up 0.79
+  79.6 s  roadblock; branches [32]                                                                   | entrance: ahead -29 left 16 angle -1.6 t 85.7 basket 120 -23 z 37 up 0.79
+  81.1 s  STATE RETURN_TO_MAZE                                                                       | entrance: ahead -29 left 16 angle -1.8 t 87.3 basket 126 -6 z 37 up 0.79
+   probe 32 -1 -> 51 | s 3051 p 16.4 turned -1.6 | s 3027 x -262 y -1720 th -183.8 h -182.5          | entrance: ahead -53 left 12 angle -1.7 t 89.9 basket 126 -8 z 37 up 0.79
+  86.4 s  maze branch to the right                                                                   | entrance: ahead -10 left -5 angle 1.9 t 92.5 basket 125 -8 z 36 up 0.80
+  87.9 s  STATE MAZE_ENTRANCE                                                                        | entrance: ahead 153 left -3 angle -4.4 t 94.0 basket 124 -12 z 37 up 0.80
+   travel (0,)None: ahead -12 left -2 angle -0.8                                                     | cell 0 0: ahead -11 left 4 angle 0.5 t 95.4 basket 126 -6 z 37 up 0.79
+  89.2 s  in the maze                                                                                | cell 0 0: ahead -11 left 4 angle 0.5 t 95.4 basket 126 -6 z 37 up 0.79
+  89.2 s  STATE MAZE_MAPPING                                                                         | cell 0 0: ahead -11 left 4 angle 0.5 t 95.4 basket 126 -6 z 37 up 0.79
+   look ()1: ahead -10 left -2 angle -2.6                                                            | cell 0 0: ahead -9 left 4 angle -1.0 t 95.8 basket 122 -16 z 37 up 0.80
+   quarter (1,)None: ahead -21 left 35 angle -2.7                                                    | cell 0 0: ahead -13 left 32 angle -3.0 t 101.0 basket 127 0 z 38 up 0.79
+   look ()2: ahead -13 left 35 angle -3.2                                                            | cell 0 0: ahead -12 left 32 angle -3.7 t 101.4 basket 126 -2 z 38 up 0.79
+   quarter (0,)None: ahead -32 left -15 angle 0.7                                                    | cell 0 0: ahead -31 left -16 angle 2.1 t 102.6 basket 125 -9 z 37 up 0.80
+   travel (0,)None: ahead -13 left 2 angle -1.8                                                      | cell 1 0: ahead -13 left 10 angle -0.0 t 105.9 basket 125 -9 z 36 up 0.80
+  99.7 s  cell 1 0                                                                                   | cell 1 0: ahead -13 left 10 angle -0.0 t 105.9 basket 125 -9 z 36 up 0.80
+   look ()1: ahead -13 left 2 angle -1.6                                                             | cell 1 0: ahead -13 left 10 angle -0.2 t 106.3 basket 123 -13 z 36 up 0.80
+   quarter (1,)None: ahead -21 left 28 angle -2.0                                                    | cell 1 0: ahead -11 left 25 angle -2.5 t 110.9 basket 126 -3 z 37 up 0.79
+   look ()2: ahead -10 left 28 angle -1.6                                                            | cell 1 0: ahead -10 left 25 angle -3.7 t 111.8 basket 125 -9 z 37 up 0.79
+   quarter (0,)None: ahead -25 left -13 angle 1.4                                                    | cell 1 0: ahead -22 left -13 angle -1.3 t 113.2 basket 126 -4 z 37 up 0.79
+   travel (0,)None: ahead -12 left 1 angle -1.8                                                      | cell 2 0: ahead -3 left -27 angle -8.3 t 115.8 basket 125 -9 z 36 up 0.80
+ 109.7 s  cell 2 0                                                                                   | cell 2 0: ahead -3 left -27 angle -8.3 t 115.8 basket 125 -9 z 36 up 0.80
+   look ()1: ahead -13 left 1 angle -1.0                                                             | cell 2 0: ahead -4 left -27 angle -8.3 t 116.3 basket 124 -10 z 36 up 0.80
+   quarter (1,)None: ahead -21 left 44 angle -8.7                                                    | cell 2 0: ahead -36 left 19 angle -36.4 t 127.7 basket 130 36 z 48 up 0.68
+   look ()2: ahead -14 left 42 angle -13.8                                                           | cell 2 0: ahead -29 left 13 angle -42.9 t 129.8 basket 127 4 z 37 up 0.79
+   quarter (0,)None: ahead -46 left -23 angle 8.1                                                    | cell 2 0: ahead -22 left -36 angle -19.9 t 133.7 basket 126 -1 z 36 up 0.80
+   travel (0,)None: ahead -47 left 122 angle 28.8                                                    | cell 3 0: ahead 12 left -74 angle -0.9 t 143.8 basket 125 -7 z 36 up 0.80
+ 137.6 s  cell 3 0                                                                                   | cell 3 0: ahead 12 left -74 angle -0.9 t 143.8 basket 125 -7 z 36 up 0.80
+   look ()1: ahead -47 left 122 angle 28.9                                                           | cell 3 0: ahead 12 left -74 angle -0.9 t 144.5 basket 125 -3 z 36 up 0.80
+   quarter (1,)None: ahead 21 left 231 angle -7.5                                                    | cell 2 0: ahead -67 left -163 angle -39.4 t 171.3 basket 123 61 z 62 up 0.55
+   look ()2: ahead 42 left 225 angle -24.6                                                           | cell 3 0: ahead -171 left -53 angle 34.0 t 173.7 basket 127 8 z 36 up 0.81
+   quarter (0,)None: ahead -269 left -22 angle 25.9                                                  | cell 2 0: ahead 112 left -66 angle -4.2 t 180.0 basket 127 8 z 38 up 0.80
+   travel (0,)None: ahead -127 left 254 angle 30.1                                                   | cell 4 0: ahead -18 left -75 angle -0.1 t 189.1 basket 126 1 z 37 up 0.80
+ 183.0 s  cell 4 0                                                                                   | cell 4 0: ahead -18 left -75 angle -0.1 t 189.1 basket 126 1 z 37 up 0.80
+   look ()2: ahead -127 left 254 angle 30.1                                                          | cell 4 0: ahead -18 left -75 angle -0.1 t 190.7 basket 120 -24 z 38 up 0.80
+   quarter (3,)None: ahead -247 left -138 angle 120.0                                                | cell 4 0: ahead -27 left -75 angle -0.1 t 194.7 basket 123 -16 z 37 up 0.80
+   look ()2: ahead -247 left -138 angle 119.9                                                        | cell 4 0: ahead -27 left -75 angle -0.1 t 195.9 basket 125 -5 z 37 up 0.80
+   quarter (0,)None: ahead -148 left 242 angle 29.4                                                  | cell 4 0: ahead -35 left -75 angle -0.2 t 199.9 basket 125 -5 z 37 up 0.80
+   look ()2: ahead -148 left 242 angle 29.4                                                          | cell 4 0: ahead -35 left -75 angle -0.2 t 201.5 basket 125 -9 z 37 up 0.80
+   quarter (1,)None: ahead 11 left 625 angle -7.2                                                    | cell 2 0: ahead -46 left -145 angle -36.3 t 241.4 basket 127 48 z 54 up 0.63
+   look ()2: ahead 24 left 622 angle -17.3                                                           | cell 2 0: ahead 153 left -36 angle 43.9 t 243.8 basket 127 7 z 36 up 0.80
+ 237.6 s  STATE MAZE_SOLVING                                                                         | cell 2 0: ahead 153 left -36 angle 43.9 t 243.8 basket 127 7 z 36 up 0.80
+ 237.6 s  no way left: forgetting the map                                                            | cell 2 0: ahead 153 left -36 angle 43.9 t 243.8 basket 127 7 z 36 up 0.80
+   look ()2: ahead 24 left 622 angle -17.2                                                           | cell 2 0: ahead 153 left -36 angle 43.9 t 245.0 basket 127 7 z 36 up 0.80
+   quarter (2,)None: ahead -37 left 81 angle 17.0                                                    | cell 4 1: ahead 36 left -46 angle -14.1 t 335.9 basket 126 1 z 37 up 0.81
+   look ()2: ahead -37 left 81 angle 17.0                                                            | cell 4 1: ahead 36 left -46 angle -14.1 t 338.3 basket 116 -30 z 38 up 0.80
+ 332.2 s  no way left: forgetting the map                                                            | cell 4 1: ahead 36 left -46 angle -14.1 t 338.3 basket 116 -30 z 38 up 0.80
+ 332.2 s  STATE ERROR_RECOVERY                                                                       | cell 4 1: ahead 36 left -46 angle -14.1 t 338.3 basket 116 -30 z 38 up 0.80
+ 332.2 s  maze not solved                                                                            | cell 4 1: ahead 36 left -46 angle -14.1 t 338.3 basket 116 -30 z 38 up 0.80
+ 332.3 s  result: lost in the maze; left wheel lost 81.6 % by skidding; 12 ms per round              | 
+READY, battery 5.4 V, free memory 0. Press the user button.                                          | 
+STATE WAIT_FOR_START                                                                                 | 
+                                                                                                     | 

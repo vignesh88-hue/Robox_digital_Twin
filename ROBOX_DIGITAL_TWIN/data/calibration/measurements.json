@@ -1,0 +1,13 @@
+{
+ "note": "values the team measured on 21 Dec 2026 (data/real_robot/CALIBRATION_HISTORY.md); null = not measured yet",
+ "straight": {"ruler_mm": null, "encoder_mm": null, "left_mm": null, "right_mm": null},
+ "turn": {"true_deg": 90.0, "gyro_raw_deg": 91.36, "left_mm": null, "right_mm": null},
+ "wheel_track_ruler_mm": 149.98,
+ "gyro_drift_deg_per_s": 0.075,
+ "ultrasonic": [[120.0, 126.9]],
+ "line": {"floor": [0.868, 0.861], "tape": [0.938, 0.937]},
+ "deadband": {"left": 0.10, "right": 0.12},
+ "ruler": {"sensor_ahead_mm": null, "sensors_apart_mm": null, "sonar_ahead_mm": null, "corner_mm": null, "hook_behind_mm": null},
+ "servo": {"stow": null, "pick": null, "carry": null, "release": null},
+ "battery_v": 6.41
+}
