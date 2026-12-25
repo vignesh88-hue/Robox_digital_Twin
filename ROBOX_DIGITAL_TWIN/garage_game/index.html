@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoboX Garage</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/codemirror/codemirror.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>RoboX Garage</h1>
+    <p id="status" role="status">Loading Python</p>
+  </header>
+
+  <main>
+    <section class="play" aria-label="Track">
+      <div class="field">
+        <canvas id="field" role="img" aria-label="The robot on the track, seen from above"></canvas>
+        <p id="banner" role="alert" hidden></p>
+      </div>
+      <div class="readings">
+        <dl class="laps">
+          <div><dt>This lap</dt><dd id="lap">0.00 s</dd></div>
+          <div><dt>Last lap</dt><dd id="last">–</dd></div>
+          <div><dt>Best lap</dt><dd id="best">–</dd></div>
+        </dl>
+        <div class="gauges" id="gauges"></div>
+      </div>
+    </section>
+
+    <section class="code" aria-label="Your code">
+      <div class="buttons">
+        <button id="run" class="primary">Run</button>
+        <button id="stop" disabled>Stop</button>
+        <button id="restart">Restart</button>
+      </div>
+      <div id="editor"></div>
+      <div id="error" role="alert" hidden></div>
+      <pre id="printed" aria-label="Printed by your code" hidden></pre>
+    </section>
+  </main>
+
+  <script src="vendor/codemirror/codemirror.js"></script>
+  <script src="vendor/codemirror/python.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
